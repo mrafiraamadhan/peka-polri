@@ -1,5 +1,5 @@
 {
- "diperbarui_utc": "2026-11-29T19:28:56Z",
+ "diperbarui_utc": "2026-11-29T20:20:07Z",
  "versi_aturan": "2026-10-31",
  "jalur_khusus_jenis": {
   "perkara": 6,
@@ -10,11 +10,11 @@
  "status": {
   "DARURAT": 0,
   "JALUR KHUSUS": 38,
-  "TINDAK": 62,
+  "TINDAK": 63,
   "PANTAU": 110,
   "TERCATAT": 1159
  },
- "kasus_aktif": 1369,
+ "kasus_aktif": 1370,
  "topik": {
   "anggota": {
    "nama": "Perilaku anggota",
@@ -26,7 +26,7 @@
   },
   "narkoba": {
    "nama": "Narkoba",
-   "kasus": 212
+   "kasus": 211
   },
   "penipuan": {
    "nama": "Penipuan dan kejahatan daring",
@@ -34,7 +34,7 @@
   },
   "jalanan": {
    "nama": "Kejahatan jalanan",
-   "kasus": 309
+   "kasus": 311
   },
   "konflik": {
    "nama": "Konflik dan kerumunan",
@@ -89,7 +89,7 @@
    "nama": "Jawa Timur",
    "polda": "Polda Jawa Timur",
    "JALUR KHUSUS": 2,
-   "TINDAK": 20,
+   "TINDAK": 21,
    "PANTAU": 16,
    "TERCATAT": 96
   },
@@ -300,40 +300,40 @@
  },
  "langkah": {
   "dengar": {
-   "artikel": 890,
+   "artikel": 882,
    "sumber": 3
   },
   "pilah": {
-   "relevan": 13,
+   "relevan": 5,
    "sudah_ada": 874,
    "hoaks": 0,
    "tidak_relevan": 0,
    "bukan_kejadian": 3,
    "luar_negeri": 0,
-   "kasus_baru": 7,
-   "digabung": 6
+   "kasus_baru": 3,
+   "digabung": 2
   },
   "timbang": {
    "DARURAT": 0,
    "JALUR KHUSUS": 38,
-   "TINDAK": 62,
+   "TINDAK": 63,
    "PANTAU": 110,
    "TERCATAT": 1159
   },
   "teruskan": {
    "polda": 31,
-   "kasus": 210
+   "kasus": 211
   },
   "kabarkan": {
    "tanggapan_terlihat": 542,
-   "kasus": 1369,
+   "kasus": 1370,
    "tanggapan_sejak_berita_pertama": 446,
    "median_jeda_jam": 13.1,
    "n_jeda": 96,
    "melewati_batas": 97
   },
   "arsipkan": {
-   "baris": 13599,
+   "baris": 13602,
    "dikoreksi": 77,
    "bulan": 2,
    "hari_riwayat": 28
