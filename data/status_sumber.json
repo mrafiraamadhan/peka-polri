@@ -1,29 +1,29 @@
 {
- "diperbarui_utc": "2026-11-29T04:00:35Z",
+ "diperbarui_utc": "2026-11-29T04:52:00Z",
  "sumber": {
   "Berita daring (Google News RSS)": {
-   "dicek_utc": "2026-11-29T04:01:12Z",
+   "dicek_utc": "2026-11-29T04:52:30Z",
    "ok": true,
-   "n": 904,
+   "n": 900,
    "pesan": "10 dari 10 kueri berhasil",
    "berkas": "kasus_terkini.json"
   },
   "Daftar hoaks TurnBackHoax (MAFINDO)": {
-   "dicek_utc": "2026-11-29T04:01:14Z",
+   "dicek_utc": "2026-11-29T04:52:32Z",
    "ok": true,
    "n": 10,
    "pesan": "10 klaim terbaru",
    "berkas": "ringkasan.json"
   },
   "Gempa BMKG": {
-   "dicek_utc": "2026-11-29T04:01:14Z",
+   "dicek_utc": "2026-11-29T04:52:32Z",
    "ok": true,
    "n": 3,
    "pesan": "3 dari 3 berkas",
    "berkas": "bmkg.json"
   },
   "Volume berita GDELT (90 hari)": {
-   "dicek_utc": "2026-11-29T04:01:36Z",
+   "dicek_utc": "2026-11-29T04:52:50Z",
    "ok": false,
    "n": 9,
    "pesan": "0 dari 9 topik diperbarui; topik lain memakai deret terakhir (GDELT membatasi permintaan (429))",
@@ -31,10 +31,10 @@
   }
  },
  "log": [
-  "04:00:35 PEKA mulai 2026-11-29T04:00:35Z ",
-  "04:01:12 dengar berita: 904 artikel dari 10 kueri (Google ok 10, Bing 0)",
-  "04:01:36 dengar GDELT: 0/9 topik diperbarui | berhenti: GDELT membatasi permintaan (429)",
-  "04:01:36 pilah: {'masuk': 904, 'sudah_ada': 843, 'tidak_relevan': 7, 'bukan_kejadian': 15, 'gabung': 17, 'kasus_baru': 22, 'relevan': 39}",
-  "04:01:36 papan Polda: 38 Polda berkasus | titik rawan: 540"
+  "04:52:01 PEKA mulai 2026-11-29T04:52:00Z ",
+  "04:52:30 dengar berita: 900 artikel dari 10 kueri (Google ok 10, Bing 0)",
+  "04:52:50 dengar GDELT: 0/9 topik diperbarui | berhenti: GDELT membatasi permintaan (429)",
+  "04:52:50 pilah: {'masuk': 900, 'sudah_ada': 847, 'tidak_relevan': 4, 'bukan_kejadian': 17, 'luar_negeri': 1, 'gabung': 12, 'kasus_baru': 19, 'relevan': 31}",
+  "04:52:51 papan Polda: 38 Polda berkasus | titik rawan: 540"
  ]
 }
