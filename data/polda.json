@@ -1,20 +1,20 @@
 {
- "diperbarui_utc": "2026-11-29T22:54:21Z",
+ "diperbarui_utc": "2026-11-29T23:45:35Z",
  "jendela_hari": 30,
  "hari_riwayat": 28,
  "arsip_sejak_utc": "2026-10-27T13:00:00Z",
- "kasus_tanpa_polda": 5238,
+ "kasus_tanpa_polda": 5237,
  "polda": [
   {
    "polda": "Polda Jawa Timur",
    "provinsi": [
     "35"
    ],
-   "kasus": 962,
+   "kasus": 963,
    "perlu": 348,
    "perlu_tanggap": 76,
    "persen_tanggap": 21.8,
-   "tanggap": 501,
+   "tanggap": 502,
    "jalur_khusus": 42,
    "melewati_batas": 193,
    "median_jeda_jam": 11.9,
@@ -45,7 +45,7 @@
    "persen_tanggap": 22.5,
    "tanggap": 272,
    "jalur_khusus": 4,
-   "melewati_batas": 137,
+   "melewati_batas": 138,
    "median_jeda_jam": 7.2,
    "n_jeda": 47,
    "topik_teratas": [
@@ -97,11 +97,11 @@
    "provinsi": [
     "33"
    ],
-   "kasus": 493,
+   "kasus": 492,
    "perlu": 173,
    "perlu_tanggap": 26,
    "persen_tanggap": 15.0,
-   "tanggap": 229,
+   "tanggap": 228,
    "jalur_khusus": 13,
    "melewati_batas": 113,
    "median_jeda_jam": 6.3,
@@ -818,41 +818,12 @@
    ]
   },
   {
-   "polda": "Polda Sulawesi Barat",
-   "provinsi": [
-    "76"
-   ],
-   "kasus": 54,
-   "perlu": 19,
-   "perlu_tanggap": 0,
-   "persen_tanggap": 0.0,
-   "tanggap": 28,
-   "jalur_khusus": 1,
-   "melewati_batas": 16,
-   "median_jeda_jam": null,
-   "n_jeda": 0,
-   "topik_teratas": [
-    [
-     "jalanan",
-     13
-    ],
-    [
-     "perempuan_anak",
-     10
-    ],
-    [
-     "darurat",
-     8
-    ]
-   ]
-  },
-  {
    "polda": "Polda Maluku Utara",
    "provinsi": [
     "82"
    ],
-   "kasus": 48,
-   "perlu": 18,
+   "kasus": 49,
+   "perlu": 19,
    "perlu_tanggap": 0,
    "persen_tanggap": 0.0,
    "tanggap": 17,
@@ -872,6 +843,35 @@
     [
      "perempuan_anak",
      7
+    ]
+   ]
+  },
+  {
+   "polda": "Polda Sulawesi Barat",
+   "provinsi": [
+    "76"
+   ],
+   "kasus": 53,
+   "perlu": 18,
+   "perlu_tanggap": 0,
+   "persen_tanggap": 0.0,
+   "tanggap": 28,
+   "jalur_khusus": 1,
+   "melewati_batas": 15,
+   "median_jeda_jam": null,
+   "n_jeda": 0,
+   "topik_teratas": [
+    [
+     "jalanan",
+     12
+    ],
+    [
+     "perempuan_anak",
+     10
+    ],
+    [
+     "darurat",
+     8
     ]
    ]
   },
