@@ -1,17 +1,28 @@
 {
- "diperbarui_utc": "2026-11-29T14:42:34Z",
+ "diperbarui_utc": "2026-11-29T15:33:59Z",
  "terbaru": {
-  "waktu_utc": "2026-11-29T14:14:12Z",
-  "magnitudo": 3.6,
-  "kedalaman": "3 km",
-  "wilayah": "Pusat gempa berada di darat 35 km Utara Ruteng-Manggarai",
-  "potensi": "Gempa ini dirasakan untuk diteruskan pada masyarakat",
-  "dirasakan": "II - III Kab. Manggarai",
-  "koordinat": "-8.31,120.54",
-  "prov": "Nusa Tenggara Timur",
-  "kode_prov": "53"
+  "waktu_utc": "2026-11-29T15:18:57Z",
+  "magnitudo": 5.1,
+  "kedalaman": "10 km",
+  "wilayah": "32 km Tenggara BOLAANGUKI-BOLSEL-SULUT",
+  "potensi": "Tidak berpotensi tsunami",
+  "dirasakan": "-",
+  "koordinat": "0.10,124.09",
+  "prov": "Sulawesi Utara",
+  "kode_prov": "71"
  },
  "dirasakan": [
+  {
+   "waktu_utc": "2026-11-29T14:33:41Z",
+   "magnitudo": 3.0,
+   "kedalaman": "12 km",
+   "wilayah": "Pusat gempa berada di darat 18 km barat laut Lombok Barat",
+   "potensi": null,
+   "dirasakan": "III Kota Mataram",
+   "koordinat": "-8.55,116.04",
+   "prov": "Nusa Tenggara Barat",
+   "kode_prov": "52"
+  },
   {
    "waktu_utc": "2026-11-29T14:14:12Z",
    "magnitudo": 3.6,
@@ -165,20 +176,20 @@
    "koordinat": "-1.27,100.28",
    "prov": "Sumatera Barat",
    "kode_prov": "13"
-  },
-  {
-   "waktu_utc": "2026-11-21T09:42:11Z",
-   "magnitudo": 7.2,
-   "kedalaman": "125 km",
-   "wilayah": "Pusat gempa berada di laut 43 km barat laut Maluku Barat Daya",
-   "potensi": null,
-   "dirasakan": "IV Tiakur, III Saumlaki, III Waingapu, II-III Kupang, III Kab. Alor, IV Romang, IV Pulau Babar, II-III Kota Kupang, II-III Kab. Kupang, II-III Kab. Timur Tengah Utara, II-III Kab. Malaka, II-III Kab. Melu, II-III Kab. Lembata",
-   "koordinat": "-7.88,127.51",
-   "prov": "Maluku",
-   "kode_prov": "81"
   }
  ],
  "m5": [
+  {
+   "waktu_utc": "2026-11-29T15:18:57Z",
+   "magnitudo": 5.1,
+   "kedalaman": "10 km",
+   "wilayah": "32 km Tenggara BOLAANGUKI-BOLSEL-SULUT",
+   "potensi": "Tidak berpotensi tsunami",
+   "dirasakan": null,
+   "koordinat": "0.10,124.09",
+   "prov": "Sulawesi Utara",
+   "kode_prov": "71"
+  },
   {
    "waktu_utc": "2026-11-29T01:30:49Z",
    "magnitudo": 5.2,
@@ -332,17 +343,6 @@
    "koordinat": "-5.97,128.82",
    "prov": "Maluku",
    "kode_prov": "81"
-  },
-  {
-   "waktu_utc": "2026-11-15T15:41:15Z",
-   "magnitudo": 5.4,
-   "kedalaman": "465 km",
-   "wilayah": "127 km BaratLaut GORONTALOUTARA-GORONTALO",
-   "potensi": "Tidak berpotensi tsunami",
-   "dirasakan": null,
-   "koordinat": "1.79,122.30",
-   "prov": "Gorontalo",
-   "kode_prov": "75"
   }
  ]
 }
