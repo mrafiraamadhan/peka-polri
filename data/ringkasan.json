@@ -1,5 +1,5 @@
 {
- "diperbarui_utc": "2026-11-29T17:46:15Z",
+ "diperbarui_utc": "2026-11-29T18:37:34Z",
  "versi_aturan": "2026-10-31",
  "jalur_khusus_jenis": {
   "perkara": 6,
@@ -8,13 +8,13 @@
  "anggota_sudah_ditangani": 20,
  "jendela_jam": 72,
  "status": {
-  "DARURAT": 1,
+  "DARURAT": 0,
   "JALUR KHUSUS": 38,
   "TINDAK": 63,
   "PANTAU": 109,
-  "TERCATAT": 1153
+  "TERCATAT": 1156
  },
- "kasus_aktif": 1364,
+ "kasus_aktif": 1366,
  "topik": {
   "anggota": {
    "nama": "Perilaku anggota",
@@ -38,7 +38,7 @@
   },
   "konflik": {
    "nama": "Konflik dan kerumunan",
-   "kasus": 90
+   "kasus": 91
   },
   "lalulintas": {
    "nama": "Lalu lintas",
@@ -50,17 +50,10 @@
   },
   "darurat": {
    "nama": "Bencana dan keadaan darurat",
-   "kasus": 442
+   "kasus": 443
   }
  },
  "provinsi": {
-  "51": {
-   "nama": "Bali",
-   "polda": "Polda Bali",
-   "DARURAT": 1,
-   "PANTAU": 2,
-   "TERCATAT": 13
-  },
   "53": {
    "nama": "Nusa Tenggara Timur",
    "polda": "Polda Nusa Tenggara Timur",
@@ -98,7 +91,7 @@
    "JALUR KHUSUS": 2,
    "TINDAK": 20,
    "PANTAU": 15,
-   "TERCATAT": 95
+   "TERCATAT": 96
   },
   "14": {
    "nama": "Riau",
@@ -141,7 +134,7 @@
    "polda": "Polda Jawa Barat",
    "TINDAK": 9,
    "PANTAU": 11,
-   "TERCATAT": 73
+   "TERCATAT": 74
   },
   "33": {
    "nama": "Jawa Tengah",
@@ -262,6 +255,12 @@
    "PANTAU": 5,
    "TERCATAT": 16
   },
+  "51": {
+   "nama": "Bali",
+   "polda": "Polda Bali",
+   "PANTAU": 2,
+   "TERCATAT": 14
+  },
   "76": {
    "nama": "Sulawesi Barat",
    "polda": "Polda Sulawesi Barat",
@@ -301,40 +300,40 @@
  },
  "langkah": {
   "dengar": {
-   "artikel": 888,
+   "artikel": 890,
    "sumber": 3
   },
   "pilah": {
    "relevan": 10,
-   "sudah_ada": 873,
-   "hoaks": 1,
+   "sudah_ada": 878,
+   "hoaks": 0,
    "tidak_relevan": 1,
-   "bukan_kejadian": 3,
+   "bukan_kejadian": 1,
    "luar_negeri": 0,
-   "kasus_baru": 5,
-   "digabung": 5
+   "kasus_baru": 2,
+   "digabung": 8
   },
   "timbang": {
-   "DARURAT": 1,
+   "DARURAT": 0,
    "JALUR KHUSUS": 38,
    "TINDAK": 63,
    "PANTAU": 109,
-   "TERCATAT": 1153
+   "TERCATAT": 1156
   },
   "teruskan": {
    "polda": 31,
-   "kasus": 211
+   "kasus": 210
   },
   "kabarkan": {
-   "tanggapan_terlihat": 541,
-   "kasus": 1364,
-   "tanggapan_sejak_berita_pertama": 444,
+   "tanggapan_terlihat": 542,
+   "kasus": 1366,
+   "tanggapan_sejak_berita_pertama": 445,
    "median_jeda_jam": 12.8,
    "n_jeda": 97,
-   "melewati_batas": 98
+   "melewati_batas": 97
   },
   "arsipkan": {
-   "baris": 13590,
+   "baris": 13592,
    "dikoreksi": 77,
    "bulan": 2,
    "hari_riwayat": 28
