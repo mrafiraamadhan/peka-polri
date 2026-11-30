@@ -1,48 +1,48 @@
 {
- "diperbarui_utc": "2026-11-30T09:04:13Z",
+ "diperbarui_utc": "2026-11-30T09:56:02Z",
  "versi_aturan": "2026-10-31",
  "jalur_khusus_jenis": {
   "perkara": 5,
-  "anggota": 31
+  "anggota": 29
  },
- "anggota_sudah_ditangani": 20,
+ "anggota_sudah_ditangani": 19,
  "jendela_jam": 72,
  "status": {
   "DARURAT": 1,
-  "JALUR KHUSUS": 36,
+  "JALUR KHUSUS": 34,
   "TINDAK": 62,
-  "PANTAU": 113,
-  "TERCATAT": 1142
+  "PANTAU": 111,
+  "TERCATAT": 1117
  },
- "kasus_aktif": 1354,
+ "kasus_aktif": 1325,
  "topik": {
   "anggota": {
    "nama": "Perilaku anggota",
-   "kasus": 51
+   "kasus": 48
   },
   "perempuan_anak": {
    "nama": "Kekerasan terhadap perempuan dan anak",
-   "kasus": 90
+   "kasus": 87
   },
   "narkoba": {
    "nama": "Narkoba",
-   "kasus": 198
+   "kasus": 196
   },
   "penipuan": {
    "nama": "Penipuan dan kejahatan daring",
-   "kasus": 84
+   "kasus": 79
   },
   "jalanan": {
    "nama": "Kejahatan jalanan",
-   "kasus": 298
+   "kasus": 291
   },
   "konflik": {
    "nama": "Konflik dan kerumunan",
-   "kasus": 90
+   "kasus": 89
   },
   "lalulintas": {
    "nama": "Lalu lintas",
-   "kasus": 91
+   "kasus": 90
   },
   "layanan": {
    "nama": "Layanan kepolisian",
@@ -50,7 +50,7 @@
   },
   "darurat": {
    "nama": "Bencana dan keadaan darurat",
-   "kasus": 450
+   "kasus": 443
   }
  },
  "provinsi": {
@@ -61,13 +61,13 @@
    "JALUR KHUSUS": 1,
    "TINDAK": 24,
    "PANTAU": 14,
-   "TERCATAT": 92
+   "TERCATAT": 91
   },
   "53": {
    "nama": "Nusa Tenggara Timur",
    "polda": "Polda Nusa Tenggara Timur",
    "JALUR KHUSUS": 3,
-   "PANTAU": 3,
+   "PANTAU": 2,
    "TERCATAT": 6
   },
   "73": {
@@ -84,7 +84,7 @@
    "JALUR KHUSUS": 3,
    "TINDAK": 1,
    "PANTAU": 8,
-   "TERCATAT": 37
+   "TERCATAT": 34
   },
   "19": {
    "nama": "Kepulauan Bangka Belitung",
@@ -104,9 +104,9 @@
   "14": {
    "nama": "Riau",
    "polda": "Polda Riau",
-   "JALUR KHUSUS": 2,
+   "JALUR KHUSUS": 1,
    "PANTAU": 12,
-   "TERCATAT": 22
+   "TERCATAT": 20
   },
   "72": {
    "nama": "Sulawesi Tengah",
@@ -135,14 +135,14 @@
    "polda": "Polda Jawa Barat",
    "TINDAK": 11,
    "PANTAU": 13,
-   "TERCATAT": 59
+   "TERCATAT": 58
   },
   "33": {
    "nama": "Jawa Tengah",
    "polda": "Polda Jawa Tengah",
    "TINDAK": 2,
-   "PANTAU": 3,
-   "TERCATAT": 43
+   "PANTAU": 2,
+   "TERCATAT": 42
   },
   "15": {
    "nama": "Jambi",
@@ -175,7 +175,7 @@
    "polda": "Polda Banten",
    "TINDAK": 2,
    "PANTAU": 4,
-   "TERCATAT": 37
+   "TERCATAT": 36
   },
   "74": {
    "nama": "Sulawesi Tenggara",
@@ -254,7 +254,7 @@
    "nama": "Kalimantan Selatan",
    "polda": "Polda Kalimantan Selatan",
    "PANTAU": 1,
-   "TERCATAT": 8
+   "TERCATAT": 7
   },
   "64": {
    "nama": "Kalimantan Timur",
@@ -266,7 +266,7 @@
    "nama": "Sulawesi Barat",
    "polda": "Polda Sulawesi Barat",
    "PANTAU": 3,
-   "TERCATAT": 3
+   "TERCATAT": 2
   },
   "51": {
    "nama": "Bali",
@@ -298,37 +298,37 @@
  },
  "langkah": {
   "dengar": {
-   "artikel": 904,
-   "sumber": 4
+   "artikel": 0,
+   "sumber": 1
   },
   "pilah": {
-   "relevan": 52,
-   "sudah_ada": 831,
+   "relevan": 0,
+   "sudah_ada": 0,
    "hoaks": 0,
-   "tidak_relevan": 3,
-   "bukan_kejadian": 17,
-   "luar_negeri": 1,
-   "kasus_baru": 16,
-   "digabung": 36
+   "tidak_relevan": 0,
+   "bukan_kejadian": 0,
+   "luar_negeri": 0,
+   "kasus_baru": 0,
+   "digabung": 0
   },
   "timbang": {
    "DARURAT": 1,
-   "JALUR KHUSUS": 36,
+   "JALUR KHUSUS": 34,
    "TINDAK": 62,
-   "PANTAU": 113,
-   "TERCATAT": 1142
+   "PANTAU": 111,
+   "TERCATAT": 1117
   },
   "teruskan": {
    "polda": 33,
-   "kasus": 212
+   "kasus": 208
   },
   "kabarkan": {
-   "tanggapan_terlihat": 528,
-   "kasus": 1354,
-   "tanggapan_sejak_berita_pertama": 430,
-   "median_jeda_jam": 13.1,
-   "n_jeda": 98,
-   "melewati_batas": 83
+   "tanggapan_terlihat": 517,
+   "kasus": 1325,
+   "tanggapan_sejak_berita_pertama": 422,
+   "median_jeda_jam": 13.4,
+   "n_jeda": 95,
+   "melewati_batas": 85
   },
   "arsipkan": {
    "baris": 13845,
@@ -338,14 +338,6 @@
   }
  },
  "lonjakan_wilayah": [
-  {
-   "kode_prov": "32",
-   "prov": "Jawa Barat",
-   "topik": "lalulintas",
-   "nama": "Lalu lintas",
-   "hari_ini": 5,
-   "rata": 1.82
-  },
   {
    "kode_prov": "35",
    "prov": "Jawa Timur",
@@ -359,7 +351,7 @@
    "prov": "Jawa Timur",
    "topik": "konflik",
    "nama": "Konflik dan kerumunan",
-   "hari_ini": 6,
+   "hari_ini": 5,
    "rata": 0.89
   },
   {
@@ -371,48 +363,8 @@
    "rata": 1.54
   }
  ],
- "lonjakan_nasional": [
-  {
-   "topik": "jalanan",
-   "nama": "Kejahatan jalanan",
-   "kemarin": 0,
-   "rata28": 0.6,
-   "rasio": 0.0,
-   "lonjakan": false
-  }
- ],
+ "lonjakan_nasional": [],
  "hari_riwayat": 28,
  "gempa_darurat": [],
- "hoaks_terbaru": [
-  {
-   "judul": "[SALAH] Listyo Sigit Alami Gangguan Mental dan Hilang Ingatan",
-   "url": "https://turnbackhoax.id/articles/37565-salah-listyo-sigit-alami-gangguan-mental-dan-hilang-ingatan",
-   "terbit": null
-  },
-  {
-   "judul": "[SALAH] TNI Segel Tambang Nikel Milik Keluarga Listyo Sigit di Sulawesi",
-   "url": "https://turnbackhoax.id/articles/37563-salah-tni-segel-tambang-nikel-milik-keluarga-listyo-sigit-di-sulawesi",
-   "terbit": null
-  },
-  {
-   "judul": "[SALAH] Ketua BGN Mengumumkan Kenaikan Anggaran MBG Menjadi Rp25.000 per Porsi",
-   "url": "https://turnbackhoax.id/articles/37562-salah-ketua-bgn-mengumumkan-kenaikan-anggaran-mbg-menjadi-rp25-000-per-porsi",
-   "terbit": null
-  },
-  {
-   "judul": "[SALAH] Foto Listyo Sigit Pakai Baju Tahanan",
-   "url": "https://turnbackhoax.id/articles/37537-salah-foto-listyo-sigit-pakai-baju-tahanan",
-   "terbit": null
-  },
-  {
-   "judul": "[SALAH] Perusahaan Diwajibkan Setor Dana Pesangon ke Danantara",
-   "url": "https://turnbackhoax.id/articles/37535-salah-perusahaan-diwajibkan-setor-dana-pesangon-ke-danantara",
-   "terbit": null
-  },
-  {
-   "judul": "[SALAH] Foto Sekawanan Badak Digiring TNI ke Dalam Truk",
-   "url": "https://turnbackhoax.id/articles/37528-salah-foto-sekawanan-badak-digiring-tni-ke-dalam-truk",
-   "terbit": null
-  }
- ]
+ "hoaks_terbaru": []
 }
