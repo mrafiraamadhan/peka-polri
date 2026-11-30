@@ -1,24 +1,24 @@
 {
- "diperbarui_utc": "2026-11-30T22:15:41Z",
+ "diperbarui_utc": "2026-11-30T23:07:06Z",
  "versi_aturan": "2026-10-31",
  "jalur_khusus_jenis": {
   "perkara": 6,
   "anggota": 25
  },
- "anggota_sudah_ditangani": 30,
+ "anggota_sudah_ditangani": 31,
  "jendela_jam": 72,
  "status": {
   "DARURAT": 1,
   "JALUR KHUSUS": 31,
   "TINDAK": 65,
-  "PANTAU": 130,
-  "TERCATAT": 1154
+  "PANTAU": 129,
+  "TERCATAT": 1156
  },
- "kasus_aktif": 1381,
+ "kasus_aktif": 1382,
  "topik": {
   "anggota": {
    "nama": "Perilaku anggota",
-   "kasus": 55
+   "kasus": 56
   },
   "perempuan_anak": {
    "nama": "Kekerasan terhadap perempuan dan anak",
@@ -26,7 +26,7 @@
   },
   "narkoba": {
    "nama": "Narkoba",
-   "kasus": 196
+   "kasus": 197
   },
   "penipuan": {
    "nama": "Penipuan dan kejahatan daring",
@@ -34,11 +34,11 @@
   },
   "jalanan": {
    "nama": "Kejahatan jalanan",
-   "kasus": 325
+   "kasus": 327
   },
   "konflik": {
    "nama": "Konflik dan kerumunan",
-   "kasus": 93
+   "kasus": 91
   },
   "lalulintas": {
    "nama": "Lalu lintas",
@@ -50,7 +50,7 @@
   },
   "darurat": {
    "nama": "Bencana dan keadaan darurat",
-   "kasus": 439
+   "kasus": 438
   }
  },
  "provinsi": {
@@ -83,7 +83,7 @@
    "JALUR KHUSUS": 2,
    "TINDAK": 1,
    "PANTAU": 9,
-   "TERCATAT": 40
+   "TERCATAT": 41
   },
   "92": {
    "nama": "Papua Barat Daya",
@@ -119,14 +119,14 @@
    "JALUR KHUSUS": 1,
    "TINDAK": 25,
    "PANTAU": 17,
-   "TERCATAT": 92
+   "TERCATAT": 91
   },
   "32": {
    "nama": "Jawa Barat",
    "polda": "Polda Jawa Barat",
    "TINDAK": 15,
    "PANTAU": 10,
-   "TERCATAT": 65
+   "TERCATAT": 64
   },
   "33": {
    "nama": "Jawa Tengah",
@@ -213,7 +213,7 @@
    "nama": "DKI Jakarta",
    "polda": "Polda Metro Jaya",
    "TINDAK": 2,
-   "PANTAU": 15,
+   "PANTAU": 14,
    "TERCATAT": 18
   },
   "12": {
@@ -234,7 +234,7 @@
    "nama": "DI Yogyakarta",
    "polda": "Polda DI Yogyakarta",
    "PANTAU": 5,
-   "TERCATAT": 12
+   "TERCATAT": 10
   },
   "62": {
    "nama": "Kalimantan Tengah",
@@ -300,42 +300,50 @@
    "sumber": 3
   },
   "pilah": {
-   "relevan": 9,
-   "sudah_ada": 893,
+   "relevan": 18,
+   "sudah_ada": 886,
    "hoaks": 0,
    "tidak_relevan": 3,
-   "bukan_kejadian": 3,
+   "bukan_kejadian": 1,
    "luar_negeri": 0,
-   "kasus_baru": 6,
-   "digabung": 3
+   "kasus_baru": 7,
+   "digabung": 11
   },
   "timbang": {
    "DARURAT": 1,
    "JALUR KHUSUS": 31,
    "TINDAK": 65,
-   "PANTAU": 130,
-   "TERCATAT": 1154
+   "PANTAU": 129,
+   "TERCATAT": 1156
   },
   "teruskan": {
    "polda": 33,
-   "kasus": 227
+   "kasus": 226
   },
   "kabarkan": {
-   "tanggapan_terlihat": 564,
-   "kasus": 1381,
-   "tanggapan_sejak_berita_pertama": 464,
-   "median_jeda_jam": 14.8,
-   "n_jeda": 100,
-   "melewati_batas": 94
+   "tanggapan_terlihat": 565,
+   "kasus": 1382,
+   "tanggapan_sejak_berita_pertama": 466,
+   "median_jeda_jam": 15.5,
+   "n_jeda": 99,
+   "melewati_batas": 93
   },
   "arsipkan": {
-   "baris": 14035,
+   "baris": 14042,
    "dikoreksi": 77,
    "bulan": 3,
    "hari_riwayat": 28
   }
  },
  "lonjakan_wilayah": [
+  {
+   "kode_prov": null,
+   "prov": "Tanpa lokasi",
+   "topik": "anggota",
+   "nama": "Perilaku anggota",
+   "hari_ini": 16,
+   "rata": 7.86
+  },
   {
    "kode_prov": "14",
    "prov": "Riau",
