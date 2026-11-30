@@ -1,9 +1,9 @@
 {
- "diperbarui_utc": "2026-11-30T21:24:11Z",
+ "diperbarui_utc": "2026-11-30T22:15:41Z",
  "jendela_hari": 30,
  "hari_riwayat": 28,
  "arsip_sejak_utc": "2026-10-27T13:00:00Z",
- "kasus_tanpa_polda": 5268,
+ "kasus_tanpa_polda": 5264,
  "polda": [
   {
    "polda": "Polda Jawa Timur",
@@ -40,12 +40,12 @@
     "31"
    ],
    "kasus": 550,
-   "perlu": 222,
+   "perlu": 221,
    "perlu_tanggap": 49,
-   "persen_tanggap": 22.1,
-   "tanggap": 264,
+   "persen_tanggap": 22.2,
+   "tanggap": 265,
    "jalur_khusus": 4,
-   "melewati_batas": 142,
+   "melewati_batas": 141,
    "median_jeda_jam": 7.2,
    "n_jeda": 49,
    "topik_teratas": [
@@ -68,11 +68,11 @@
    "provinsi": [
     "32"
    ],
-   "kasus": 597,
-   "perlu": 199,
+   "kasus": 601,
+   "perlu": 201,
    "perlu_tanggap": 32,
-   "persen_tanggap": 16.1,
-   "tanggap": 286,
+   "persen_tanggap": 15.9,
+   "tanggap": 288,
    "jalur_khusus": 8,
    "melewati_batas": 125,
    "median_jeda_jam": 10.4,
@@ -80,7 +80,7 @@
    "topik_teratas": [
     [
      "darurat",
-     181
+     182
     ],
     [
      "jalanan",
@@ -88,7 +88,7 @@
     ],
     [
      "narkoba",
-     58
+     60
     ]
    ]
   },
@@ -358,13 +358,13 @@
    "provinsi": [
     "51"
    ],
-   "kasus": 231,
-   "perlu": 57,
+   "kasus": 230,
+   "perlu": 56,
    "perlu_tanggap": 9,
-   "persen_tanggap": 15.8,
+   "persen_tanggap": 16.1,
    "tanggap": 90,
    "jalur_khusus": 1,
-   "melewati_batas": 44,
+   "melewati_batas": 43,
    "median_jeda_jam": 6.9,
    "n_jeda": 9,
    "topik_teratas": [
@@ -476,13 +476,13 @@
    ],
    "kasus": 165,
    "perlu": 48,
-   "perlu_tanggap": 8,
-   "persen_tanggap": 16.7,
-   "tanggap": 89,
+   "perlu_tanggap": 9,
+   "persen_tanggap": 18.8,
+   "tanggap": 90,
    "jalur_khusus": 4,
-   "melewati_batas": 35,
-   "median_jeda_jam": 13.4,
-   "n_jeda": 8,
+   "melewati_batas": 34,
+   "median_jeda_jam": 18.1,
+   "n_jeda": 9,
    "topik_teratas": [
     [
      "darurat",
@@ -677,11 +677,11 @@
    "provinsi": [
     "13"
    ],
-   "kasus": 187,
+   "kasus": 188,
    "perlu": 32,
    "perlu_tanggap": 2,
    "persen_tanggap": 6.2,
-   "tanggap": 96,
+   "tanggap": 97,
    "jalur_khusus": 4,
    "melewati_batas": 26,
    "median_jeda_jam": 9.2,
@@ -697,7 +697,7 @@
     ],
     [
      "jalanan",
-     29
+     30
     ]
    ]
   },
@@ -706,11 +706,11 @@
    "provinsi": [
     "72"
    ],
-   "kasus": 108,
+   "kasus": 106,
    "perlu": 25,
    "perlu_tanggap": 4,
    "persen_tanggap": 16.0,
-   "tanggap": 73,
+   "tanggap": 71,
    "jalur_khusus": 2,
    "melewati_batas": 19,
    "median_jeda_jam": 5.3,
@@ -718,11 +718,11 @@
    "topik_teratas": [
     [
      "narkoba",
-     36
+     35
     ],
     [
      "jalanan",
-     25
+     24
     ],
     [
      "darurat",
@@ -1273,29 +1273,6 @@
    "penanggung_jawab": "Kasat Binmas Polrestabes Surabaya bersama pemerintah daerah"
   },
   {
-   "kode_kab": "3275",
-   "kabkota": "Kota Bekasi",
-   "kode_prov": "32",
-   "provinsi": "Jawa Barat",
-   "polda": "Polda Metro Jaya",
-   "polres": "Polres Metro Bekasi Kota",
-   "topik": "jalanan",
-   "nama": "Kejahatan jalanan",
-   "kejadian": 7,
-   "kasus": 13,
-   "tanggal": [
-    "2026-11-01",
-    "2026-11-05",
-    "2026-11-14",
-    "2026-11-18",
-    "2026-11-22",
-    "2026-11-26",
-    "2026-11-30"
-   ],
-   "kejadian_ditanggapi": 3,
-   "penanggung_jawab": "Kasat Binmas Polres Metro Bekasi Kota bersama pemerintah daerah"
-  },
-  {
    "kode_kab": "3271",
    "kabkota": "Kota Bogor",
    "kode_prov": "32",
@@ -1317,6 +1294,29 @@
    ],
    "kejadian_ditanggapi": 5,
    "penanggung_jawab": "Kasat Binmas Polresta Bogor Kota bersama pemerintah daerah"
+  },
+  {
+   "kode_kab": "3203",
+   "kabkota": "Kabupaten Cianjur",
+   "kode_prov": "32",
+   "provinsi": "Jawa Barat",
+   "polda": "Polda Jawa Barat",
+   "polres": "Polres Cianjur",
+   "topik": "darurat",
+   "nama": "Bencana dan keadaan darurat",
+   "kejadian": 7,
+   "kasus": 11,
+   "tanggal": [
+    "2026-11-01",
+    "2026-11-06",
+    "2026-11-11",
+    "2026-11-16",
+    "2026-11-23",
+    "2026-11-26",
+    "2026-12-01"
+   ],
+   "kejadian_ditanggapi": 3,
+   "penanggung_jawab": "Kasat Binmas Polres Cianjur bersama pemerintah daerah"
   },
   {
    "kode_kab": "3515",
@@ -1675,6 +1675,28 @@
    "penanggung_jawab": "Kasat Binmas Polres Gayo Lues bersama pemerintah daerah"
   },
   {
+   "kode_kab": "3275",
+   "kabkota": "Kota Bekasi",
+   "kode_prov": "32",
+   "provinsi": "Jawa Barat",
+   "polda": "Polda Metro Jaya",
+   "polres": "Polres Metro Bekasi Kota",
+   "topik": "jalanan",
+   "nama": "Kejahatan jalanan",
+   "kejadian": 6,
+   "kasus": 12,
+   "tanggal": [
+    "2026-11-05",
+    "2026-11-14",
+    "2026-11-18",
+    "2026-11-22",
+    "2026-11-26",
+    "2026-11-30"
+   ],
+   "kejadian_ditanggapi": 3,
+   "penanggung_jawab": "Kasat Binmas Polres Metro Bekasi Kota bersama pemerintah daerah"
+  },
+  {
    "kode_kab": "3174",
    "kabkota": "Kota Jakarta Barat",
    "kode_prov": "31",
@@ -1805,28 +1827,6 @@
    ],
    "kejadian_ditanggapi": 3,
    "penanggung_jawab": "Kasat Binmas Polres Probolinggo Kota bersama pemerintah daerah"
-  },
-  {
-   "kode_kab": "3203",
-   "kabkota": "Kabupaten Cianjur",
-   "kode_prov": "32",
-   "provinsi": "Jawa Barat",
-   "polda": "Polda Jawa Barat",
-   "polres": "Polres Cianjur",
-   "topik": "darurat",
-   "nama": "Bencana dan keadaan darurat",
-   "kejadian": 6,
-   "kasus": 10,
-   "tanggal": [
-    "2026-11-01",
-    "2026-11-06",
-    "2026-11-11",
-    "2026-11-16",
-    "2026-11-23",
-    "2026-11-26"
-   ],
-   "kejadian_ditanggapi": 2,
-   "penanggung_jawab": "Kasat Binmas Polres Cianjur bersama pemerintah daerah"
   },
   {
    "kode_kab": "3205",
@@ -2014,7 +2014,7 @@
    "topik": "narkoba",
    "nama": "Narkoba",
    "kejadian": 6,
-   "kasus": 6,
+   "kasus": 7,
    "tanggal": [
     "2026-11-06",
     "2026-11-09",
