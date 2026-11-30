@@ -1,40 +1,40 @@
 {
- "diperbarui_utc": "2026-11-30T19:49:04Z",
+ "diperbarui_utc": "2026-11-30T20:40:27Z",
  "sumber": {
   "Berita daring (Google News RSS)": {
-   "dicek_utc": "2026-11-30T19:49:33Z",
+   "dicek_utc": "2026-11-30T20:40:56Z",
    "ok": true,
    "n": 908,
    "pesan": "10 dari 10 kueri berhasil",
    "berkas": "kasus_terkini.json"
   },
   "Daftar hoaks TurnBackHoax (MAFINDO)": {
-   "dicek_utc": "2026-11-30T19:49:34Z",
+   "dicek_utc": "2026-11-30T20:40:57Z",
    "ok": true,
    "n": 10,
    "pesan": "10 klaim terbaru",
    "berkas": "ringkasan.json"
   },
   "Gempa BMKG": {
-   "dicek_utc": "2026-11-30T19:49:35Z",
+   "dicek_utc": "2026-11-30T20:40:58Z",
    "ok": true,
    "n": 3,
    "pesan": "3 dari 3 berkas",
    "berkas": "bmkg.json"
   },
   "Volume berita GDELT (90 hari)": {
-   "dicek_utc": "2026-11-30T19:49:54Z",
-   "ok": false,
+   "dicek_utc": "2026-11-30T20:41:42Z",
+   "ok": true,
    "n": 9,
-   "pesan": "0 dari 6 topik diperbarui; topik lain memakai deret terakhir (GDELT membatasi permintaan (429))",
+   "pesan": "1 dari 6 topik diperbarui; topik lain memakai deret terakhir (GDELT membatasi permintaan (429))",
    "berkas": "gdelt_tren.json"
   }
  },
  "log": [
-  "19:49:04 PEKA mulai 2026-11-30T19:49:04Z ",
-  "19:49:33 dengar berita: 908 artikel dari 10 kueri (Google ok 10, Bing 0)",
-  "19:49:54 dengar GDELT: 0/6 topik diperbarui | berhenti: GDELT membatasi permintaan (429)",
-  "19:49:54 pilah: {'masuk': 908, 'sudah_ada': 882, 'tidak_relevan': 6, 'bukan_kejadian': 9, 'gabung': 8, 'kasus_baru': 3, 'relevan': 11}",
-  "19:49:54 papan Polda: 38 Polda berkasus | titik rawan: 518"
+  "20:40:27 PEKA mulai 2026-11-30T20:40:27Z ",
+  "20:40:56 dengar berita: 908 artikel dari 10 kueri (Google ok 10, Bing 0)",
+  "20:41:42 dengar GDELT: 1/6 topik diperbarui | berhenti: GDELT membatasi permintaan (429)",
+  "20:41:42 pilah: {'masuk': 908, 'sudah_ada': 899, 'tidak_relevan': 4, 'gabung': 1, 'kasus_baru': 4, 'relevan': 5}",
+  "20:41:42 papan Polda: 38 Polda berkasus | titik rawan: 518"
  ]
 }
