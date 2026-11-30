@@ -1,20 +1,20 @@
 {
- "diperbarui_utc": "2026-11-30T05:29:53Z",
+ "diperbarui_utc": "2026-11-30T06:21:19Z",
  "versi_aturan": "2026-10-31",
  "jalur_khusus_jenis": {
   "perkara": 5,
-  "anggota": 32
+  "anggota": 33
  },
- "anggota_sudah_ditangani": 22,
+ "anggota_sudah_ditangani": 21,
  "jendela_jam": 72,
  "status": {
   "DARURAT": 1,
-  "JALUR KHUSUS": 37,
+  "JALUR KHUSUS": 38,
   "TINDAK": 64,
-  "PANTAU": 111,
-  "TERCATAT": 1150
+  "PANTAU": 110,
+  "TERCATAT": 1149
  },
- "kasus_aktif": 1363,
+ "kasus_aktif": 1362,
  "topik": {
   "anggota": {
    "nama": "Perilaku anggota",
@@ -22,23 +22,23 @@
   },
   "perempuan_anak": {
    "nama": "Kekerasan terhadap perempuan dan anak",
-   "kasus": 95
+   "kasus": 93
   },
   "narkoba": {
    "nama": "Narkoba",
-   "kasus": 192
+   "kasus": 196
   },
   "penipuan": {
    "nama": "Penipuan dan kejahatan daring",
-   "kasus": 78
+   "kasus": 81
   },
   "jalanan": {
    "nama": "Kejahatan jalanan",
-   "kasus": 305
+   "kasus": 303
   },
   "konflik": {
    "nama": "Konflik dan kerumunan",
-   "kasus": 95
+   "kasus": 92
   },
   "lalulintas": {
    "nama": "Lalu lintas",
@@ -50,7 +50,7 @@
   },
   "darurat": {
    "nama": "Bencana dan keadaan darurat",
-   "kasus": 448
+   "kasus": 447
   }
  },
  "provinsi": {
@@ -61,7 +61,7 @@
    "JALUR KHUSUS": 1,
    "TINDAK": 22,
    "PANTAU": 15,
-   "TERCATAT": 95
+   "TERCATAT": 93
   },
   "53": {
    "nama": "Nusa Tenggara Timur",
@@ -83,8 +83,8 @@
    "polda": "Polda Aceh",
    "JALUR KHUSUS": 3,
    "TINDAK": 1,
-   "PANTAU": 10,
-   "TERCATAT": 42
+   "PANTAU": 9,
+   "TERCATAT": 41
   },
   "19": {
    "nama": "Kepulauan Bangka Belitung",
@@ -106,14 +106,14 @@
    "polda": "Polda Riau",
    "JALUR KHUSUS": 2,
    "PANTAU": 8,
-   "TERCATAT": 24
+   "TERCATAT": 26
   },
   "72": {
    "nama": "Sulawesi Tengah",
    "polda": "Polda Sulawesi Tengah",
    "JALUR KHUSUS": 1,
    "PANTAU": 1,
-   "TERCATAT": 9
+   "TERCATAT": 8
   },
   "16": {
    "nama": "Sumatera Selatan",
@@ -135,14 +135,14 @@
    "polda": "Polda Jawa Barat",
    "TINDAK": 9,
    "PANTAU": 12,
-   "TERCATAT": 67
+   "TERCATAT": 63
   },
   "33": {
    "nama": "Jawa Tengah",
    "polda": "Polda Jawa Tengah",
    "TINDAK": 3,
    "PANTAU": 4,
-   "TERCATAT": 44
+   "TERCATAT": 43
   },
   "12": {
    "nama": "Sumatera Utara",
@@ -155,8 +155,8 @@
    "nama": "Jambi",
    "polda": "Polda Jambi",
    "TINDAK": 1,
-   "PANTAU": 2,
-   "TERCATAT": 10
+   "PANTAU": 1,
+   "TERCATAT": 11
   },
   "95": {
    "nama": "Papua Selatan",
@@ -170,7 +170,7 @@
    "polda": "Polda Maluku Utara",
    "TINDAK": 1,
    "PANTAU": 3,
-   "TERCATAT": 2
+   "TERCATAT": 1
   },
   "21": {
    "nama": "Kepulauan Riau",
@@ -196,14 +196,14 @@
    "nama": "Banten",
    "polda": "Polda Banten",
    "TINDAK": 3,
-   "PANTAU": 3,
+   "PANTAU": 4,
    "TERCATAT": 36
   },
   "74": {
    "nama": "Sulawesi Tenggara",
    "polda": "Polda Sulawesi Tenggara",
    "TINDAK": 1,
-   "PANTAU": 4,
+   "PANTAU": 5,
    "TERCATAT": 11
   },
   "96": {
@@ -216,7 +216,7 @@
    "polda": "Polda Lampung",
    "TINDAK": 1,
    "PANTAU": 1,
-   "TERCATAT": 18
+   "TERCATAT": 17
   },
   "17": {
    "nama": "Bengkulu",
@@ -235,8 +235,8 @@
    "nama": "DKI Jakarta",
    "polda": "Polda Metro Jaya",
    "TINDAK": 2,
-   "PANTAU": 6,
-   "TERCATAT": 25
+   "PANTAU": 4,
+   "TERCATAT": 26
   },
   "34": {
    "nama": "DI Yogyakarta",
@@ -259,7 +259,7 @@
   "64": {
    "nama": "Kalimantan Timur",
    "polda": "Polda Kalimantan Timur",
-   "PANTAU": 3,
+   "PANTAU": 4,
    "TERCATAT": 18
   },
   "76": {
@@ -304,24 +304,24 @@
  "langkah": {
   "dengar": {
    "artikel": 903,
-   "sumber": 3
+   "sumber": 2
   },
   "pilah": {
-   "relevan": 144,
-   "sudah_ada": 664,
-   "hoaks": 2,
-   "tidak_relevan": 18,
-   "bukan_kejadian": 71,
-   "luar_negeri": 4,
-   "kasus_baru": 65,
-   "digabung": 79
+   "relevan": 52,
+   "sudah_ada": 821,
+   "hoaks": 0,
+   "tidak_relevan": 11,
+   "bukan_kejadian": 19,
+   "luar_negeri": 0,
+   "kasus_baru": 22,
+   "digabung": 30
   },
   "timbang": {
    "DARURAT": 1,
-   "JALUR KHUSUS": 37,
+   "JALUR KHUSUS": 38,
    "TINDAK": 64,
-   "PANTAU": 111,
-   "TERCATAT": 1150
+   "PANTAU": 110,
+   "TERCATAT": 1149
   },
   "teruskan": {
    "polda": 33,
@@ -329,14 +329,14 @@
   },
   "kabarkan": {
    "tanggapan_terlihat": 532,
-   "kasus": 1363,
+   "kasus": 1362,
    "tanggapan_sejak_berita_pertama": 439,
-   "median_jeda_jam": 12.8,
+   "median_jeda_jam": 13.5,
    "n_jeda": 93,
-   "melewati_batas": 92
+   "melewati_batas": 89
   },
   "arsipkan": {
-   "baris": 13744,
+   "baris": 13766,
    "dikoreksi": 77,
    "bulan": 2,
    "hari_riwayat": 28
@@ -349,7 +349,7 @@
    "topik": "lalulintas",
    "nama": "Lalu lintas",
    "hari_ini": 8,
-   "rata": 3.14
+   "rata": 3.18
   },
   {
    "kode_prov": "35",
@@ -363,36 +363,5 @@
  "lonjakan_nasional": [],
  "hari_riwayat": 28,
  "gempa_darurat": [],
- "hoaks_terbaru": [
-  {
-   "judul": "[SALAH] TNI Segel Tambang Nikel Milik Keluarga Listyo Sigit di Sulawesi",
-   "url": "https://turnbackhoax.id/articles/37563-salah-tni-segel-tambang-nikel-milik-keluarga-listyo-sigit-di-sulawesi",
-   "terbit": null
-  },
-  {
-   "judul": "[SALAH] Ketua BGN Mengumumkan Kenaikan Anggaran MBG Menjadi Rp25.000 per Porsi",
-   "url": "https://turnbackhoax.id/articles/37562-salah-ketua-bgn-mengumumkan-kenaikan-anggaran-mbg-menjadi-rp25-000-per-porsi",
-   "terbit": null
-  },
-  {
-   "judul": "[SALAH] Foto Listyo Sigit Pakai Baju Tahanan",
-   "url": "https://turnbackhoax.id/articles/37537-salah-foto-listyo-sigit-pakai-baju-tahanan",
-   "terbit": null
-  },
-  {
-   "judul": "[SALAH] Perusahaan Diwajibkan Setor Dana Pesangon ke Danantara",
-   "url": "https://turnbackhoax.id/articles/37535-salah-perusahaan-diwajibkan-setor-dana-pesangon-ke-danantara",
-   "terbit": null
-  },
-  {
-   "judul": "[SALAH] Foto Sekawanan Badak Digiring TNI ke Dalam Truk",
-   "url": "https://turnbackhoax.id/articles/37528-salah-foto-sekawanan-badak-digiring-tni-ke-dalam-truk",
-   "terbit": null
-  },
-  {
-   "judul": "[SALAH] Foto Listyo Sigit Sakit di Dalam Penjara",
-   "url": "https://turnbackhoax.id/articles/37527-salah-foto-listyo-sigit-sakit-di-dalam-penjara",
-   "terbit": null
-  }
- ]
+ "hoaks_terbaru": []
 }
