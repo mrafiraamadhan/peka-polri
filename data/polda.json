@@ -1,9 +1,9 @@
 {
- "diperbarui_utc": "2026-11-30T00:08:14Z",
+ "diperbarui_utc": "2026-11-30T00:59:36Z",
  "jendela_hari": 30,
  "hari_riwayat": 28,
  "arsip_sejak_utc": "2026-10-27T13:00:00Z",
- "kasus_tanpa_polda": 5236,
+ "kasus_tanpa_polda": 5240,
  "polda": [
   {
    "polda": "Polda Jawa Timur",
@@ -69,9 +69,9 @@
     "32"
    ],
    "kasus": 591,
-   "perlu": 196,
+   "perlu": 197,
    "perlu_tanggap": 30,
-   "persen_tanggap": 15.3,
+   "persen_tanggap": 15.2,
    "tanggap": 278,
    "jalur_khusus": 8,
    "melewati_batas": 129,
@@ -80,7 +80,7 @@
    "topik_teratas": [
     [
      "darurat",
-     184
+     183
     ],
     [
      "jalanan",
@@ -97,11 +97,11 @@
    "provinsi": [
     "33"
    ],
-   "kasus": 492,
+   "kasus": 491,
    "perlu": 173,
    "perlu_tanggap": 26,
    "persen_tanggap": 15.0,
-   "tanggap": 228,
+   "tanggap": 227,
    "jalur_khusus": 13,
    "melewati_batas": 113,
    "median_jeda_jam": 6.3,
@@ -109,7 +109,7 @@
    "topik_teratas": [
     [
      "darurat",
-     140
+     139
     ],
     [
      "jalanan",
@@ -126,13 +126,13 @@
    "provinsi": [
     "34"
    ],
-   "kasus": 230,
-   "perlu": 119,
+   "kasus": 229,
+   "perlu": 118,
    "perlu_tanggap": 28,
-   "persen_tanggap": 23.5,
+   "persen_tanggap": 23.7,
    "tanggap": 124,
    "jalur_khusus": 8,
-   "melewati_batas": 87,
+   "melewati_batas": 86,
    "median_jeda_jam": 13.2,
    "n_jeda": 28,
    "topik_teratas": [
@@ -146,7 +146,7 @@
     ],
     [
      "lalulintas",
-     19
+     18
     ]
    ]
   },
@@ -470,6 +470,35 @@
    ]
   },
   {
+   "polda": "Polda Kepulauan Riau",
+   "provinsi": [
+    "21"
+   ],
+   "kasus": 115,
+   "perlu": 48,
+   "perlu_tanggap": 6,
+   "persen_tanggap": 12.5,
+   "tanggap": 65,
+   "jalur_khusus": 8,
+   "melewati_batas": 30,
+   "median_jeda_jam": 29.2,
+   "n_jeda": 6,
+   "topik_teratas": [
+    [
+     "narkoba",
+     34
+    ],
+    [
+     "jalanan",
+     23
+    ],
+    [
+     "lalulintas",
+     12
+    ]
+   ]
+  },
+  {
    "polda": "Polda Kalimantan Barat",
    "provinsi": [
     "61"
@@ -499,40 +528,11 @@
    ]
   },
   {
-   "polda": "Polda Kepulauan Riau",
-   "provinsi": [
-    "21"
-   ],
-   "kasus": 115,
-   "perlu": 47,
-   "perlu_tanggap": 6,
-   "persen_tanggap": 12.8,
-   "tanggap": 66,
-   "jalur_khusus": 8,
-   "melewati_batas": 30,
-   "median_jeda_jam": 29.2,
-   "n_jeda": 6,
-   "topik_teratas": [
-    [
-     "narkoba",
-     34
-    ],
-    [
-     "jalanan",
-     23
-    ],
-    [
-     "anggota",
-     13
-    ]
-   ]
-  },
-  {
    "polda": "Polda Kalimantan Tengah",
    "provinsi": [
     "62"
    ],
-   "kasus": 150,
+   "kasus": 149,
    "perlu": 39,
    "perlu_tanggap": 6,
    "persen_tanggap": 15.4,
@@ -548,7 +548,7 @@
     ],
     [
      "darurat",
-     33
+     32
     ],
     [
      "jalanan",
@@ -1296,29 +1296,6 @@
    "penanggung_jawab": "Kasat Binmas Polresta Bogor Kota bersama pemerintah daerah"
   },
   {
-   "kode_kab": "3301",
-   "kabkota": "Kabupaten Cilacap",
-   "kode_prov": "33",
-   "provinsi": "Jawa Tengah",
-   "polda": "Polda Jawa Tengah",
-   "polres": "Polresta Cilacap",
-   "topik": "darurat",
-   "nama": "Bencana dan keadaan darurat",
-   "kejadian": 7,
-   "kasus": 12,
-   "tanggal": [
-    "2026-10-31",
-    "2026-11-03",
-    "2026-11-07",
-    "2026-11-13",
-    "2026-11-20",
-    "2026-11-26",
-    "2026-11-29"
-   ],
-   "kejadian_ditanggapi": 2,
-   "penanggung_jawab": "Kasat Binmas Polresta Cilacap bersama pemerintah daerah"
-  },
-  {
    "kode_kab": "3515",
    "kabkota": "Kabupaten Sidoarjo",
    "kode_prov": "35",
@@ -1718,6 +1695,28 @@
    "penanggung_jawab": "Kasat Binmas Polresta Padang bersama pemerintah daerah"
   },
   {
+   "kode_kab": "3301",
+   "kabkota": "Kabupaten Cilacap",
+   "kode_prov": "33",
+   "provinsi": "Jawa Tengah",
+   "polda": "Polda Jawa Tengah",
+   "polres": "Polresta Cilacap",
+   "topik": "darurat",
+   "nama": "Bencana dan keadaan darurat",
+   "kejadian": 6,
+   "kasus": 11,
+   "tanggal": [
+    "2026-11-03",
+    "2026-11-07",
+    "2026-11-13",
+    "2026-11-20",
+    "2026-11-26",
+    "2026-11-29"
+   ],
+   "kejadian_ditanggapi": 1,
+   "penanggung_jawab": "Kasat Binmas Polresta Cilacap bersama pemerintah daerah"
+  },
+  {
    "kode_kab": "1212",
    "kabkota": "Kabupaten Deli Serdang",
    "kode_prov": "12",
@@ -1870,6 +1869,28 @@
    ],
    "kejadian_ditanggapi": 0,
    "penanggung_jawab": "Kasat Binmas Polresta Samarinda bersama pemerintah daerah"
+  },
+  {
+   "kode_kab": "2171",
+   "kabkota": "Kota Batam",
+   "kode_prov": "21",
+   "provinsi": "Kepulauan Riau",
+   "polda": "Polda Kepulauan Riau",
+   "polres": "Polresta Barelang",
+   "topik": "lalulintas",
+   "nama": "Lalu lintas",
+   "kejadian": 6,
+   "kasus": 9,
+   "tanggal": [
+    "2026-10-31",
+    "2026-11-04",
+    "2026-11-09",
+    "2026-11-15",
+    "2026-11-19",
+    "2026-11-30"
+   ],
+   "kejadian_ditanggapi": 3,
+   "penanggung_jawab": "Kasat Binmas Polresta Barelang bersama pemerintah daerah"
   },
   {
    "kode_kab": "1571",
@@ -2400,27 +2421,6 @@
    ],
    "kejadian_ditanggapi": 5,
    "penanggung_jawab": "Kasat Binmas Polres Tanggamus bersama pemerintah daerah"
-  },
-  {
-   "kode_kab": "8171",
-   "kabkota": "Kota Ambon",
-   "kode_prov": "81",
-   "provinsi": "Maluku",
-   "polda": "Polda Maluku",
-   "polres": "Polresta Pulau Ambon dan Pulau-Pulau Lease",
-   "topik": "narkoba",
-   "nama": "Narkoba",
-   "kejadian": 5,
-   "kasus": 11,
-   "tanggal": [
-    "2026-10-31",
-    "2026-11-12",
-    "2026-11-16",
-    "2026-11-20",
-    "2026-11-24"
-   ],
-   "kejadian_ditanggapi": 5,
-   "penanggung_jawab": "Kasat Binmas Polresta Pulau Ambon dan Pulau-Pulau Lease bersama pemerintah daerah"
   }
  ],
  "aturan_rawan": {

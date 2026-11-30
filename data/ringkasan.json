@@ -1,48 +1,48 @@
 {
- "diperbarui_utc": "2026-11-30T00:08:14Z",
+ "diperbarui_utc": "2026-11-30T00:59:36Z",
  "versi_aturan": "2026-10-31",
  "jalur_khusus_jenis": {
   "perkara": 6,
   "anggota": 34
  },
- "anggota_sudah_ditangani": 21,
+ "anggota_sudah_ditangani": 22,
  "jendela_jam": 72,
  "status": {
   "DARURAT": 0,
   "JALUR KHUSUS": 40,
-  "TINDAK": 67,
-  "PANTAU": 109,
-  "TERCATAT": 1155
+  "TINDAK": 68,
+  "PANTAU": 108,
+  "TERCATAT": 1154
  },
- "kasus_aktif": 1371,
+ "kasus_aktif": 1370,
  "topik": {
   "anggota": {
    "nama": "Perilaku anggota",
-   "kasus": 56
+   "kasus": 57
   },
   "perempuan_anak": {
    "nama": "Kekerasan terhadap perempuan dan anak",
-   "kasus": 95
+   "kasus": 96
   },
   "narkoba": {
    "nama": "Narkoba",
-   "kasus": 204
+   "kasus": 202
   },
   "penipuan": {
    "nama": "Penipuan dan kejahatan daring",
-   "kasus": 79
+   "kasus": 81
   },
   "jalanan": {
    "nama": "Kejahatan jalanan",
-   "kasus": 303
+   "kasus": 298
   },
   "konflik": {
    "nama": "Konflik dan kerumunan",
-   "kasus": 95
+   "kasus": 96
   },
   "lalulintas": {
    "nama": "Lalu lintas",
-   "kasus": 90
+   "kasus": 93
   },
   "layanan": {
    "nama": "Layanan kepolisian",
@@ -50,7 +50,7 @@
   },
   "darurat": {
    "nama": "Bencana dan keadaan darurat",
-   "kasus": 446
+   "kasus": 444
   }
  },
  "provinsi": {
@@ -58,7 +58,7 @@
    "nama": "Nusa Tenggara Timur",
    "polda": "Polda Nusa Tenggara Timur",
    "JALUR KHUSUS": 5,
-   "PANTAU": 2,
+   "PANTAU": 1,
    "TERCATAT": 8
   },
   "73": {
@@ -85,13 +85,20 @@
    "PANTAU": 1,
    "TERCATAT": 2
   },
+  "92": {
+   "nama": "Papua Barat Daya",
+   "polda": "Polda yang membawahi Papua Barat Daya",
+   "JALUR KHUSUS": 1,
+   "PANTAU": 1,
+   "TERCATAT": 1
+  },
   "35": {
    "nama": "Jawa Timur",
    "polda": "Polda Jawa Timur",
    "JALUR KHUSUS": 2,
    "TINDAK": 23,
    "PANTAU": 15,
-   "TERCATAT": 97
+   "TERCATAT": 96
   },
   "14": {
    "nama": "Riau",
@@ -115,13 +122,6 @@
    "PANTAU": 5,
    "TERCATAT": 12
   },
-  "92": {
-   "nama": "Papua Barat Daya",
-   "polda": "Polda yang membawahi Papua Barat Daya",
-   "JALUR KHUSUS": 1,
-   "PANTAU": 1,
-   "TERCATAT": 1
-  },
   "94": {
    "nama": "Papua",
    "polda": "Polda Papua",
@@ -134,7 +134,7 @@
    "polda": "Polda Jawa Barat",
    "TINDAK": 10,
    "PANTAU": 11,
-   "TERCATAT": 68
+   "TERCATAT": 66
   },
   "33": {
    "nama": "Jawa Tengah",
@@ -148,7 +148,7 @@
    "polda": "Polda Sumatera Utara",
    "TINDAK": 2,
    "PANTAU": 3,
-   "TERCATAT": 35
+   "TERCATAT": 34
   },
   "15": {
    "nama": "Jambi",
@@ -174,7 +174,7 @@
   "21": {
    "nama": "Kepulauan Riau",
    "polda": "Polda Kepulauan Riau",
-   "TINDAK": 2,
+   "TINDAK": 3,
    "PANTAU": 2,
    "TERCATAT": 3
   },
@@ -190,7 +190,7 @@
    "polda": "Polda Banten",
    "TINDAK": 3,
    "PANTAU": 3,
-   "TERCATAT": 36
+   "TERCATAT": 35
   },
   "74": {
    "nama": "Sulawesi Tenggara",
@@ -229,7 +229,7 @@
    "polda": "Polda Metro Jaya",
    "TINDAK": 2,
    "PANTAU": 6,
-   "TERCATAT": 24
+   "TERCATAT": 22
   },
   "34": {
    "nama": "DI Yogyakarta",
@@ -247,7 +247,7 @@
    "nama": "Kalimantan Tengah",
    "polda": "Polda Kalimantan Tengah",
    "PANTAU": 2,
-   "TERCATAT": 13
+   "TERCATAT": 12
   },
   "64": {
    "nama": "Kalimantan Timur",
@@ -300,40 +300,40 @@
  },
  "langkah": {
   "dengar": {
-   "artikel": 892,
+   "artikel": 895,
    "sumber": 3
   },
   "pilah": {
-   "relevan": 31,
-   "sudah_ada": 857,
-   "hoaks": 1,
-   "tidak_relevan": 0,
-   "bukan_kejadian": 3,
+   "relevan": 24,
+   "sudah_ada": 856,
+   "hoaks": 0,
+   "tidak_relevan": 6,
+   "bukan_kejadian": 9,
    "luar_negeri": 0,
-   "kasus_baru": 7,
-   "digabung": 24
+   "kasus_baru": 10,
+   "digabung": 14
   },
   "timbang": {
    "DARURAT": 0,
    "JALUR KHUSUS": 40,
-   "TINDAK": 67,
-   "PANTAU": 109,
-   "TERCATAT": 1155
+   "TINDAK": 68,
+   "PANTAU": 108,
+   "TERCATAT": 1154
   },
   "teruskan": {
    "polda": 31,
    "kasus": 216
   },
   "kabarkan": {
-   "tanggapan_terlihat": 538,
-   "kasus": 1371,
-   "tanggapan_sejak_berita_pertama": 444,
+   "tanggapan_terlihat": 536,
+   "kasus": 1370,
+   "tanggapan_sejak_berita_pertama": 442,
    "median_jeda_jam": 13.4,
    "n_jeda": 94,
-   "melewati_batas": 97
+   "melewati_batas": 95
   },
   "arsipkan": {
-   "baris": 13633,
+   "baris": 13643,
    "dikoreksi": 77,
    "bulan": 2,
    "hari_riwayat": 28
@@ -354,7 +354,7 @@
    "topik": "konflik",
    "nama": "Konflik dan kerumunan",
    "hari_ini": 7,
-   "rata": 0.82
+   "rata": 0.89
   }
  ],
  "lonjakan_nasional": [],
