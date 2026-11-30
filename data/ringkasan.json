@@ -1,40 +1,40 @@
 {
- "diperbarui_utc": "2026-11-30T12:44:17Z",
+ "diperbarui_utc": "2026-11-30T13:35:39Z",
  "versi_aturan": "2026-10-31",
  "jalur_khusus_jenis": {
   "perkara": 5,
-  "anggota": 27
+  "anggota": 26
  },
  "anggota_sudah_ditangani": 23,
  "jendela_jam": 72,
  "status": {
-  "DARURAT": 1,
-  "JALUR KHUSUS": 32,
-  "TINDAK": 60,
-  "PANTAU": 123,
-  "TERCATAT": 1126
+  "DARURAT": 0,
+  "JALUR KHUSUS": 31,
+  "TINDAK": 59,
+  "PANTAU": 122,
+  "TERCATAT": 1111
  },
- "kasus_aktif": 1342,
+ "kasus_aktif": 1323,
  "topik": {
   "anggota": {
    "nama": "Perilaku anggota",
-   "kasus": 50
+   "kasus": 49
   },
   "perempuan_anak": {
    "nama": "Kekerasan terhadap perempuan dan anak",
-   "kasus": 87
+   "kasus": 86
   },
   "narkoba": {
    "nama": "Narkoba",
-   "kasus": 193
+   "kasus": 188
   },
   "penipuan": {
    "nama": "Penipuan dan kejahatan daring",
-   "kasus": 85
+   "kasus": 84
   },
   "jalanan": {
    "nama": "Kejahatan jalanan",
-   "kasus": 305
+   "kasus": 300
   },
   "konflik": {
    "nama": "Konflik dan kerumunan",
@@ -42,7 +42,7 @@
   },
   "lalulintas": {
    "nama": "Lalu lintas",
-   "kasus": 92
+   "kasus": 90
   },
   "layanan": {
    "nama": "Layanan kepolisian",
@@ -50,19 +50,10 @@
   },
   "darurat": {
    "nama": "Bencana dan keadaan darurat",
-   "kasus": 442
+   "kasus": 438
   }
  },
  "provinsi": {
-  "35": {
-   "nama": "Jawa Timur",
-   "polda": "Polda Jawa Timur",
-   "DARURAT": 1,
-   "JALUR KHUSUS": 1,
-   "TINDAK": 24,
-   "PANTAU": 14,
-   "TERCATAT": 92
-  },
   "53": {
    "nama": "Nusa Tenggara Timur",
    "polda": "Polda Nusa Tenggara Timur",
@@ -84,7 +75,7 @@
    "JALUR KHUSUS": 3,
    "TINDAK": 1,
    "PANTAU": 8,
-   "TERCATAT": 35
+   "TERCATAT": 34
   },
   "19": {
    "nama": "Kepulauan Bangka Belitung",
@@ -106,7 +97,7 @@
    "polda": "Polda Riau",
    "JALUR KHUSUS": 1,
    "PANTAU": 13,
-   "TERCATAT": 20
+   "TERCATAT": 19
   },
   "72": {
    "nama": "Sulawesi Tengah",
@@ -120,7 +111,7 @@
    "polda": "Polda Sumatera Selatan",
    "JALUR KHUSUS": 1,
    "TINDAK": 1,
-   "PANTAU": 3,
+   "PANTAU": 2,
    "TERCATAT": 11
   },
   "94": {
@@ -129,6 +120,14 @@
    "JALUR KHUSUS": 1,
    "PANTAU": 1,
    "TERCATAT": 3
+  },
+  "35": {
+   "nama": "Jawa Timur",
+   "polda": "Polda Jawa Timur",
+   "JALUR KHUSUS": 1,
+   "TINDAK": 24,
+   "PANTAU": 14,
+   "TERCATAT": 92
   },
   "32": {
    "nama": "Jawa Barat",
@@ -176,7 +175,7 @@
    "polda": "Polda Banten",
    "TINDAK": 1,
    "PANTAU": 3,
-   "TERCATAT": 39
+   "TERCATAT": 38
   },
   "74": {
    "nama": "Sulawesi Tenggara",
@@ -188,7 +187,7 @@
   "96": {
    "nama": "Papua Tengah",
    "polda": "Polda yang membawahi Papua Tengah",
-   "TINDAK": 2,
+   "TINDAK": 1,
    "PANTAU": 1
   },
   "18": {
@@ -230,7 +229,7 @@
    "polda": "Polda Sumatera Utara",
    "TINDAK": 1,
    "PANTAU": 5,
-   "TERCATAT": 28
+   "TERCATAT": 27
   },
   "13": {
    "nama": "Sumatera Barat",
@@ -249,19 +248,19 @@
    "nama": "Kalimantan Tengah",
    "polda": "Polda Kalimantan Tengah",
    "PANTAU": 1,
-   "TERCATAT": 12
+   "TERCATAT": 11
   },
   "63": {
    "nama": "Kalimantan Selatan",
    "polda": "Polda Kalimantan Selatan",
    "PANTAU": 1,
-   "TERCATAT": 7
+   "TERCATAT": 6
   },
   "64": {
    "nama": "Kalimantan Timur",
    "polda": "Polda Kalimantan Timur",
    "PANTAU": 6,
-   "TERCATAT": 17
+   "TERCATAT": 16
   },
   "76": {
    "nama": "Sulawesi Barat",
@@ -299,37 +298,37 @@
  },
  "langkah": {
   "dengar": {
-   "artikel": 905,
-   "sumber": 3
+   "artikel": 0,
+   "sumber": 2
   },
   "pilah": {
-   "relevan": 90,
-   "sudah_ada": 746,
+   "relevan": 0,
+   "sudah_ada": 0,
    "hoaks": 0,
-   "tidak_relevan": 31,
-   "bukan_kejadian": 33,
-   "luar_negeri": 5,
-   "kasus_baru": 44,
-   "digabung": 46
+   "tidak_relevan": 0,
+   "bukan_kejadian": 0,
+   "luar_negeri": 0,
+   "kasus_baru": 0,
+   "digabung": 0
   },
   "timbang": {
-   "DARURAT": 1,
-   "JALUR KHUSUS": 32,
-   "TINDAK": 60,
-   "PANTAU": 123,
-   "TERCATAT": 1126
+   "DARURAT": 0,
+   "JALUR KHUSUS": 31,
+   "TINDAK": 59,
+   "PANTAU": 122,
+   "TERCATAT": 1111
   },
   "teruskan": {
    "polda": 33,
-   "kasus": 216
+   "kasus": 212
   },
   "kabarkan": {
-   "tanggapan_terlihat": 542,
-   "kasus": 1342,
-   "tanggapan_sejak_berita_pertama": 444,
-   "median_jeda_jam": 14.4,
-   "n_jeda": 98,
-   "melewati_batas": 92
+   "tanggapan_terlihat": 533,
+   "kasus": 1323,
+   "tanggapan_sejak_berita_pertama": 436,
+   "median_jeda_jam": 14.6,
+   "n_jeda": 97,
+   "melewati_batas": 96
   },
   "arsipkan": {
    "baris": 13930,
@@ -339,14 +338,6 @@
   }
  },
  "lonjakan_wilayah": [
-  {
-   "kode_prov": "35",
-   "prov": "Jawa Timur",
-   "topik": "konflik",
-   "nama": "Konflik dan kerumunan",
-   "hari_ini": 5,
-   "rata": 0.89
-  },
   {
    "kode_prov": "61",
    "prov": "Kalimantan Barat",
@@ -377,6 +368,16 @@
  "gempa_darurat": [],
  "hoaks_terbaru": [
   {
+   "judul": "[SALAH] Gibran Kembali ke Istana Wapres Setelah Mengundurkan Diri",
+   "url": "https://turnbackhoax.id/articles/37575-salah-gibran-kembali-ke-istana-wapres-setelah-mengundurkan-diri",
+   "terbit": null
+  },
+  {
+   "judul": "[SALAH] Foto Gibran Dibuang di Truk Sampah",
+   "url": "https://turnbackhoax.id/articles/37574-salah-foto-gibran-dibuang-di-truk-sampah",
+   "terbit": null
+  },
+  {
    "judul": "[SALAH] Polisi Tangkap Raffi Ahmad Usai Terungkap Kontrak dengan Dua Kementerian",
    "url": "https://turnbackhoax.id/articles/37573-salah-polisi-tangkap-raffi-ahmad-usai-terungkap-kontrak-dengan-dua-kementerian",
    "terbit": null
@@ -394,16 +395,6 @@
   {
    "judul": "[SALAH] Ketua BGN Mengumumkan Kenaikan Anggaran MBG Menjadi Rp25.000 per Porsi",
    "url": "https://turnbackhoax.id/articles/37562-salah-ketua-bgn-mengumumkan-kenaikan-anggaran-mbg-menjadi-rp25-000-per-porsi",
-   "terbit": null
-  },
-  {
-   "judul": "[SALAH] Foto Listyo Sigit Pakai Baju Tahanan",
-   "url": "https://turnbackhoax.id/articles/37537-salah-foto-listyo-sigit-pakai-baju-tahanan",
-   "terbit": null
-  },
-  {
-   "judul": "[SALAH] Perusahaan Diwajibkan Setor Dana Pesangon ke Danantara",
-   "url": "https://turnbackhoax.id/articles/37535-salah-perusahaan-diwajibkan-setor-dana-pesangon-ke-danantara",
    "terbit": null
   }
  ]
