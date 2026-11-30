@@ -1,5 +1,5 @@
 {
- "diperbarui_utc": "2026-11-30T18:05:17Z",
+ "diperbarui_utc": "2026-11-30T18:57:40Z",
  "versi_aturan": "2026-10-31",
  "jalur_khusus_jenis": {
   "perkara": 6,
@@ -11,10 +11,10 @@
   "DARURAT": 1,
   "JALUR KHUSUS": 31,
   "TINDAK": 63,
-  "PANTAU": 129,
-  "TERCATAT": 1145
+  "PANTAU": 131,
+  "TERCATAT": 1149
  },
- "kasus_aktif": 1369,
+ "kasus_aktif": 1375,
  "topik": {
   "anggota": {
    "nama": "Perilaku anggota",
@@ -34,11 +34,11 @@
   },
   "jalanan": {
    "nama": "Kejahatan jalanan",
-   "kasus": 317
+   "kasus": 320
   },
   "konflik": {
    "nama": "Konflik dan kerumunan",
-   "kasus": 91
+   "kasus": 93
   },
   "lalulintas": {
    "nama": "Lalu lintas",
@@ -50,7 +50,7 @@
   },
   "darurat": {
    "nama": "Bencana dan keadaan darurat",
-   "kasus": 441
+   "kasus": 442
   }
  },
  "provinsi": {
@@ -119,7 +119,7 @@
    "polda": "Polda Jawa Timur",
    "JALUR KHUSUS": 1,
    "TINDAK": 24,
-   "PANTAU": 17,
+   "PANTAU": 18,
    "TERCATAT": 92
   },
   "32": {
@@ -166,7 +166,7 @@
    "nama": "Banten",
    "polda": "Polda Banten",
    "TINDAK": 1,
-   "PANTAU": 4,
+   "PANTAU": 5,
    "TERCATAT": 39
   },
   "74": {
@@ -214,7 +214,7 @@
    "polda": "Polda Nusa Tenggara Barat",
    "TINDAK": 1,
    "PANTAU": 2,
-   "TERCATAT": 12
+   "TERCATAT": 13
   },
   "31": {
    "nama": "DKI Jakarta",
@@ -259,7 +259,7 @@
    "nama": "Kalimantan Timur",
    "polda": "Polda Kalimantan Timur",
    "PANTAU": 7,
-   "TERCATAT": 16
+   "TERCATAT": 15
   },
   "76": {
    "nama": "Sulawesi Barat",
@@ -299,39 +299,39 @@
  "langkah": {
   "dengar": {
    "artikel": 908,
-   "sumber": 4
+   "sumber": 3
   },
   "pilah": {
-   "relevan": 28,
-   "sudah_ada": 870,
+   "relevan": 11,
+   "sudah_ada": 892,
    "hoaks": 0,
-   "tidak_relevan": 8,
-   "bukan_kejadian": 2,
+   "tidak_relevan": 1,
+   "bukan_kejadian": 4,
    "luar_negeri": 0,
    "kasus_baru": 7,
-   "digabung": 21
+   "digabung": 4
   },
   "timbang": {
    "DARURAT": 1,
    "JALUR KHUSUS": 31,
    "TINDAK": 63,
-   "PANTAU": 129,
-   "TERCATAT": 1145
+   "PANTAU": 131,
+   "TERCATAT": 1149
   },
   "teruskan": {
    "polda": 34,
-   "kasus": 224
+   "kasus": 226
   },
   "kabarkan": {
-   "tanggapan_terlihat": 556,
-   "kasus": 1369,
-   "tanggapan_sejak_berita_pertama": 456,
+   "tanggapan_terlihat": 558,
+   "kasus": 1375,
+   "tanggapan_sejak_berita_pertama": 458,
    "median_jeda_jam": 14.8,
    "n_jeda": 100,
-   "melewati_batas": 95
+   "melewati_batas": 96
   },
   "arsipkan": {
-   "baris": 14012,
+   "baris": 14019,
    "dikoreksi": 77,
    "bulan": 3,
    "hari_riwayat": 28
@@ -371,24 +371,7 @@
    "rata": 0.61
   }
  ],
- "lonjakan_nasional": [
-  {
-   "topik": "anggota",
-   "nama": "Perilaku anggota",
-   "kemarin": 5,
-   "rata28": 1.6,
-   "rasio": 3.18,
-   "lonjakan": true
-  },
-  {
-   "topik": "lalulintas",
-   "nama": "Lalu lintas",
-   "kemarin": 0,
-   "rata28": 0.0,
-   "rasio": 0.0,
-   "lonjakan": false
-  }
- ],
+ "lonjakan_nasional": [],
  "hari_riwayat": 28,
  "gempa_darurat": [],
  "hoaks_terbaru": [
