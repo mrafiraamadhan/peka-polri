@@ -1,48 +1,48 @@
 {
- "diperbarui_utc": "2026-12-01T06:49:30Z",
+ "diperbarui_utc": "2026-12-01T07:40:45Z",
  "versi_aturan": "2026-10-31",
  "jalur_khusus_jenis": {
   "perkara": 5,
-  "anggota": 26
+  "anggota": 27
  },
  "anggota_sudah_ditangani": 32,
  "jendela_jam": 72,
  "status": {
   "DARURAT": 2,
-  "JALUR KHUSUS": 31,
-  "TINDAK": 64,
-  "PANTAU": 138,
-  "TERCATAT": 1177
+  "JALUR KHUSUS": 32,
+  "TINDAK": 65,
+  "PANTAU": 244,
+  "TERCATAT": 1053
  },
- "kasus_aktif": 1412,
+ "kasus_aktif": 1396,
  "topik": {
   "anggota": {
    "nama": "Perilaku anggota",
-   "kasus": 58
+   "kasus": 59
   },
   "perempuan_anak": {
    "nama": "Kekerasan terhadap perempuan dan anak",
-   "kasus": 92
+   "kasus": 93
   },
   "narkoba": {
    "nama": "Narkoba",
-   "kasus": 206
+   "kasus": 207
   },
   "penipuan": {
    "nama": "Penipuan dan kejahatan daring",
-   "kasus": 80
+   "kasus": 76
   },
   "jalanan": {
    "nama": "Kejahatan jalanan",
-   "kasus": 343
+   "kasus": 341
   },
   "konflik": {
    "nama": "Konflik dan kerumunan",
-   "kasus": 94
+   "kasus": 96
   },
   "lalulintas": {
    "nama": "Lalu lintas",
-   "kasus": 101
+   "kasus": 99
   },
   "layanan": {
    "nama": "Layanan kepolisian",
@@ -50,7 +50,7 @@
   },
   "darurat": {
    "nama": "Bencana dan keadaan darurat",
-   "kasus": 436
+   "kasus": 423
   }
  },
  "provinsi": {
@@ -68,7 +68,7 @@
    "DARURAT": 1,
    "JALUR KHUSUS": 1,
    "TINDAK": 1,
-   "PANTAU": 6,
+   "PANTAU": 7,
    "TERCATAT": 15
   },
   "53": {
@@ -83,14 +83,14 @@
    "polda": "Polda Aceh",
    "JALUR KHUSUS": 2,
    "TINDAK": 1,
-   "PANTAU": 7,
+   "PANTAU": 5,
    "TERCATAT": 42
   },
   "92": {
    "nama": "Papua Barat Daya",
    "polda": "Polda yang membawahi Papua Barat Daya",
    "JALUR KHUSUS": 1,
-   "PANTAU": 1
+   "PANTAU": 2
   },
   "14": {
    "nama": "Riau",
@@ -103,7 +103,8 @@
    "nama": "Sulawesi Tengah",
    "polda": "Polda Sulawesi Tengah",
    "JALUR KHUSUS": 1,
-   "TERCATAT": 9
+   "PANTAU": 1,
+   "TERCATAT": 8
   },
   "16": {
    "nama": "Sumatera Selatan",
@@ -117,16 +118,16 @@
    "nama": "Papua",
    "polda": "Polda Papua",
    "JALUR KHUSUS": 1,
-   "PANTAU": 2,
-   "TERCATAT": 3
+   "PANTAU": 3,
+   "TERCATAT": 2
   },
   "35": {
    "nama": "Jawa Timur",
    "polda": "Polda Jawa Timur",
    "JALUR KHUSUS": 1,
-   "TINDAK": 24,
-   "PANTAU": 18,
-   "TERCATAT": 88
+   "TINDAK": 25,
+   "PANTAU": 17,
+   "TERCATAT": 84
   },
   "81": {
    "nama": "Maluku",
@@ -145,8 +146,8 @@
    "nama": "Jawa Barat",
    "polda": "Polda Jawa Barat",
    "TINDAK": 15,
-   "PANTAU": 11,
-   "TERCATAT": 67
+   "PANTAU": 10,
+   "TERCATAT": 66
   },
   "15": {
    "nama": "Jambi",
@@ -194,7 +195,7 @@
    "nama": "Lampung",
    "polda": "Polda Lampung",
    "TINDAK": 2,
-   "PANTAU": 3,
+   "PANTAU": 4,
    "TERCATAT": 22
   },
   "21": {
@@ -215,7 +216,7 @@
    "polda": "Polda Jawa Tengah",
    "TINDAK": 2,
    "PANTAU": 2,
-   "TERCATAT": 43
+   "TERCATAT": 38
   },
   "52": {
    "nama": "Nusa Tenggara Barat",
@@ -228,7 +229,7 @@
    "nama": "Sumatera Utara",
    "polda": "Polda Sumatera Utara",
    "TINDAK": 1,
-   "PANTAU": 12,
+   "PANTAU": 11,
    "TERCATAT": 23
   },
   "13": {
@@ -250,12 +251,6 @@
    "PANTAU": 6,
    "TERCATAT": 9
   },
-  "31": {
-   "nama": "DKI Jakarta",
-   "polda": "Polda Metro Jaya",
-   "PANTAU": 2,
-   "TERCATAT": 24
-  },
   "63": {
    "nama": "Kalimantan Selatan",
    "polda": "Polda Kalimantan Selatan",
@@ -266,7 +261,13 @@
    "nama": "Kalimantan Timur",
    "polda": "Polda Kalimantan Timur",
    "PANTAU": 7,
-   "TERCATAT": 14
+   "TERCATAT": 13
+  },
+  "31": {
+   "nama": "DKI Jakarta",
+   "polda": "Polda Metro Jaya",
+   "PANTAU": 1,
+   "TERCATAT": 24
   },
   "76": {
    "nama": "Sulawesi Barat",
@@ -306,53 +307,45 @@
  "langkah": {
   "dengar": {
    "artikel": 908,
-   "sumber": 3
+   "sumber": 4
   },
   "pilah": {
-   "relevan": 66,
-   "sudah_ada": 795,
-   "hoaks": 1,
-   "tidak_relevan": 23,
-   "bukan_kejadian": 22,
-   "luar_negeri": 1,
-   "kasus_baru": 31,
-   "digabung": 35
+   "relevan": 44,
+   "sudah_ada": 835,
+   "hoaks": 0,
+   "tidak_relevan": 5,
+   "bukan_kejadian": 24,
+   "luar_negeri": 0,
+   "kasus_baru": 20,
+   "digabung": 24
   },
   "timbang": {
    "DARURAT": 2,
-   "JALUR KHUSUS": 31,
-   "TINDAK": 64,
-   "PANTAU": 138,
-   "TERCATAT": 1177
+   "JALUR KHUSUS": 32,
+   "TINDAK": 65,
+   "PANTAU": 244,
+   "TERCATAT": 1053
   },
   "teruskan": {
    "polda": 35,
-   "kasus": 235
+   "kasus": 343
   },
   "kabarkan": {
-   "tanggapan_terlihat": 585,
-   "kasus": 1412,
-   "tanggapan_sejak_berita_pertama": 488,
-   "median_jeda_jam": 15.7,
-   "n_jeda": 97,
-   "melewati_batas": 102
+   "tanggapan_terlihat": 577,
+   "kasus": 1396,
+   "tanggapan_sejak_berita_pertama": 481,
+   "median_jeda_jam": 15.8,
+   "n_jeda": 96,
+   "melewati_batas": 166
   },
   "arsipkan": {
-   "baris": 14209,
+   "baris": 14229,
    "dikoreksi": 77,
    "bulan": 3,
    "hari_riwayat": 28
   }
  },
  "lonjakan_wilayah": [
-  {
-   "kode_prov": "32",
-   "prov": "Jawa Barat",
-   "topik": "narkoba",
-   "nama": "Narkoba",
-   "hari_ini": 5,
-   "rata": 2.25
-  },
   {
    "kode_prov": "51",
    "prov": "Bali",
@@ -362,11 +355,19 @@
    "rata": 2.82
   },
   {
+   "kode_prov": null,
+   "prov": "Tanpa lokasi",
+   "topik": "jalanan",
+   "nama": "Kejahatan jalanan",
+   "hari_ini": 65,
+   "rata": 32.11
+  },
+  {
    "kode_prov": "32",
    "prov": "Jawa Barat",
    "topik": "jalanan",
    "nama": "Kejahatan jalanan",
-   "hari_ini": 15,
+   "hari_ini": 14,
    "rata": 7.0
   },
   {
@@ -394,10 +395,24 @@
    "rata": 2.36
   }
  ],
- "lonjakan_nasional": [],
+ "lonjakan_nasional": [
+  {
+   "topik": "narkoba",
+   "nama": "Narkoba",
+   "kemarin": 4,
+   "rata28": 3.3,
+   "rasio": 1.2,
+   "lonjakan": false
+  }
+ ],
  "hari_riwayat": 28,
  "gempa_darurat": [],
  "hoaks_terbaru": [
+  {
+   "judul": "[SALAH] Gibran Rakabuming Raka Ditangkap KPK",
+   "url": "https://turnbackhoax.id/articles/37579-salah-gibran-rakabuming-raka-ditangkap-kpk",
+   "terbit": null
+  },
   {
    "judul": "[SALAH] Ahok Resmi Gabung dengan PSI",
    "url": "https://turnbackhoax.id/articles/37578-salah-ahok-resmi-gabung-dengan-psi",
@@ -421,11 +436,6 @@
   {
    "judul": "[SALAH] Polisi Tangkap Raffi Ahmad Usai Terungkap Kontrak dengan Dua Kementerian",
    "url": "https://turnbackhoax.id/articles/37573-salah-polisi-tangkap-raffi-ahmad-usai-terungkap-kontrak-dengan-dua-kementerian",
-   "terbit": null
-  },
-  {
-   "judul": "[SALAH] Listyo Sigit Alami Gangguan Mental dan Hilang Ingatan",
-   "url": "https://turnbackhoax.id/articles/37565-salah-listyo-sigit-alami-gangguan-mental-dan-hilang-ingatan",
    "terbit": null
   }
  ]
