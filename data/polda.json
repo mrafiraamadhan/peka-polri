@@ -1,5 +1,5 @@
 {
- "diperbarui_utc": "2026-12-01T22:54:40Z",
+ "diperbarui_utc": "2026-12-01T23:46:52Z",
  "jendela_hari": 30,
  "hari_riwayat": 28,
  "arsip_sejak_utc": "2026-10-27T13:00:00Z",
@@ -10,15 +10,15 @@
    "provinsi": [
     "35"
    ],
-   "kasus": 971,
-   "perlu": 361,
-   "perlu_tanggap": 81,
-   "persen_tanggap": 22.4,
-   "tanggap": 515,
+   "kasus": 969,
+   "perlu": 359,
+   "perlu_tanggap": 80,
+   "persen_tanggap": 22.3,
+   "tanggap": 514,
    "jalur_khusus": 44,
    "melewati_batas": 195,
-   "median_jeda_jam": 10.4,
-   "n_jeda": 81,
+   "median_jeda_jam": 10.2,
+   "n_jeda": 80,
    "topik_teratas": [
     [
      "jalanan",
@@ -39,7 +39,7 @@
    "provinsi": [
     "31"
    ],
-   "kasus": 559,
+   "kasus": 560,
    "perlu": 211,
    "perlu_tanggap": 46,
    "persen_tanggap": 21.8,
@@ -51,7 +51,7 @@
    "topik_teratas": [
     [
      "darurat",
-     158
+     159
     ],
     [
      "jalanan",
@@ -126,10 +126,10 @@
    "provinsi": [
     "12"
    ],
-   "kasus": 422,
-   "perlu": 132,
+   "kasus": 423,
+   "perlu": 133,
    "perlu_tanggap": 28,
-   "persen_tanggap": 21.2,
+   "persen_tanggap": 21.1,
    "tanggap": 267,
    "jalur_khusus": 13,
    "melewati_batas": 79,
@@ -146,7 +146,7 @@
     ],
     [
      "darurat",
-     73
+     74
     ]
    ]
   },
@@ -387,11 +387,11 @@
    "provinsi": [
     "51"
    ],
-   "kasus": 231,
+   "kasus": 230,
    "perlu": 55,
    "perlu_tanggap": 8,
    "persen_tanggap": 14.5,
-   "tanggap": 91,
+   "tanggap": 90,
    "jalur_khusus": 0,
    "melewati_batas": 45,
    "median_jeda_jam": 5.0,
@@ -407,7 +407,7 @@
     ],
     [
      "narkoba",
-     28
+     27
     ]
    ]
   },
@@ -445,10 +445,10 @@
    "provinsi": [
     "53"
    ],
-   "kasus": 123,
-   "perlu": 55,
+   "kasus": 122,
+   "perlu": 54,
    "perlu_tanggap": 15,
-   "persen_tanggap": 27.3,
+   "persen_tanggap": 27.8,
    "tanggap": 66,
    "jalur_khusus": 8,
    "melewati_batas": 29,
@@ -457,7 +457,7 @@
    "topik_teratas": [
     [
      "perempuan_anak",
-     48
+     47
     ],
     [
      "jalanan",
@@ -648,19 +648,19 @@
    "provinsi": [
     "65"
    ],
-   "kasus": 81,
-   "perlu": 35,
+   "kasus": 79,
+   "perlu": 34,
    "perlu_tanggap": 3,
-   "persen_tanggap": 8.6,
-   "tanggap": 37,
+   "persen_tanggap": 8.8,
+   "tanggap": 36,
    "jalur_khusus": 3,
-   "melewati_batas": 30,
+   "melewati_batas": 29,
    "median_jeda_jam": 4.5,
    "n_jeda": 3,
    "topik_teratas": [
     [
      "narkoba",
-     34
+     33
     ],
     [
      "darurat",
@@ -668,7 +668,7 @@
     ],
     [
      "jalanan",
-     11
+     10
     ]
    ]
   },
@@ -764,11 +764,11 @@
    "provinsi": [
     "81"
    ],
-   "kasus": 39,
+   "kasus": 38,
    "perlu": 21,
    "perlu_tanggap": 4,
    "persen_tanggap": 19.0,
-   "tanggap": 20,
+   "tanggap": 19,
    "jalur_khusus": 7,
    "melewati_batas": 14,
    "median_jeda_jam": 9.2,
@@ -776,7 +776,7 @@
    "topik_teratas": [
     [
      "narkoba",
-     15
+     14
     ],
     [
      "jalanan",
@@ -2076,6 +2076,28 @@
    "penanggung_jawab": "Kasat Binmas Polrestabes Bandung bersama pemerintah daerah"
   },
   {
+   "kode_kab": "1275",
+   "kabkota": "Kota Medan",
+   "kode_prov": "12",
+   "provinsi": "Sumatera Utara",
+   "polda": "Polda Sumatera Utara",
+   "polres": "Polrestabes Medan",
+   "topik": "darurat",
+   "nama": "Bencana dan keadaan darurat",
+   "kejadian": 6,
+   "kasus": 9,
+   "tanggal": [
+    "2026-11-03",
+    "2026-11-13",
+    "2026-11-17",
+    "2026-11-22",
+    "2026-11-25",
+    "2026-11-30"
+   ],
+   "kejadian_ditanggapi": 0,
+   "penanggung_jawab": "Kasat Binmas Polrestabes Medan bersama pemerintah daerah"
+  },
+  {
    "kode_kab": "5371",
    "kabkota": "Kota Kupang",
    "kode_prov": "53",
@@ -2096,28 +2118,6 @@
    ],
    "kejadian_ditanggapi": 5,
    "penanggung_jawab": "Kasat Binmas Polresta Kupang Kota bersama pemerintah daerah"
-  },
-  {
-   "kode_kab": "1275",
-   "kabkota": "Kota Medan",
-   "kode_prov": "12",
-   "provinsi": "Sumatera Utara",
-   "polda": "Polda Sumatera Utara",
-   "polres": "Polrestabes Medan",
-   "topik": "darurat",
-   "nama": "Bencana dan keadaan darurat",
-   "kejadian": 6,
-   "kasus": 8,
-   "tanggal": [
-    "2026-11-03",
-    "2026-11-13",
-    "2026-11-17",
-    "2026-11-22",
-    "2026-11-25",
-    "2026-11-30"
-   ],
-   "kejadian_ditanggapi": 0,
-   "penanggung_jawab": "Kasat Binmas Polrestabes Medan bersama pemerintah daerah"
   },
   {
    "kode_kab": "3374",
@@ -2151,9 +2151,9 @@
    "topik": "perempuan_anak",
    "nama": "Kekerasan terhadap perempuan dan anak",
    "kejadian": 5,
-   "kasus": 32,
+   "kasus": 31,
    "tanggal": [
-    "2026-11-02",
+    "2026-11-03",
     "2026-11-13",
     "2026-11-16",
     "2026-11-19",
