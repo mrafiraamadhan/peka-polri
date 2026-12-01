@@ -1,5 +1,5 @@
 {
- "diperbarui_utc": "2026-12-01T03:24:09Z",
+ "diperbarui_utc": "2026-12-01T04:15:27Z",
  "bulan": [
   {
    "bulan": "2026-10",
@@ -82,9 +82,9 @@
     "layanan": 30
    },
    "status": {
-    "TERCATAT": 10194,
-    "PANTAU": 1335,
-    "TINDAK": 518,
+    "TERCATAT": 10188,
+    "PANTAU": 1342,
+    "TINDAK": 517,
     "JALUR KHUSUS": 401
    },
    "provinsi_teratas": [
@@ -129,26 +129,27 @@
      245
     ]
    ],
-   "tanggapan_terlihat": 5223,
+   "tanggapan_terlihat": 5224,
    "median_jeda_jam": 11.5,
-   "n_jeda": 631
+   "n_jeda": 632
   },
   {
    "bulan": "2026-12",
-   "kasus": 78,
+   "kasus": 98,
    "topik": {
     "perempuan_anak": 7,
-    "darurat": 25,
-    "jalanan": 21,
-    "penipuan": 5,
-    "narkoba": 11,
+    "darurat": 31,
+    "jalanan": 26,
+    "penipuan": 6,
+    "narkoba": 17,
     "anggota": 3,
-    "lalulintas": 6
+    "lalulintas": 7,
+    "konflik": 1
    },
    "status": {
-    "PANTAU": 11,
-    "TERCATAT": 61,
-    "TINDAK": 4,
+    "PANTAU": 14,
+    "TERCATAT": 77,
+    "TINDAK": 5,
     "JALUR KHUSUS": 2
    },
    "provinsi_teratas": [
@@ -158,11 +159,15 @@
     ],
     [
      "Sumatera Utara",
-     4
+     6
     ],
     [
      "Jawa Timur",
-     4
+     5
+    ],
+    [
+     "Sulawesi Selatan",
+     3
     ],
     [
      "Riau",
@@ -181,10 +186,6 @@
      2
     ],
     [
-     "Sulawesi Selatan",
-     2
-    ],
-    [
      "Bali",
      2
     ],
@@ -193,7 +194,7 @@
      2
     ]
    ],
-   "tanggapan_terlihat": 32,
+   "tanggapan_terlihat": 34,
    "median_jeda_jam": null,
    "n_jeda": 0
   }
