@@ -1,5 +1,5 @@
 {
- "diperbarui_utc": "2026-12-01T16:02:01Z",
+ "diperbarui_utc": "2026-12-01T16:53:40Z",
  "versi_aturan": "2026-10-31",
  "jalur_khusus_jenis": {
   "perkara": 6,
@@ -8,17 +8,17 @@
  "anggota_sudah_ditangani": 30,
  "jendela_jam": 72,
  "status": {
-  "DARURAT": 3,
+  "DARURAT": 2,
   "JALUR KHUSUS": 38,
   "TINDAK": 65,
-  "PANTAU": 253,
-  "TERCATAT": 1108
+  "PANTAU": 262,
+  "TERCATAT": 1107
  },
- "kasus_aktif": 1467,
+ "kasus_aktif": 1474,
  "topik": {
   "anggota": {
    "nama": "Perilaku anggota",
-   "kasus": 63
+   "kasus": 64
   },
   "perempuan_anak": {
    "nama": "Kekerasan terhadap perempuan dan anak",
@@ -26,15 +26,15 @@
   },
   "narkoba": {
    "nama": "Narkoba",
-   "kasus": 220
+   "kasus": 219
   },
   "penipuan": {
    "nama": "Penipuan dan kejahatan daring",
-   "kasus": 85
+   "kasus": 84
   },
   "jalanan": {
    "nama": "Kejahatan jalanan",
-   "kasus": 362
+   "kasus": 373
   },
   "konflik": {
    "nama": "Konflik dan kerumunan",
@@ -42,7 +42,7 @@
   },
   "lalulintas": {
    "nama": "Lalu lintas",
-   "kasus": 103
+   "kasus": 101
   },
   "layanan": {
    "nama": "Layanan kepolisian",
@@ -50,23 +50,23 @@
   },
   "darurat": {
    "nama": "Bencana dan keadaan darurat",
-   "kasus": 428
+   "kasus": 427
   }
  },
  "provinsi": {
   "74": {
    "nama": "Sulawesi Tenggara",
    "polda": "Polda Sulawesi Tenggara",
-   "DARURAT": 2,
-   "PANTAU": 4,
+   "DARURAT": 1,
+   "PANTAU": 5,
    "TERCATAT": 5
   },
   "31": {
    "nama": "DKI Jakarta",
    "polda": "Polda Metro Jaya",
    "DARURAT": 1,
-   "PANTAU": 1,
-   "TERCATAT": 32
+   "PANTAU": 3,
+   "TERCATAT": 34
   },
   "53": {
    "nama": "Nusa Tenggara Timur",
@@ -144,7 +144,7 @@
    "JALUR KHUSUS": 3,
    "TINDAK": 2,
    "PANTAU": 18,
-   "TERCATAT": 26
+   "TERCATAT": 27
   },
   "15": {
    "nama": "Jambi",
@@ -165,7 +165,7 @@
    "nama": "Jawa Barat",
    "polda": "Polda Jawa Barat",
    "TINDAK": 12,
-   "PANTAU": 9,
+   "PANTAU": 10,
    "TERCATAT": 61
   },
   "82": {
@@ -256,23 +256,23 @@
    "PANTAU": 8,
    "TERCATAT": 12
   },
-  "76": {
-   "nama": "Sulawesi Barat",
-   "polda": "Polda Sulawesi Barat",
-   "PANTAU": 2,
-   "TERCATAT": 1
-  },
   "51": {
    "nama": "Bali",
    "polda": "Polda Bali",
    "PANTAU": 3,
-   "TERCATAT": 17
+   "TERCATAT": 16
   },
   "65": {
    "nama": "Kalimantan Utara",
    "polda": "Polda Kalimantan Utara",
    "PANTAU": 3,
    "TERCATAT": 3
+  },
+  "76": {
+   "nama": "Sulawesi Barat",
+   "polda": "Polda Sulawesi Barat",
+   "PANTAU": 1,
+   "TERCATAT": 1
   },
   "75": {
    "nama": "Gorontalo",
@@ -304,40 +304,40 @@
  },
  "langkah": {
   "dengar": {
-   "artikel": 910,
+   "artikel": 909,
    "sumber": 3
   },
   "pilah": {
-   "relevan": 30,
+   "relevan": 26,
    "sudah_ada": 868,
-   "hoaks": 0,
-   "tidak_relevan": 1,
-   "bukan_kejadian": 11,
+   "hoaks": 1,
+   "tidak_relevan": 4,
+   "bukan_kejadian": 10,
    "luar_negeri": 0,
    "kasus_baru": 14,
-   "digabung": 16
+   "digabung": 12
   },
   "timbang": {
-   "DARURAT": 3,
+   "DARURAT": 2,
    "JALUR KHUSUS": 38,
    "TINDAK": 65,
-   "PANTAU": 253,
-   "TERCATAT": 1108
+   "PANTAU": 262,
+   "TERCATAT": 1107
   },
   "teruskan": {
    "polda": 34,
-   "kasus": 359
+   "kasus": 367
   },
   "kabarkan": {
-   "tanggapan_terlihat": 614,
-   "kasus": 1467,
-   "tanggapan_sejak_berita_pertama": 513,
+   "tanggapan_terlihat": 617,
+   "kasus": 1474,
+   "tanggapan_sejak_berita_pertama": 516,
    "median_jeda_jam": 13.4,
    "n_jeda": 101,
-   "melewati_batas": 169
+   "melewati_batas": 170
   },
   "arsipkan": {
-   "baris": 14486,
+   "baris": 14500,
    "dikoreksi": 77,
    "bulan": 3,
    "hari_riwayat": 28
@@ -349,7 +349,7 @@
    "prov": "Tanpa lokasi",
    "topik": "jalanan",
    "nama": "Kejahatan jalanan",
-   "hari_ini": 70,
+   "hari_ini": 75,
    "rata": 32.11
   },
   {
@@ -383,6 +383,14 @@
    "nama": "Kejahatan jalanan",
    "hari_ini": 7,
    "rata": 2.86
+  },
+  {
+   "kode_prov": "31",
+   "prov": "DKI Jakarta",
+   "topik": "jalanan",
+   "nama": "Kejahatan jalanan",
+   "hari_ini": 9,
+   "rata": 2.57
   }
  ],
  "lonjakan_nasional": [],
