@@ -1,5 +1,5 @@
 {
- "diperbarui_utc": "2026-12-01T10:51:46Z",
+ "diperbarui_utc": "2026-12-01T11:44:00Z",
  "bulan": [
   {
    "bulan": "2026-10",
@@ -69,20 +69,20 @@
   },
   {
    "bulan": "2026-11",
-   "kasus": 12453,
+   "kasus": 12452,
    "topik": {
     "jalanan": 2681,
     "perempuan_anak": 874,
     "narkoba": 2346,
     "darurat": 3422,
     "konflik": 747,
-    "penipuan": 1035,
+    "penipuan": 1034,
     "anggota": 555,
     "lalulintas": 763,
     "layanan": 30
    },
    "status": {
-    "TERCATAT": 10124,
+    "TERCATAT": 10123,
     "PANTAU": 1410,
     "TINDAK": 518,
     "JALUR KHUSUS": 401
@@ -135,28 +135,28 @@
   },
   {
    "bulan": "2026-12",
-   "kasus": 310,
+   "kasus": 334,
    "topik": {
-    "jalanan": 88,
+    "penipuan": 17,
+    "jalanan": 94,
     "perempuan_anak": 26,
-    "darurat": 74,
-    "penipuan": 14,
-    "narkoba": 54,
-    "anggota": 9,
-    "lalulintas": 19,
-    "konflik": 26
+    "darurat": 79,
+    "narkoba": 56,
+    "anggota": 12,
+    "lalulintas": 23,
+    "konflik": 27
    },
    "status": {
-    "PANTAU": 82,
-    "TERCATAT": 206,
-    "TINDAK": 14,
-    "JALUR KHUSUS": 6,
+    "TERCATAT": 221,
+    "PANTAU": 86,
+    "TINDAK": 17,
+    "JALUR KHUSUS": 8,
     "DARURAT": 2
    },
    "provinsi_teratas": [
     [
      "Jawa Timur",
-     21
+     23
     ],
     [
      "Jawa Barat",
@@ -164,7 +164,7 @@
     ],
     [
      "Sumatera Utara",
-     10
+     11
     ],
     [
      "Sumatera Selatan",
@@ -175,6 +175,14 @@
      8
     ],
     [
+     "Jawa Tengah",
+     7
+    ],
+    [
+     "Riau",
+     7
+    ],
+    [
      "Lampung",
      7
     ],
@@ -183,19 +191,11 @@
      7
     ],
     [
-     "Jawa Tengah",
-     6
-    ],
-    [
-     "Riau",
-     6
-    ],
-    [
-     "Kalimantan Selatan",
+     "DI Yogyakarta",
      5
     ]
    ],
-   "tanggapan_terlihat": 100,
+   "tanggapan_terlihat": 111,
    "median_jeda_jam": 1.2,
    "n_jeda": 8
   }
