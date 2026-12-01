@@ -1,5 +1,5 @@
 {
- "diperbarui_utc": "2026-12-01T20:19:31Z",
+ "diperbarui_utc": "2026-12-01T21:11:06Z",
  "versi_aturan": "2026-10-31",
  "jalur_khusus_jenis": {
   "perkara": 6,
@@ -11,10 +11,10 @@
   "DARURAT": 1,
   "JALUR KHUSUS": 38,
   "TINDAK": 69,
-  "PANTAU": 261,
-  "TERCATAT": 1117
+  "PANTAU": 262,
+  "TERCATAT": 1118
  },
- "kasus_aktif": 1486,
+ "kasus_aktif": 1488,
  "topik": {
   "anggota": {
    "nama": "Perilaku anggota",
@@ -26,7 +26,7 @@
   },
   "narkoba": {
    "nama": "Narkoba",
-   "kasus": 219
+   "kasus": 220
   },
   "penipuan": {
    "nama": "Penipuan dan kejahatan daring",
@@ -34,7 +34,7 @@
   },
   "jalanan": {
    "nama": "Kejahatan jalanan",
-   "kasus": 373
+   "kasus": 374
   },
   "konflik": {
    "nama": "Konflik dan kerumunan",
@@ -59,7 +59,7 @@
    "polda": "Polda Metro Jaya",
    "DARURAT": 1,
    "PANTAU": 4,
-   "TERCATAT": 33
+   "TERCATAT": 34
   },
   "53": {
    "nama": "Nusa Tenggara Timur",
@@ -194,7 +194,7 @@
    "polda": "Polda Lampung",
    "TINDAK": 3,
    "PANTAU": 6,
-   "TERCATAT": 30
+   "TERCATAT": 29
   },
   "17": {
    "nama": "Bengkulu",
@@ -304,40 +304,40 @@
  },
  "langkah": {
   "dengar": {
-   "artikel": 909,
+   "artikel": 911,
    "sumber": 3
   },
   "pilah": {
-   "relevan": 11,
-   "sudah_ada": 894,
+   "relevan": 10,
+   "sudah_ada": 899,
    "hoaks": 0,
-   "tidak_relevan": 1,
-   "bukan_kejadian": 3,
+   "tidak_relevan": 0,
+   "bukan_kejadian": 2,
    "luar_negeri": 0,
-   "kasus_baru": 6,
-   "digabung": 5
+   "kasus_baru": 3,
+   "digabung": 7
   },
   "timbang": {
    "DARURAT": 1,
    "JALUR KHUSUS": 38,
    "TINDAK": 69,
-   "PANTAU": 261,
-   "TERCATAT": 1117
+   "PANTAU": 262,
+   "TERCATAT": 1118
   },
   "teruskan": {
    "polda": 34,
-   "kasus": 369
+   "kasus": 370
   },
   "kabarkan": {
    "tanggapan_terlihat": 616,
-   "kasus": 1486,
+   "kasus": 1488,
    "tanggapan_sejak_berita_pertama": 515,
    "median_jeda_jam": 13.4,
    "n_jeda": 101,
    "melewati_batas": 172
   },
   "arsipkan": {
-   "baris": 14528,
+   "baris": 14531,
    "dikoreksi": 77,
    "bulan": 3,
    "hari_riwayat": 28
@@ -350,7 +350,7 @@
    "topik": "jalanan",
    "nama": "Kejahatan jalanan",
    "hari_ini": 75,
-   "rata": 32.93
+   "rata": 32.89
   },
   {
    "kode_prov": "36",
@@ -374,7 +374,7 @@
    "topik": "jalanan",
    "nama": "Kejahatan jalanan",
    "hari_ini": 8,
-   "rata": 3.07
+   "rata": 3.11
   },
   {
    "kode_prov": "18",
@@ -393,39 +393,17 @@
    "rata": 2.86
   }
  ],
- "lonjakan_nasional": [],
+ "lonjakan_nasional": [
+  {
+   "topik": "darurat",
+   "nama": "Bencana dan keadaan darurat",
+   "kemarin": 16,
+   "rata28": 7.3,
+   "rasio": 2.19,
+   "lonjakan": true
+  }
+ ],
  "hari_riwayat": 28,
  "gempa_darurat": [],
- "hoaks_terbaru": [
-  {
-   "judul": "[SALAH] Video \"Kompleks Aramco Arab Saudi di Jazan terbakar usai diterjang rudal Houthi\"",
-   "url": "https://turnbackhoax.id/articles/37582-salah-video-kompleks-aramco-arab-saudi-di-jazan-terbakar-usai-diterjang-rudal-houthi",
-   "terbit": null
-  },
-  {
-   "judul": "[SALAH] Gibran Rakabuming Raka Ditangkap KPK",
-   "url": "https://turnbackhoax.id/articles/37579-salah-gibran-rakabuming-raka-ditangkap-kpk",
-   "terbit": null
-  },
-  {
-   "judul": "[SALAH] Ahok Resmi Gabung dengan PSI",
-   "url": "https://turnbackhoax.id/articles/37578-salah-ahok-resmi-gabung-dengan-psi",
-   "terbit": null
-  },
-  {
-   "judul": "[SALAH] Gibran Rakabuming Raka Ditangkap Bareskrim Polri\"",
-   "url": "https://turnbackhoax.id/articles/37577-salah-gibran-rakabuming-raka-ditangkap-bareskrim-polri",
-   "terbit": null
-  },
-  {
-   "judul": "[SALAH] Gibran Kembali ke Istana Wapres Setelah Mengundurkan Diri",
-   "url": "https://turnbackhoax.id/articles/37575-salah-gibran-kembali-ke-istana-wapres-setelah-mengundurkan-diri",
-   "terbit": null
-  },
-  {
-   "judul": "[SALAH] Foto Gibran Dibuang di Truk Sampah",
-   "url": "https://turnbackhoax.id/articles/37574-salah-foto-gibran-dibuang-di-truk-sampah",
-   "terbit": null
-  }
- ]
+ "hoaks_terbaru": []
 }
