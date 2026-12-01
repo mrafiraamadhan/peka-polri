@@ -1,20 +1,20 @@
 {
- "diperbarui_utc": "2026-12-01T19:28:07Z",
+ "diperbarui_utc": "2026-12-01T20:19:31Z",
  "versi_aturan": "2026-10-31",
  "jalur_khusus_jenis": {
   "perkara": 6,
-  "anggota": 33
+  "anggota": 32
  },
  "anggota_sudah_ditangani": 30,
  "jendela_jam": 72,
  "status": {
   "DARURAT": 1,
-  "JALUR KHUSUS": 39,
+  "JALUR KHUSUS": 38,
   "TINDAK": 69,
-  "PANTAU": 262,
-  "TERCATAT": 1110
+  "PANTAU": 261,
+  "TERCATAT": 1117
  },
- "kasus_aktif": 1481,
+ "kasus_aktif": 1486,
  "topik": {
   "anggota": {
    "nama": "Perilaku anggota",
@@ -34,7 +34,7 @@
   },
   "jalanan": {
    "nama": "Kejahatan jalanan",
-   "kasus": 372
+   "kasus": 373
   },
   "konflik": {
    "nama": "Konflik dan kerumunan",
@@ -50,7 +50,7 @@
   },
   "darurat": {
    "nama": "Bencana dan keadaan darurat",
-   "kasus": 428
+   "kasus": 432
   }
  },
  "provinsi": {
@@ -95,7 +95,7 @@
    "JALUR KHUSUS": 5,
    "TINDAK": 26,
    "PANTAU": 21,
-   "TERCATAT": 81
+   "TERCATAT": 82
   },
   "14": {
    "nama": "Riau",
@@ -134,10 +134,10 @@
   "12": {
    "nama": "Sumatera Utara",
    "polda": "Polda Sumatera Utara",
-   "JALUR KHUSUS": 3,
+   "JALUR KHUSUS": 2,
    "TINDAK": 3,
    "PANTAU": 18,
-   "TERCATAT": 27
+   "TERCATAT": 29
   },
   "15": {
    "nama": "Jambi",
@@ -221,7 +221,7 @@
    "polda": "Polda Nusa Tenggara Barat",
    "TINDAK": 1,
    "PANTAU": 4,
-   "TERCATAT": 17
+   "TERCATAT": 16
   },
   "13": {
    "nama": "Sumatera Barat",
@@ -308,36 +308,36 @@
    "sumber": 3
   },
   "pilah": {
-   "relevan": 10,
-   "sudah_ada": 897,
+   "relevan": 11,
+   "sudah_ada": 894,
    "hoaks": 0,
-   "tidak_relevan": 0,
-   "bukan_kejadian": 2,
+   "tidak_relevan": 1,
+   "bukan_kejadian": 3,
    "luar_negeri": 0,
-   "kasus_baru": 5,
+   "kasus_baru": 6,
    "digabung": 5
   },
   "timbang": {
    "DARURAT": 1,
-   "JALUR KHUSUS": 39,
+   "JALUR KHUSUS": 38,
    "TINDAK": 69,
-   "PANTAU": 262,
-   "TERCATAT": 1110
+   "PANTAU": 261,
+   "TERCATAT": 1117
   },
   "teruskan": {
    "polda": 34,
-   "kasus": 371
+   "kasus": 369
   },
   "kabarkan": {
-   "tanggapan_terlihat": 615,
-   "kasus": 1481,
+   "tanggapan_terlihat": 616,
+   "kasus": 1486,
    "tanggapan_sejak_berita_pertama": 515,
-   "median_jeda_jam": 13.5,
-   "n_jeda": 100,
+   "median_jeda_jam": 13.4,
+   "n_jeda": 101,
    "melewati_batas": 172
   },
   "arsipkan": {
-   "baris": 14522,
+   "baris": 14528,
    "dikoreksi": 77,
    "bulan": 3,
    "hari_riwayat": 28
@@ -373,7 +373,7 @@
    "prov": "Sumatera Utara",
    "topik": "jalanan",
    "nama": "Kejahatan jalanan",
-   "hari_ini": 7,
+   "hari_ini": 8,
    "rata": 3.07
   },
   {
