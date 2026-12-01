@@ -1,5 +1,5 @@
 {
- "diperbarui_utc": "2026-12-01T00:49:51Z",
+ "diperbarui_utc": "2026-12-01T01:41:08Z",
  "bulan": [
   {
    "bulan": "2026-10",
@@ -135,24 +135,33 @@
   },
   {
    "bulan": "2026-12",
-   "kasus": 27,
+   "kasus": 37,
    "topik": {
-    "perempuan_anak": 3,
-    "darurat": 10,
-    "jalanan": 7,
+    "perempuan_anak": 4,
+    "darurat": 13,
+    "jalanan": 10,
     "penipuan": 2,
-    "narkoba": 4,
-    "anggota": 1
+    "narkoba": 5,
+    "anggota": 1,
+    "lalulintas": 2
    },
    "status": {
-    "PANTAU": 3,
-    "TERCATAT": 22,
-    "TINDAK": 2
+    "PANTAU": 4,
+    "TERCATAT": 30,
+    "TINDAK": 3
    },
    "provinsi_teratas": [
     [
      "Jawa Barat",
      7
+    ],
+    [
+     "Riau",
+     2
+    ],
+    [
+     "Jawa Timur",
+     2
     ],
     [
      "Jawa Tengah",
@@ -175,15 +184,11 @@
      1
     ],
     [
-     "Riau",
-     1
-    ],
-    [
      "Bali",
      1
     ]
    ],
-   "tanggapan_terlihat": 11,
+   "tanggapan_terlihat": 15,
    "median_jeda_jam": null,
    "n_jeda": 0
   }
