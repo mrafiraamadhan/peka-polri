@@ -1,5 +1,5 @@
 {
- "diperbarui_utc": "2026-12-01T05:58:07Z",
+ "diperbarui_utc": "2026-12-01T06:49:30Z",
  "bulan": [
   {
    "bulan": "2026-10",
@@ -82,15 +82,15 @@
     "layanan": 30
    },
    "status": {
-    "TERCATAT": 10110,
-    "PANTAU": 1422,
+    "TERCATAT": 10197,
+    "PANTAU": 1335,
     "TINDAK": 518,
     "JALUR KHUSUS": 401
    },
    "provinsi_teratas": [
     [
      "Jawa Timur",
-     954
+     956
     ],
     [
      "Jawa Barat",
@@ -135,32 +135,36 @@
   },
   {
    "bulan": "2026-12",
-   "kasus": 145,
+   "kasus": 176,
    "topik": {
-    "jalanan": 43,
-    "perempuan_anak": 10,
-    "darurat": 41,
-    "penipuan": 7,
-    "narkoba": 26,
-    "anggota": 4,
-    "lalulintas": 10,
-    "konflik": 4
+    "jalanan": 52,
+    "perempuan_anak": 12,
+    "darurat": 48,
+    "penipuan": 9,
+    "narkoba": 29,
+    "anggota": 5,
+    "lalulintas": 12,
+    "konflik": 9
    },
    "status": {
-    "PANTAU": 34,
-    "TERCATAT": 99,
-    "TINDAK": 7,
+    "PANTAU": 23,
+    "TERCATAT": 139,
+    "TINDAK": 9,
     "JALUR KHUSUS": 3,
     "DARURAT": 2
    },
    "provinsi_teratas": [
     [
      "Jawa Barat",
-     12
+     13
     ],
     [
      "Jawa Timur",
-     8
+     9
+    ],
+    [
+     "Sumatera Selatan",
+     7
     ],
     [
      "Sumatera Utara",
@@ -171,6 +175,14 @@
      6
     ],
     [
+     "Kepulauan Bangka Belitung",
+     5
+    ],
+    [
+     "Jawa Tengah",
+     4
+    ],
+    [
      "Sulawesi Selatan",
      4
     ],
@@ -179,25 +191,13 @@
      4
     ],
     [
-     "Kepulauan Bangka Belitung",
-     4
-    ],
-    [
-     "Jawa Tengah",
-     3
-    ],
-    [
      "Kalimantan Selatan",
      3
-    ],
-    [
-     "Aceh",
-     2
     ]
    ],
-   "tanggapan_terlihat": 53,
-   "median_jeda_jam": null,
-   "n_jeda": 0
+   "tanggapan_terlihat": 64,
+   "median_jeda_jam": 2.2,
+   "n_jeda": 2
   }
  ]
 }
