@@ -1,5 +1,5 @@
 {
- "diperbarui_utc": "2026-12-01T23:46:52Z",
+ "diperbarui_utc": "2026-12-02T00:38:20Z",
  "versi_aturan": "2026-10-31",
  "jalur_khusus_jenis": {
   "perkara": 6,
@@ -10,11 +10,11 @@
  "status": {
   "DARURAT": 1,
   "JALUR KHUSUS": 38,
-  "TINDAK": 68,
+  "TINDAK": 65,
   "PANTAU": 265,
-  "TERCATAT": 1125
+  "TERCATAT": 1121
  },
- "kasus_aktif": 1497,
+ "kasus_aktif": 1490,
  "topik": {
   "anggota": {
    "nama": "Perilaku anggota",
@@ -22,11 +22,11 @@
   },
   "perempuan_anak": {
    "nama": "Kekerasan terhadap perempuan dan anak",
-   "kasus": 105
+   "kasus": 104
   },
   "narkoba": {
    "nama": "Narkoba",
-   "kasus": 221
+   "kasus": 220
   },
   "penipuan": {
    "nama": "Penipuan dan kejahatan daring",
@@ -34,11 +34,11 @@
   },
   "jalanan": {
    "nama": "Kejahatan jalanan",
-   "kasus": 370
+   "kasus": 368
   },
   "konflik": {
    "nama": "Konflik dan kerumunan",
-   "kasus": 104
+   "kasus": 103
   },
   "lalulintas": {
    "nama": "Lalu lintas",
@@ -50,7 +50,7 @@
   },
   "darurat": {
    "nama": "Bencana dan keadaan darurat",
-   "kasus": 440
+   "kasus": 438
   }
  },
  "provinsi": {
@@ -93,7 +93,7 @@
    "nama": "Jawa Timur",
    "polda": "Polda Jawa Timur",
    "JALUR KHUSUS": 5,
-   "TINDAK": 26,
+   "TINDAK": 24,
    "PANTAU": 21,
    "TERCATAT": 81
   },
@@ -192,7 +192,7 @@
   "18": {
    "nama": "Lampung",
    "polda": "Polda Lampung",
-   "TINDAK": 3,
+   "TINDAK": 2,
    "PANTAU": 6,
    "TERCATAT": 30
   },
@@ -304,37 +304,37 @@
  },
  "langkah": {
   "dengar": {
-   "artikel": 911,
-   "sumber": 3
+   "artikel": 0,
+   "sumber": 2
   },
   "pilah": {
-   "relevan": 29,
-   "sudah_ada": 862,
+   "relevan": 0,
+   "sudah_ada": 0,
    "hoaks": 0,
-   "tidak_relevan": 3,
-   "bukan_kejadian": 17,
+   "tidak_relevan": 0,
+   "bukan_kejadian": 0,
    "luar_negeri": 0,
-   "kasus_baru": 7,
-   "digabung": 22
+   "kasus_baru": 0,
+   "digabung": 0
   },
   "timbang": {
    "DARURAT": 1,
    "JALUR KHUSUS": 38,
-   "TINDAK": 68,
+   "TINDAK": 65,
    "PANTAU": 265,
-   "TERCATAT": 1125
+   "TERCATAT": 1121
   },
   "teruskan": {
    "polda": 34,
-   "kasus": 372
+   "kasus": 369
   },
   "kabarkan": {
-   "tanggapan_terlihat": 614,
-   "kasus": 1497,
-   "tanggapan_sejak_berita_pertama": 514,
+   "tanggapan_terlihat": 613,
+   "kasus": 1490,
+   "tanggapan_sejak_berita_pertama": 513,
    "median_jeda_jam": 13.0,
    "n_jeda": 100,
-   "melewati_batas": 175
+   "melewati_batas": 176
   },
   "arsipkan": {
    "baris": 14558,
@@ -349,7 +349,7 @@
    "prov": "Tanpa lokasi",
    "topik": "jalanan",
    "nama": "Kejahatan jalanan",
-   "hari_ini": 72,
+   "hari_ini": 70,
    "rata": 32.93
   },
   {
@@ -383,14 +383,6 @@
    "nama": "Kejahatan jalanan",
    "hari_ini": 7,
    "rata": 3.0
-  },
-  {
-   "kode_prov": "18",
-   "prov": "Lampung",
-   "topik": "penipuan",
-   "nama": "Penipuan dan kejahatan daring",
-   "hari_ini": 5,
-   "rata": 0.64
   },
   {
    "kode_prov": "31",
