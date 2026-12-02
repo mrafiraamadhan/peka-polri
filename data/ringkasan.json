@@ -1,5 +1,5 @@
 {
- "diperbarui_utc": "2026-12-02T21:07:22Z",
+ "diperbarui_utc": "2026-12-02T21:58:50Z",
  "versi_aturan": "2026-10-31",
  "jalur_khusus_jenis": {
   "perkara": 9,
@@ -10,11 +10,11 @@
  "status": {
   "DARURAT": 2,
   "JALUR KHUSUS": 41,
-  "TINDAK": 76,
+  "TINDAK": 75,
   "PANTAU": 191,
-  "TERCATAT": 1253
+  "TERCATAT": 1252
  },
- "kasus_aktif": 1563,
+ "kasus_aktif": 1561,
  "topik": {
   "anggota": {
    "nama": "Perilaku anggota",
@@ -38,7 +38,7 @@
   },
   "konflik": {
    "nama": "Konflik dan kerumunan",
-   "kasus": 116
+   "kasus": 115
   },
   "lalulintas": {
    "nama": "Lalu lintas",
@@ -50,7 +50,7 @@
   },
   "darurat": {
    "nama": "Bencana dan keadaan darurat",
-   "kasus": 451
+   "kasus": 450
   }
  },
  "provinsi": {
@@ -88,7 +88,7 @@
    "nama": "Jawa Timur",
    "polda": "Polda Jawa Timur",
    "JALUR KHUSUS": 7,
-   "TINDAK": 24,
+   "TINDAK": 23,
    "PANTAU": 24,
    "TERCATAT": 74
   },
@@ -311,33 +311,33 @@
    "sumber": 3
   },
   "pilah": {
-   "relevan": 13,
-   "sudah_ada": 893,
-   "hoaks": 0,
-   "tidak_relevan": 0,
-   "bukan_kejadian": 2,
+   "relevan": 5,
+   "sudah_ada": 900,
+   "hoaks": 1,
+   "tidak_relevan": 2,
+   "bukan_kejadian": 0,
    "luar_negeri": 1,
-   "kasus_baru": 5,
-   "digabung": 8
+   "kasus_baru": 0,
+   "digabung": 5
   },
   "timbang": {
    "DARURAT": 2,
    "JALUR KHUSUS": 41,
-   "TINDAK": 76,
+   "TINDAK": 75,
    "PANTAU": 191,
-   "TERCATAT": 1253
+   "TERCATAT": 1252
   },
   "teruskan": {
    "polda": 36,
-   "kasus": 310
+   "kasus": 309
   },
   "kabarkan": {
    "tanggapan_terlihat": 646,
-   "kasus": 1563,
+   "kasus": 1561,
    "tanggapan_sejak_berita_pertama": 536,
    "median_jeda_jam": 13.1,
    "n_jeda": 110,
-   "melewati_batas": 131
+   "melewati_batas": 130
   },
   "arsipkan": {
    "baris": 14983,
@@ -347,14 +347,6 @@
   }
  },
  "lonjakan_wilayah": [
-  {
-   "kode_prov": "14",
-   "prov": "Riau",
-   "topik": "darurat",
-   "nama": "Bencana dan keadaan darurat",
-   "hari_ini": 10,
-   "rata": 2.18
-  },
   {
    "kode_prov": "31",
    "prov": "DKI Jakarta",
@@ -370,6 +362,14 @@
    "nama": "Narkoba",
    "hari_ini": 5,
    "rata": 2.11
+  },
+  {
+   "kode_prov": "14",
+   "prov": "Riau",
+   "topik": "darurat",
+   "nama": "Bencana dan keadaan darurat",
+   "hari_ini": 9,
+   "rata": 2.18
   },
   {
    "kode_prov": "94",
