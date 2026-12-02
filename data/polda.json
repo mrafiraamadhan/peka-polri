@@ -1,9 +1,9 @@
 {
- "diperbarui_utc": "2026-12-02T21:58:50Z",
+ "diperbarui_utc": "2026-12-02T22:50:22Z",
  "jendela_hari": 30,
  "hari_riwayat": 28,
  "arsip_sejak_utc": "2026-10-27T13:00:00Z",
- "kasus_tanpa_polda": 5303,
+ "kasus_tanpa_polda": 5302,
  "polda": [
   {
    "polda": "Polda Jawa Timur",
@@ -14,7 +14,7 @@
    "perlu": 357,
    "perlu_tanggap": 78,
    "persen_tanggap": 21.8,
-   "tanggap": 508,
+   "tanggap": 509,
    "jalur_khusus": 46,
    "melewati_batas": 193,
    "median_jeda_jam": 10.2,
@@ -22,11 +22,11 @@
    "topik_teratas": [
     [
      "jalanan",
-     272
+     273
     ],
     [
      "darurat",
-     175
+     174
     ],
     [
      "narkoba",
@@ -45,7 +45,7 @@
    "persen_tanggap": 19.7,
    "tanggap": 267,
    "jalur_khusus": 2,
-   "melewati_batas": 148,
+   "melewati_batas": 149,
    "median_jeda_jam": 4.2,
    "n_jeda": 45,
    "topik_teratas": [
@@ -68,8 +68,8 @@
    "provinsi": [
     "32"
    ],
-   "kasus": 607,
-   "perlu": 207,
+   "kasus": 605,
+   "perlu": 206,
    "perlu_tanggap": 38,
    "persen_tanggap": 18.4,
    "tanggap": 296,
@@ -97,13 +97,13 @@
    "provinsi": [
     "33"
    ],
-   "kasus": 475,
-   "perlu": 172,
+   "kasus": 474,
+   "perlu": 171,
    "perlu_tanggap": 27,
-   "persen_tanggap": 15.7,
+   "persen_tanggap": 15.8,
    "tanggap": 218,
    "jalur_khusus": 7,
-   "melewati_batas": 106,
+   "melewati_batas": 105,
    "median_jeda_jam": 6.7,
    "n_jeda": 27,
    "topik_teratas": [
@@ -242,7 +242,7 @@
    "provinsi": [
     "36"
    ],
-   "kasus": 272,
+   "kasus": 273,
    "perlu": 81,
    "perlu_tanggap": 13,
    "persen_tanggap": 16.0,
@@ -254,7 +254,7 @@
    "topik_teratas": [
     [
      "darurat",
-     140
+     141
     ],
     [
      "jalanan",
@@ -358,7 +358,7 @@
    "provinsi": [
     "64"
    ],
-   "kasus": 186,
+   "kasus": 185,
    "perlu": 57,
    "perlu_tanggap": 9,
    "persen_tanggap": 15.8,
@@ -370,7 +370,7 @@
    "topik_teratas": [
     [
      "darurat",
-     63
+     62
     ],
     [
      "narkoba",
@@ -412,35 +412,6 @@
    ]
   },
   {
-   "polda": "Polda Bali",
-   "provinsi": [
-    "51"
-   ],
-   "kasus": 209,
-   "perlu": 55,
-   "perlu_tanggap": 7,
-   "persen_tanggap": 12.7,
-   "tanggap": 85,
-   "jalur_khusus": 0,
-   "melewati_batas": 44,
-   "median_jeda_jam": 3.1,
-   "n_jeda": 7,
-   "topik_teratas": [
-    [
-     "darurat",
-     82
-    ],
-    [
-     "jalanan",
-     65
-    ],
-    [
-     "narkoba",
-     25
-    ]
-   ]
-  },
-  {
    "polda": "Polda Nusa Tenggara Timur",
    "provinsi": [
     "53"
@@ -466,6 +437,35 @@
     [
      "darurat",
      17
+    ]
+   ]
+  },
+  {
+   "polda": "Polda Bali",
+   "provinsi": [
+    "51"
+   ],
+   "kasus": 208,
+   "perlu": 54,
+   "perlu_tanggap": 7,
+   "persen_tanggap": 13.0,
+   "tanggap": 85,
+   "jalur_khusus": 0,
+   "melewati_batas": 43,
+   "median_jeda_jam": 3.1,
+   "n_jeda": 7,
+   "topik_teratas": [
+    [
+     "darurat",
+     82
+    ],
+    [
+     "jalanan",
+     65
+    ],
+    [
+     "narkoba",
+     24
     ]
    ]
   },
@@ -673,6 +673,35 @@
    ]
   },
   {
+   "polda": "Polda Papua",
+   "provinsi": [
+    "94"
+   ],
+   "kasus": 70,
+   "perlu": 31,
+   "perlu_tanggap": 2,
+   "persen_tanggap": 6.5,
+   "tanggap": 28,
+   "jalur_khusus": 2,
+   "melewati_batas": 13,
+   "median_jeda_jam": 4.3,
+   "n_jeda": 2,
+   "topik_teratas": [
+    [
+     "konflik",
+     19
+    ],
+    [
+     "jalanan",
+     16
+    ],
+    [
+     "darurat",
+     14
+    ]
+   ]
+  },
+  {
    "polda": "Polda Kepulauan Bangka Belitung",
    "provinsi": [
     "19"
@@ -698,35 +727,6 @@
     [
      "darurat",
      15
-    ]
-   ]
-  },
-  {
-   "polda": "Polda Papua",
-   "provinsi": [
-    "94"
-   ],
-   "kasus": 69,
-   "perlu": 30,
-   "perlu_tanggap": 2,
-   "persen_tanggap": 6.7,
-   "tanggap": 28,
-   "jalur_khusus": 2,
-   "melewati_batas": 13,
-   "median_jeda_jam": 4.3,
-   "n_jeda": 2,
-   "topik_teratas": [
-    [
-     "konflik",
-     18
-    ],
-    [
-     "jalanan",
-     16
-    ],
-    [
-     "darurat",
-     14
     ]
    ]
   },
@@ -1330,7 +1330,7 @@
    "topik": "jalanan",
    "nama": "Kejahatan jalanan",
    "kejadian": 6,
-   "kasus": 52,
+   "kasus": 53,
    "tanggal": [
     "2026-11-04",
     "2026-11-12",
