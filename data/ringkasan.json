@@ -1,48 +1,48 @@
 {
- "diperbarui_utc": "2026-12-02T03:19:18Z",
+ "diperbarui_utc": "2026-12-02T04:11:11Z",
  "versi_aturan": "2026-10-31",
  "jalur_khusus_jenis": {
   "perkara": 6,
-  "anggota": 33
+  "anggota": 32
  },
  "anggota_sudah_ditangani": 30,
  "jendela_jam": 72,
  "status": {
   "DARURAT": 0,
-  "JALUR KHUSUS": 39,
-  "TINDAK": 69,
-  "PANTAU": 264,
-  "TERCATAT": 1118
+  "JALUR KHUSUS": 38,
+  "TINDAK": 70,
+  "PANTAU": 171,
+  "TERCATAT": 1215
  },
- "kasus_aktif": 1490,
+ "kasus_aktif": 1494,
  "topik": {
   "anggota": {
    "nama": "Perilaku anggota",
-   "kasus": 66
+   "kasus": 65
   },
   "perempuan_anak": {
    "nama": "Kekerasan terhadap perempuan dan anak",
-   "kasus": 105
+   "kasus": 107
   },
   "narkoba": {
    "nama": "Narkoba",
-   "kasus": 224
+   "kasus": 220
   },
   "penipuan": {
    "nama": "Penipuan dan kejahatan daring",
-   "kasus": 86
+   "kasus": 88
   },
   "jalanan": {
    "nama": "Kejahatan jalanan",
-   "kasus": 359
+   "kasus": 363
   },
   "konflik": {
    "nama": "Konflik dan kerumunan",
-   "kasus": 105
+   "kasus": 106
   },
   "lalulintas": {
    "nama": "Lalu lintas",
-   "kasus": 101
+   "kasus": 98
   },
   "layanan": {
    "nama": "Layanan kepolisian",
@@ -50,7 +50,7 @@
   },
   "darurat": {
    "nama": "Bencana dan keadaan darurat",
-   "kasus": 443
+   "kasus": 446
   }
  },
  "provinsi": {
@@ -72,7 +72,7 @@
   "11": {
    "nama": "Aceh",
    "polda": "Polda Aceh",
-   "JALUR KHUSUS": 3,
+   "JALUR KHUSUS": 2,
    "PANTAU": 5,
    "TERCATAT": 38
   },
@@ -88,20 +88,20 @@
    "JALUR KHUSUS": 6,
    "TINDAK": 26,
    "PANTAU": 20,
-   "TERCATAT": 79
+   "TERCATAT": 77
   },
   "14": {
    "nama": "Riau",
    "polda": "Polda Riau",
    "JALUR KHUSUS": 1,
    "PANTAU": 5,
-   "TERCATAT": 37
+   "TERCATAT": 36
   },
   "94": {
    "nama": "Papua",
    "polda": "Polda Papua",
    "JALUR KHUSUS": 1,
-   "TINDAK": 1,
+   "TINDAK": 2,
    "PANTAU": 4,
    "TERCATAT": 4
   },
@@ -130,8 +130,8 @@
    "polda": "Polda Sumatera Utara",
    "JALUR KHUSUS": 2,
    "TINDAK": 3,
-   "PANTAU": 20,
-   "TERCATAT": 28
+   "PANTAU": 10,
+   "TERCATAT": 37
   },
   "15": {
    "nama": "Jambi",
@@ -160,7 +160,7 @@
    "polda": "Polda Jawa Barat",
    "TINDAK": 12,
    "PANTAU": 10,
-   "TERCATAT": 60
+   "TERCATAT": 61
   },
   "82": {
    "nama": "Maluku Utara",
@@ -174,7 +174,7 @@
    "polda": "Polda Kalimantan Tengah",
    "TINDAK": 1,
    "PANTAU": 2,
-   "TERCATAT": 16
+   "TERCATAT": 17
   },
   "96": {
    "nama": "Papua Tengah",
@@ -261,7 +261,7 @@
    "nama": "DKI Jakarta",
    "polda": "Polda Metro Jaya",
    "PANTAU": 6,
-   "TERCATAT": 37
+   "TERCATAT": 38
   },
   "51": {
    "nama": "Bali",
@@ -300,62 +300,46 @@
  },
  "langkah": {
   "dengar": {
-   "artikel": 908,
+   "artikel": 811,
    "sumber": 3
   },
   "pilah": {
-   "relevan": 44,
-   "sudah_ada": 836,
-   "hoaks": 0,
-   "tidak_relevan": 8,
+   "relevan": 57,
+   "sudah_ada": 730,
+   "hoaks": 2,
+   "tidak_relevan": 3,
    "bukan_kejadian": 19,
-   "luar_negeri": 1,
-   "kasus_baru": 19,
-   "digabung": 25
+   "luar_negeri": 0,
+   "kasus_baru": 21,
+   "digabung": 36
   },
   "timbang": {
    "DARURAT": 0,
-   "JALUR KHUSUS": 39,
-   "TINDAK": 69,
-   "PANTAU": 264,
-   "TERCATAT": 1118
+   "JALUR KHUSUS": 38,
+   "TINDAK": 70,
+   "PANTAU": 171,
+   "TERCATAT": 1215
   },
   "teruskan": {
    "polda": 34,
-   "kasus": 372
+   "kasus": 279
   },
   "kabarkan": {
-   "tanggapan_terlihat": 611,
-   "kasus": 1490,
-   "tanggapan_sejak_berita_pertama": 512,
+   "tanggapan_terlihat": 613,
+   "kasus": 1494,
+   "tanggapan_sejak_berita_pertama": 514,
    "median_jeda_jam": 13.2,
    "n_jeda": 99,
-   "melewati_batas": 175
+   "melewati_batas": 117
   },
   "arsipkan": {
-   "baris": 14612,
+   "baris": 14633,
    "dikoreksi": 77,
    "bulan": 3,
    "hari_riwayat": 28
   }
  },
  "lonjakan_wilayah": [
-  {
-   "kode_prov": "12",
-   "prov": "Sumatera Utara",
-   "topik": "darurat",
-   "nama": "Bencana dan keadaan darurat",
-   "hari_ini": 6,
-   "rata": 2.39
-  },
-  {
-   "kode_prov": null,
-   "prov": "Tanpa lokasi",
-   "topik": "jalanan",
-   "nama": "Kejahatan jalanan",
-   "hari_ini": 66,
-   "rata": 32.89
-  },
   {
    "kode_prov": "18",
    "prov": "Lampung",
@@ -369,15 +353,23 @@
    "prov": "Papua",
    "topik": "konflik",
    "nama": "Konflik dan kerumunan",
-   "hari_ini": 5,
+   "hari_ini": 6,
    "rata": 0.14
+  },
+  {
+   "kode_prov": null,
+   "prov": "Tanpa lokasi",
+   "topik": "perempuan_anak",
+   "nama": "Kekerasan terhadap perempuan dan anak",
+   "hari_ini": 19,
+   "rata": 9.25
   },
   {
    "kode_prov": "62",
    "prov": "Kalimantan Tengah",
    "topik": "narkoba",
    "nama": "Narkoba",
-   "hari_ini": 5,
+   "hari_ini": 6,
    "rata": 1.96
   },
   {
@@ -389,11 +381,19 @@
    "rata": 2.0
   },
   {
+   "kode_prov": "18",
+   "prov": "Lampung",
+   "topik": "penipuan",
+   "nama": "Penipuan dan kejahatan daring",
+   "hari_ini": 5,
+   "rata": 0.64
+  },
+  {
    "kode_prov": "31",
    "prov": "DKI Jakarta",
    "topik": "jalanan",
    "nama": "Kejahatan jalanan",
-   "hari_ini": 10,
+   "hari_ini": 11,
    "rata": 2.86
   }
  ],
@@ -401,6 +401,16 @@
  "hari_riwayat": 28,
  "gempa_darurat": [],
  "hoaks_terbaru": [
+  {
+   "judul": "[SALAH] Video Prabowo Seleksi Calon Cawapres Pengganti Gibran",
+   "url": "https://turnbackhoax.id/articles/37589-salah-video-prabowo-seleksi-calon-cawapres-pengganti-gibran",
+   "terbit": null
+  },
+  {
+   "judul": "[SALAH] Prabowo Tunjuk Kaesang Gantikan Zulhas Menjadi Ketua Satgas Kopdes Merah Putih",
+   "url": "https://turnbackhoax.id/articles/37588-salah-prabowo-tunjuk-kaesang-gantikan-zulhas-menjadi-ketua-satgas-kopdes-merah-putih",
+   "terbit": null
+  },
   {
    "judul": "[SALAH] Megawati Mengajak Gibran Kembali ke PDIP",
    "url": "https://turnbackhoax.id/articles/37587-salah-megawati-mengajak-gibran-kembali-ke-pdip",
@@ -419,16 +429,6 @@
   {
    "judul": "[SALAH] Gibran Rakabuming Raka Ditangkap KPK",
    "url": "https://turnbackhoax.id/articles/37579-salah-gibran-rakabuming-raka-ditangkap-kpk",
-   "terbit": null
-  },
-  {
-   "judul": "[SALAH] Ahok Resmi Gabung dengan PSI",
-   "url": "https://turnbackhoax.id/articles/37578-salah-ahok-resmi-gabung-dengan-psi",
-   "terbit": null
-  },
-  {
-   "judul": "[SALAH] Gibran Rakabuming Raka Ditangkap Bareskrim Polri\"",
-   "url": "https://turnbackhoax.id/articles/37577-salah-gibran-rakabuming-raka-ditangkap-bareskrim-polri",
    "terbit": null
   }
  ]
