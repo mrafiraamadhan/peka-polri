@@ -1,17 +1,28 @@
 {
- "diperbarui_utc": "2026-12-02T13:22:06Z",
+ "diperbarui_utc": "2026-12-02T14:13:50Z",
  "terbaru": {
-  "waktu_utc": "2026-12-01T21:46:19Z",
-  "magnitudo": 3.2,
-  "kedalaman": "12 km",
-  "wilayah": "Pusat gempa berada di laut 20 km barat laut Lombok Barat",
+  "waktu_utc": "2026-12-02T13:17:44Z",
+  "magnitudo": 5.5,
+  "kedalaman": "55 km",
+  "wilayah": "Pusat gempa berada di laut 50 km barat Pariaman",
   "potensi": "Gempa ini dirasakan untuk diteruskan pada masyarakat",
-  "dirasakan": "III Kota Mataram , III Kab. Lombok Barat",
-  "koordinat": "-8.53,116.04",
-  "prov": "Nusa Tenggara Barat",
-  "kode_prov": "52"
+  "dirasakan": "III Kota Padang, III Padang Panjang, III Bukittinggi, III Pasaman, III Bonjol, III Painan",
+  "koordinat": "-0.76,99.71",
+  "prov": "Sumatera Barat",
+  "kode_prov": "13"
  },
  "dirasakan": [
+  {
+   "waktu_utc": "2026-12-02T13:17:44Z",
+   "magnitudo": 5.5,
+   "kedalaman": "55 km",
+   "wilayah": "Pusat gempa berada di laut 50 km barat Pariaman",
+   "potensi": null,
+   "dirasakan": "III Kota Padang, III Padang Panjang, III Bukittinggi, III Pasaman, III Bonjol, III Painan",
+   "koordinat": "-0.76,99.71",
+   "prov": "Sumatera Barat",
+   "kode_prov": "13"
+  },
   {
    "waktu_utc": "2026-12-01T21:46:19Z",
    "magnitudo": 3.2,
@@ -165,20 +176,20 @@
    "koordinat": "-2.49,140.66",
    "prov": "Papua",
    "kode_prov": "94"
-  },
-  {
-   "waktu_utc": "2026-11-27T02:39:21Z",
-   "magnitudo": 4.3,
-   "kedalaman": "21 km",
-   "wilayah": "Pusat gempa berada dilaut 92 km utara Ruteng-Manggarai",
-   "potensi": null,
-   "dirasakan": "II Manggarai",
-   "koordinat": "-7.79,120.49",
-   "prov": "Nusa Tenggara Timur",
-   "kode_prov": "53"
   }
  ],
  "m5": [
+  {
+   "waktu_utc": "2026-12-02T13:17:44Z",
+   "magnitudo": 5.5,
+   "kedalaman": "55 km",
+   "wilayah": "49 km BaratDaya PARIAMAN-SUMBAR",
+   "potensi": "Tidak berpotensi tsunami",
+   "dirasakan": null,
+   "koordinat": "-0.76,99.71",
+   "prov": "Sumatera Barat",
+   "kode_prov": "13"
+  },
   {
    "waktu_utc": "2026-11-29T15:18:57Z",
    "magnitudo": 5.1,
@@ -332,17 +343,6 @@
    "koordinat": "-6.03,131.62",
    "prov": null,
    "kode_prov": null
-  },
-  {
-   "waktu_utc": "2026-11-15T20:51:57Z",
-   "magnitudo": 5.4,
-   "kedalaman": "323 km",
-   "wilayah": "265 km Tenggara BURUSELATAN-MALUKU",
-   "potensi": "Tidak berpotensi tsunami",
-   "dirasakan": null,
-   "koordinat": "-5.97,128.82",
-   "prov": "Maluku",
-   "kode_prov": "81"
   }
  ]
 }
