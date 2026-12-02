@@ -1,5 +1,5 @@
 {
- "diperbarui_utc": "2026-12-02T18:32:29Z",
+ "diperbarui_utc": "2026-12-02T19:24:16Z",
  "versi_aturan": "2026-10-31",
  "jalur_khusus_jenis": {
   "perkara": 9,
@@ -11,10 +11,10 @@
   "DARURAT": 2,
   "JALUR KHUSUS": 41,
   "TINDAK": 77,
-  "PANTAU": 187,
-  "TERCATAT": 1257
+  "PANTAU": 189,
+  "TERCATAT": 1258
  },
- "kasus_aktif": 1564,
+ "kasus_aktif": 1567,
  "topik": {
   "anggota": {
    "nama": "Perilaku anggota",
@@ -22,7 +22,7 @@
   },
   "perempuan_anak": {
    "nama": "Kekerasan terhadap perempuan dan anak",
-   "kasus": 108
+   "kasus": 109
   },
   "narkoba": {
    "nama": "Narkoba",
@@ -34,7 +34,7 @@
   },
   "jalanan": {
    "nama": "Kejahatan jalanan",
-   "kasus": 399
+   "kasus": 401
   },
   "konflik": {
    "nama": "Konflik dan kerumunan",
@@ -81,7 +81,7 @@
    "nama": "Aceh",
    "polda": "Polda Aceh",
    "JALUR KHUSUS": 2,
-   "PANTAU": 5,
+   "PANTAU": 6,
    "TERCATAT": 33
   },
   "35": {
@@ -89,7 +89,7 @@
    "polda": "Polda Jawa Timur",
    "JALUR KHUSUS": 7,
    "TINDAK": 25,
-   "PANTAU": 22,
+   "PANTAU": 23,
    "TERCATAT": 74
   },
   "14": {
@@ -311,36 +311,36 @@
    "sumber": 3
   },
   "pilah": {
-   "relevan": 18,
-   "sudah_ada": 879,
-   "hoaks": 2,
-   "tidak_relevan": 2,
-   "bukan_kejadian": 8,
-   "luar_negeri": 0,
-   "kasus_baru": 8,
-   "digabung": 10
+   "relevan": 11,
+   "sudah_ada": 887,
+   "hoaks": 0,
+   "tidak_relevan": 1,
+   "bukan_kejadian": 7,
+   "luar_negeri": 3,
+   "kasus_baru": 3,
+   "digabung": 8
   },
   "timbang": {
    "DARURAT": 2,
    "JALUR KHUSUS": 41,
    "TINDAK": 77,
-   "PANTAU": 187,
-   "TERCATAT": 1257
+   "PANTAU": 189,
+   "TERCATAT": 1258
   },
   "teruskan": {
    "polda": 36,
-   "kasus": 307
+   "kasus": 309
   },
   "kabarkan": {
    "tanggapan_terlihat": 650,
-   "kasus": 1564,
+   "kasus": 1567,
    "tanggapan_sejak_berita_pertama": 540,
    "median_jeda_jam": 13.1,
    "n_jeda": 110,
-   "melewati_batas": 131
+   "melewati_batas": 132
   },
   "arsipkan": {
-   "baris": 14974,
+   "baris": 14977,
    "dikoreksi": 77,
    "bulan": 3,
    "hari_riwayat": 28
@@ -352,7 +352,7 @@
    "prov": "Riau",
    "topik": "darurat",
    "nama": "Bencana dan keadaan darurat",
-   "hari_ini": 11,
+   "hari_ini": 10,
    "rata": 2.18
   },
   {
@@ -369,7 +369,7 @@
    "topik": "narkoba",
    "nama": "Narkoba",
    "hari_ini": 5,
-   "rata": 2.07
+   "rata": 2.11
   },
   {
    "kode_prov": "94",
@@ -377,7 +377,7 @@
    "topik": "konflik",
    "nama": "Konflik dan kerumunan",
    "hari_ini": 14,
-   "rata": 0.57
+   "rata": 0.61
   },
   {
    "kode_prov": "74",
