@@ -1,9 +1,9 @@
 {
- "diperbarui_utc": "2026-12-03T17:31:57Z",
+ "diperbarui_utc": "2026-12-03T18:23:57Z",
  "jendela_hari": 30,
  "hari_riwayat": 28,
  "arsip_sejak_utc": "2026-10-27T13:00:00Z",
- "kasus_tanpa_polda": 5245,
+ "kasus_tanpa_polda": 5249,
  "polda": [
   {
    "polda": "Polda Jawa Timur",
@@ -12,13 +12,13 @@
    ],
    "kasus": 925,
    "perlu": 360,
-   "perlu_tanggap": 79,
-   "persen_tanggap": 21.9,
-   "tanggap": 497,
+   "perlu_tanggap": 80,
+   "persen_tanggap": 22.2,
+   "tanggap": 498,
    "jalur_khusus": 47,
-   "melewati_batas": 195,
-   "median_jeda_jam": 13.4,
-   "n_jeda": 79,
+   "melewati_batas": 194,
+   "median_jeda_jam": 13.6,
+   "n_jeda": 80,
    "topik_teratas": [
     [
      "jalanan",
@@ -103,7 +103,7 @@
    "persen_tanggap": 16.4,
    "tanggap": 215,
    "jalur_khusus": 9,
-   "melewati_batas": 104,
+   "melewati_batas": 105,
    "median_jeda_jam": 7.3,
    "n_jeda": 29,
    "topik_teratas": [
@@ -126,10 +126,10 @@
    "provinsi": [
     "12"
    ],
-   "kasus": 415,
-   "perlu": 119,
+   "kasus": 417,
+   "perlu": 120,
    "perlu_tanggap": 25,
-   "persen_tanggap": 21.0,
+   "persen_tanggap": 20.8,
    "tanggap": 258,
    "jalur_khusus": 14,
    "melewati_batas": 69,
@@ -142,11 +142,11 @@
     ],
     [
      "jalanan",
-     95
+     96
     ],
     [
      "darurat",
-     75
+     76
     ]
    ]
   },
@@ -509,7 +509,7 @@
    "persen_tanggap": 4.1,
    "tanggap": 30,
    "jalur_khusus": 2,
-   "melewati_batas": 19,
+   "melewati_batas": 18,
    "median_jeda_jam": 4.3,
    "n_jeda": 2,
    "topik_teratas": [
@@ -1498,6 +1498,28 @@
    "penanggung_jawab": "Kasat Binmas Polres Sukabumi Kota bersama pemerintah daerah"
   },
   {
+   "kode_kab": "1212",
+   "kabkota": "Kabupaten Deli Serdang",
+   "kode_prov": "12",
+   "provinsi": "Sumatera Utara",
+   "polda": "Polda Sumatera Utara",
+   "polres": "Polresta Deli Serdang",
+   "topik": "jalanan",
+   "nama": "Kejahatan jalanan",
+   "kejadian": 6,
+   "kasus": 16,
+   "tanggal": [
+    "2026-11-05",
+    "2026-11-09",
+    "2026-11-19",
+    "2026-11-24",
+    "2026-11-28",
+    "2026-12-01"
+   ],
+   "kejadian_ditanggapi": 5,
+   "penanggung_jawab": "Kasat Binmas Polresta Deli Serdang bersama pemerintah daerah"
+  },
+  {
    "kode_kab": "3672",
    "kabkota": "Kota Cilegon",
    "kode_prov": "36",
@@ -1518,28 +1540,6 @@
    ],
    "kejadian_ditanggapi": 4,
    "penanggung_jawab": "Kasat Binmas Polres Cilegon bersama pemerintah daerah"
-  },
-  {
-   "kode_kab": "1212",
-   "kabkota": "Kabupaten Deli Serdang",
-   "kode_prov": "12",
-   "provinsi": "Sumatera Utara",
-   "polda": "Polda Sumatera Utara",
-   "polres": "Polresta Deli Serdang",
-   "topik": "jalanan",
-   "nama": "Kejahatan jalanan",
-   "kejadian": 6,
-   "kasus": 15,
-   "tanggal": [
-    "2026-11-05",
-    "2026-11-09",
-    "2026-11-19",
-    "2026-11-24",
-    "2026-11-28",
-    "2026-12-01"
-   ],
-   "kejadian_ditanggapi": 5,
-   "penanggung_jawab": "Kasat Binmas Polresta Deli Serdang bersama pemerintah daerah"
   },
   {
    "kode_kab": "1471",
