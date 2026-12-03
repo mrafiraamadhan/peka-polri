@@ -1,48 +1,48 @@
 {
- "diperbarui_utc": "2026-12-03T14:06:18Z",
+ "diperbarui_utc": "2026-12-03T14:57:40Z",
  "versi_aturan": "2026-10-31",
  "jalur_khusus_jenis": {
-  "perkara": 12,
-  "anggota": 46
+  "perkara": 11,
+  "anggota": 47
  },
- "anggota_sudah_ditangani": 19,
+ "anggota_sudah_ditangani": 20,
  "jendela_jam": 72,
  "status": {
   "DARURAT": 2,
   "JALUR KHUSUS": 58,
-  "TINDAK": 96,
+  "TINDAK": 95,
   "PANTAU": 195,
-  "TERCATAT": 1234
+  "TERCATAT": 1238
  },
- "kasus_aktif": 1585,
+ "kasus_aktif": 1588,
  "topik": {
   "anggota": {
    "nama": "Perilaku anggota",
-   "kasus": 70
+   "kasus": 72
   },
   "perempuan_anak": {
    "nama": "Kekerasan terhadap perempuan dan anak",
-   "kasus": 110
+   "kasus": 112
   },
   "narkoba": {
    "nama": "Narkoba",
-   "kasus": 231
+   "kasus": 236
   },
   "penipuan": {
    "nama": "Penipuan dan kejahatan daring",
-   "kasus": 99
+   "kasus": 100
   },
   "jalanan": {
    "nama": "Kejahatan jalanan",
-   "kasus": 410
+   "kasus": 408
   },
   "konflik": {
    "nama": "Konflik dan kerumunan",
-   "kasus": 142
+   "kasus": 139
   },
   "lalulintas": {
    "nama": "Lalu lintas",
-   "kasus": 97
+   "kasus": 94
   },
   "layanan": {
    "nama": "Layanan kepolisian",
@@ -50,10 +50,19 @@
   },
   "darurat": {
    "nama": "Bencana dan keadaan darurat",
-   "kasus": 425
+   "kasus": 426
   }
  },
  "provinsi": {
+  "35": {
+   "nama": "Jawa Timur",
+   "polda": "Polda Jawa Timur",
+   "DARURAT": 1,
+   "JALUR KHUSUS": 10,
+   "TINDAK": 22,
+   "PANTAU": 23,
+   "TERCATAT": 81
+  },
   "94": {
    "nama": "Papua",
    "polda": "Polda Papua",
@@ -61,15 +70,6 @@
    "TINDAK": 5,
    "PANTAU": 26,
    "TERCATAT": 9
-  },
-  "35": {
-   "nama": "Jawa Timur",
-   "polda": "Polda Jawa Timur",
-   "DARURAT": 1,
-   "JALUR KHUSUS": 10,
-   "TINDAK": 22,
-   "PANTAU": 22,
-   "TERCATAT": 82
   },
   "53": {
    "nama": "Nusa Tenggara Timur",
@@ -83,7 +83,7 @@
    "polda": "Polda Aceh",
    "JALUR KHUSUS": 2,
    "PANTAU": 6,
-   "TERCATAT": 30
+   "TERCATAT": 29
   },
   "16": {
    "nama": "Sumatera Selatan",
@@ -120,7 +120,7 @@
    "JALUR KHUSUS": 3,
    "TINDAK": 5,
    "PANTAU": 11,
-   "TERCATAT": 37
+   "TERCATAT": 38
   },
   "15": {
    "nama": "Jambi",
@@ -152,7 +152,7 @@
    "JALUR KHUSUS": 1,
    "TINDAK": 1,
    "PANTAU": 5,
-   "TERCATAT": 11
+   "TERCATAT": 12
   },
   "14": {
    "nama": "Riau",
@@ -165,14 +165,14 @@
    "nama": "Nusa Tenggara Barat",
    "polda": "Polda Nusa Tenggara Barat",
    "JALUR KHUSUS": 2,
-   "PANTAU": 2,
+   "PANTAU": 3,
    "TERCATAT": 8
   },
   "33": {
    "nama": "Jawa Tengah",
    "polda": "Polda Jawa Tengah",
    "JALUR KHUSUS": 2,
-   "TINDAK": 11,
+   "TINDAK": 10,
    "PANTAU": 6,
    "TERCATAT": 36
   },
@@ -181,14 +181,14 @@
    "polda": "Polda Jawa Barat",
    "TINDAK": 13,
    "PANTAU": 9,
-   "TERCATAT": 62
+   "TERCATAT": 63
   },
   "36": {
    "nama": "Banten",
    "polda": "Polda Banten",
    "TINDAK": 3,
-   "PANTAU": 4,
-   "TERCATAT": 45
+   "PANTAU": 3,
+   "TERCATAT": 41
   },
   "74": {
    "nama": "Sulawesi Tenggara",
@@ -223,14 +223,14 @@
    "polda": "Polda Sumatera Barat",
    "TINDAK": 1,
    "PANTAU": 3,
-   "TERCATAT": 15
+   "TERCATAT": 17
   },
   "64": {
    "nama": "Kalimantan Timur",
    "polda": "Polda Kalimantan Timur",
    "TINDAK": 1,
    "PANTAU": 5,
-   "TERCATAT": 16
+   "TERCATAT": 17
   },
   "96": {
    "nama": "Papua Tengah",
@@ -285,19 +285,13 @@
    "polda": "Polda Kalimantan Barat",
    "TINDAK": 1,
    "PANTAU": 4,
-   "TERCATAT": 17
+   "TERCATAT": 18
   },
   "91": {
    "nama": "Papua Barat",
    "polda": "Polda Papua Barat",
    "PANTAU": 3,
    "TERCATAT": 3
-  },
-  "75": {
-   "nama": "Gorontalo",
-   "polda": "Polda Gorontalo",
-   "PANTAU": 2,
-   "TERCATAT": 4
   },
   "51": {
    "nama": "Bali",
@@ -311,6 +305,12 @@
    "PANTAU": 2,
    "TERCATAT": 5
   },
+  "75": {
+   "nama": "Gorontalo",
+   "polda": "Polda Gorontalo",
+   "PANTAU": 1,
+   "TERCATAT": 4
+  },
   "65": {
    "nama": "Kalimantan Utara",
    "polda": "Polda Kalimantan Utara",
@@ -319,40 +319,40 @@
  },
  "langkah": {
   "dengar": {
-   "artikel": 906,
+   "artikel": 907,
    "sumber": 3
   },
   "pilah": {
-   "relevan": 52,
-   "sudah_ada": 836,
-   "hoaks": 2,
+   "relevan": 45,
+   "sudah_ada": 839,
+   "hoaks": 0,
    "tidak_relevan": 8,
-   "bukan_kejadian": 8,
+   "bukan_kejadian": 15,
    "luar_negeri": 0,
-   "kasus_baru": 26,
+   "kasus_baru": 19,
    "digabung": 26
   },
   "timbang": {
    "DARURAT": 2,
    "JALUR KHUSUS": 58,
-   "TINDAK": 96,
+   "TINDAK": 95,
    "PANTAU": 195,
-   "TERCATAT": 1234
+   "TERCATAT": 1238
   },
   "teruskan": {
    "polda": 36,
-   "kasus": 351
+   "kasus": 350
   },
   "kabarkan": {
-   "tanggapan_terlihat": 649,
-   "kasus": 1585,
-   "tanggapan_sejak_berita_pertama": 536,
+   "tanggapan_terlihat": 652,
+   "kasus": 1588,
+   "tanggapan_sejak_berita_pertama": 539,
    "median_jeda_jam": 15.5,
    "n_jeda": 113,
-   "melewati_batas": 126
+   "melewati_batas": 128
   },
   "arsipkan": {
-   "baris": 15368,
+   "baris": 15387,
    "dikoreksi": 77,
    "bulan": 3,
    "hari_riwayat": 28
@@ -413,6 +413,11 @@
  "gempa_darurat": [],
  "hoaks_terbaru": [
   {
+   "judul": "[PENIPUAN] Undian Berhadiah Umroh Hingga Emas Spesial Festival Akhir Tahun dari Seabank",
+   "url": "https://turnbackhoax.id/articles/37610-penipuan-undian-berhadiah-umroh-hingga-emas-spesial-festival-akhir-tahun-dari-seabank",
+   "terbit": null
+  },
+  {
    "judul": "[SALAH] Listyo Sigit Terseret dalam Kasus Pemberantasan Mafia Solar Bersubsidi",
    "url": "https://turnbackhoax.id/articles/37609-salah-listyo-sigit-terseret-dalam-kasus-pemberantasan-mafia-solar-bersubsidi",
    "terbit": null
@@ -435,11 +440,6 @@
   {
    "judul": "[SALAH] 18 Mahasiswa Papua Tewas Dalam Insiden Ricuh di Kendari",
    "url": "https://turnbackhoax.id/articles/37596-salah-18-mahasiswa-papua-tewas-dalam-insiden-ricuh-di-kendari",
-   "terbit": null
-  },
-  {
-   "judul": "[SALAH] Video \"Prabowo Dukung Pemakzulan Gibran\"",
-   "url": "https://turnbackhoax.id/articles/37591-salah-video-prabowo-dukung-pemakzulan-gibran",
    "terbit": null
   }
  ]
