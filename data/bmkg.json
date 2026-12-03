@@ -1,17 +1,28 @@
 {
- "diperbarui_utc": "2026-12-03T11:31:16Z",
+ "diperbarui_utc": "2026-12-03T12:23:14Z",
  "terbaru": {
-  "waktu_utc": "2026-12-02T22:38:56Z",
-  "magnitudo": 4.1,
+  "waktu_utc": "2026-12-03T11:32:10Z",
+  "magnitudo": 5.5,
   "kedalaman": "10 km",
-  "wilayah": "Pusat gempa berada di laut 60 km Timur Laut RUTENG-MANGGARAI",
+  "wilayah": "Pusat gempa berada di laut 35 km Timur Laut Nagekeo",
   "potensi": "Gempa ini dirasakan untuk diteruskan pada masyarakat",
-  "dirasakan": "II-III Kab. Manggarai",
-  "koordinat": "-8.22,120.83",
+  "dirasakan": "IV Kab. Ende, IV Kab. Sikka, III-IV Kab. Manggarai Timur, III-IV kab. Ngada, II Kab. Sumba Timur, III-IV Kab. Manggarai",
+  "koordinat": "-8.37,121.40",
   "prov": "Nusa Tenggara Timur",
   "kode_prov": "53"
  },
  "dirasakan": [
+  {
+   "waktu_utc": "2026-12-03T11:32:10Z",
+   "magnitudo": 5.5,
+   "kedalaman": "10 km",
+   "wilayah": "Pusat gempa berada di laut 35 km Timur Laut Nagekeo",
+   "potensi": null,
+   "dirasakan": "IV Kab. Ende, IV Kab. Sikka, III-IV Kab. Manggarai Timur, III-IV kab. Ngada, II Kab. Sumba Timur, III-IV Kab. Manggarai",
+   "koordinat": "-8.37,121.40",
+   "prov": "Nusa Tenggara Timur",
+   "kode_prov": "53"
+  },
   {
    "waktu_utc": "2026-12-02T22:38:56Z",
    "magnitudo": 4.1,
@@ -165,20 +176,20 @@
    "koordinat": "5.03,94.50",
    "prov": "Aceh",
    "kode_prov": "11"
-  },
-  {
-   "waktu_utc": "2026-11-27T19:28:05Z",
-   "magnitudo": 4.3,
-   "kedalaman": "4 km",
-   "wilayah": "Pusat gempa berada di darat 7 km barat Poso",
-   "potensi": null,
-   "dirasakan": "III Pendolo",
-   "koordinat": "-2.06,120.62",
-   "prov": null,
-   "kode_prov": null
   }
  ],
  "m5": [
+  {
+   "waktu_utc": "2026-12-03T11:32:10Z",
+   "magnitudo": 5.5,
+   "kedalaman": "10 km",
+   "wilayah": "35 km TimurLaut MBAY-NAGEKEO-NTT",
+   "potensi": "Tidak berpotensi tsunami",
+   "dirasakan": null,
+   "koordinat": "-8.37,121.40",
+   "prov": "Nusa Tenggara Timur",
+   "kode_prov": "53"
+  },
   {
    "waktu_utc": "2026-12-02T20:07:16Z",
    "magnitudo": 5.2,
@@ -332,17 +343,6 @@
    "koordinat": "-8.17,120.54",
    "prov": "Nusa Tenggara Timur",
    "kode_prov": "53"
-  },
-  {
-   "waktu_utc": "2026-11-18T03:24:03Z",
-   "magnitudo": 5.3,
-   "kedalaman": "56 km",
-   "wilayah": "75 km BaratLaut INTANJAYA-PAPUATENGAH",
-   "potensi": "Tidak berpotensi tsunami",
-   "dirasakan": null,
-   "koordinat": "-2.83,136.73",
-   "prov": null,
-   "kode_prov": null
   }
  ]
 }
