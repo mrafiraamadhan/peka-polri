@@ -1,5 +1,5 @@
 {
- "diperbarui_utc": "2026-12-04T21:14:55Z",
+ "diperbarui_utc": "2026-12-04T22:06:13Z",
  "versi_aturan": "2026-10-31",
  "jalur_khusus_jenis": {
   "perkara": 16,
@@ -11,10 +11,10 @@
   "DARURAT": 1,
   "JALUR KHUSUS": 63,
   "TINDAK": 110,
-  "PANTAU": 227,
-  "TERCATAT": 1268
+  "PANTAU": 228,
+  "TERCATAT": 1269
  },
- "kasus_aktif": 1669,
+ "kasus_aktif": 1671,
  "topik": {
   "anggota": {
    "nama": "Perilaku anggota",
@@ -34,7 +34,7 @@
   },
   "jalanan": {
    "nama": "Kejahatan jalanan",
-   "kasus": 399
+   "kasus": 400
   },
   "konflik": {
    "nama": "Konflik dan kerumunan",
@@ -50,7 +50,7 @@
   },
   "darurat": {
    "nama": "Bencana dan keadaan darurat",
-   "kasus": 413
+   "kasus": 414
   }
  },
  "provinsi": {
@@ -61,7 +61,7 @@
    "JALUR KHUSUS": 9,
    "TINDAK": 26,
    "PANTAU": 21,
-   "TERCATAT": 78
+   "TERCATAT": 80
   },
   "53": {
    "nama": "Nusa Tenggara Timur",
@@ -75,7 +75,7 @@
    "polda": "Polda Aceh",
    "JALUR KHUSUS": 2,
    "PANTAU": 4,
-   "TERCATAT": 22
+   "TERCATAT": 23
   },
   "15": {
    "nama": "Jambi",
@@ -122,7 +122,7 @@
    "JALUR KHUSUS": 10,
    "TINDAK": 2,
    "PANTAU": 4,
-   "TERCATAT": 25
+   "TERCATAT": 24
   },
   "81": {
    "nama": "Maluku",
@@ -268,7 +268,7 @@
    "nama": "DKI Jakarta",
    "polda": "Polda Metro Jaya",
    "TINDAK": 1,
-   "PANTAU": 10,
+   "PANTAU": 11,
    "TERCATAT": 28
   },
   "63": {
@@ -324,40 +324,40 @@
  },
  "langkah": {
   "dengar": {
-   "artikel": 907,
+   "artikel": 906,
    "sumber": 3
   },
   "pilah": {
-   "relevan": 12,
-   "sudah_ada": 890,
-   "hoaks": 0,
+   "relevan": 18,
+   "sudah_ada": 882,
+   "hoaks": 3,
    "tidak_relevan": 1,
-   "bukan_kejadian": 3,
-   "luar_negeri": 1,
-   "kasus_baru": 5,
-   "digabung": 7
+   "bukan_kejadian": 2,
+   "luar_negeri": 0,
+   "kasus_baru": 4,
+   "digabung": 14
   },
   "timbang": {
    "DARURAT": 1,
    "JALUR KHUSUS": 63,
    "TINDAK": 110,
-   "PANTAU": 227,
-   "TERCATAT": 1268
+   "PANTAU": 228,
+   "TERCATAT": 1269
   },
   "teruskan": {
    "polda": 37,
-   "kasus": 401
+   "kasus": 402
   },
   "kabarkan": {
    "tanggapan_terlihat": 677,
-   "kasus": 1669,
+   "kasus": 1671,
    "tanggapan_sejak_berita_pertama": 565,
    "median_jeda_jam": 14.1,
    "n_jeda": 112,
    "melewati_batas": 152
   },
   "arsipkan": {
-   "baris": 15959,
+   "baris": 15963,
    "dikoreksi": 77,
    "bulan": 3,
    "hari_riwayat": 28
@@ -370,7 +370,7 @@
    "topik": "konflik",
    "nama": "Konflik dan kerumunan",
    "hari_ini": 9,
-   "rata": 0.82
+   "rata": 0.86
   },
   {
    "kode_prov": "94",
