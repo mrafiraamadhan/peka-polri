@@ -1,9 +1,9 @@
 {
- "diperbarui_utc": "2026-12-04T23:49:44Z",
+ "diperbarui_utc": "2026-12-04T23:53:49Z",
  "jendela_hari": 30,
  "hari_riwayat": 28,
  "arsip_sejak_utc": "2026-10-27T13:00:00Z",
- "kasus_tanpa_polda": 5271,
+ "kasus_tanpa_polda": 5272,
  "polda": [
   {
    "polda": "Polda Jawa Timur",
@@ -184,10 +184,10 @@
    "provinsi": [
     "94"
    ],
-   "kasus": 146,
-   "perlu": 100,
+   "kasus": 149,
+   "perlu": 103,
    "perlu_tanggap": 2,
-   "persen_tanggap": 2.0,
+   "persen_tanggap": 1.9,
    "tanggap": 36,
    "jalur_khusus": 2,
    "melewati_batas": 35,
@@ -196,7 +196,7 @@
    "topik_teratas": [
     [
      "konflik",
-     97
+     100
     ],
     [
      "jalanan",
@@ -789,6 +789,35 @@
    ]
   },
   {
+   "polda": "Polda yang membawahi Papua Tengah",
+   "provinsi": [
+    "96"
+   ],
+   "kasus": 57,
+   "perlu": 24,
+   "perlu_tanggap": 0,
+   "persen_tanggap": 0.0,
+   "tanggap": 26,
+   "jalur_khusus": 1,
+   "melewati_batas": 15,
+   "median_jeda_jam": null,
+   "n_jeda": 0,
+   "topik_teratas": [
+    [
+     "narkoba",
+     15
+    ],
+    [
+     "konflik",
+     14
+    ],
+    [
+     "jalanan",
+     11
+    ]
+   ]
+  },
+  {
    "polda": "Polda Bengkulu",
    "provinsi": [
     "17"
@@ -813,35 +842,6 @@
     ],
     [
      "narkoba",
-     11
-    ]
-   ]
-  },
-  {
-   "polda": "Polda yang membawahi Papua Tengah",
-   "provinsi": [
-    "96"
-   ],
-   "kasus": 56,
-   "perlu": 23,
-   "perlu_tanggap": 0,
-   "persen_tanggap": 0.0,
-   "tanggap": 26,
-   "jalur_khusus": 1,
-   "melewati_batas": 15,
-   "median_jeda_jam": null,
-   "n_jeda": 0,
-   "topik_teratas": [
-    [
-     "narkoba",
-     15
-    ],
-    [
-     "konflik",
-     13
-    ],
-    [
-     "jalanan",
      11
     ]
    ]
