@@ -1,5 +1,5 @@
 {
- "diperbarui_utc": "2026-12-05T18:02:30Z",
+ "diperbarui_utc": "2026-12-05T18:54:07Z",
  "versi_aturan": "2026-10-31",
  "jalur_khusus_jenis": {
   "perkara": 15,
@@ -10,11 +10,11 @@
  "status": {
   "DARURAT": 3,
   "JALUR KHUSUS": 58,
-  "TINDAK": 101,
-  "PANTAU": 244,
-  "TERCATAT": 1223
+  "TINDAK": 100,
+  "PANTAU": 245,
+  "TERCATAT": 1224
  },
- "kasus_aktif": 1629,
+ "kasus_aktif": 1630,
  "topik": {
   "anggota": {
    "nama": "Perilaku anggota",
@@ -34,7 +34,7 @@
   },
   "jalanan": {
    "nama": "Kejahatan jalanan",
-   "kasus": 416
+   "kasus": 417
   },
   "konflik": {
    "nama": "Konflik dan kerumunan",
@@ -93,7 +93,7 @@
    "JALUR KHUSUS": 1,
    "TINDAK": 2,
    "PANTAU": 3,
-   "TERCATAT": 9
+   "TERCATAT": 10
   },
   "16": {
    "nama": "Sumatera Selatan",
@@ -191,7 +191,7 @@
    "polda": "Polda Sumatera Utara",
    "JALUR KHUSUS": 5,
    "TINDAK": 3,
-   "PANTAU": 14,
+   "PANTAU": 15,
    "TERCATAT": 52
   },
   "91": {
@@ -287,9 +287,8 @@
   "31": {
    "nama": "DKI Jakarta",
    "polda": "Polda Metro Jaya",
-   "TINDAK": 1,
    "PANTAU": 11,
-   "TERCATAT": 23
+   "TERCATAT": 24
   },
   "62": {
    "nama": "Kalimantan Tengah",
@@ -329,40 +328,40 @@
  },
  "langkah": {
   "dengar": {
-   "artikel": 880,
+   "artikel": 881,
    "sumber": 3
   },
   "pilah": {
-   "relevan": 15,
-   "sudah_ada": 863,
-   "hoaks": 0,
+   "relevan": 13,
+   "sudah_ada": 860,
+   "hoaks": 3,
    "tidak_relevan": 1,
-   "bukan_kejadian": 1,
+   "bukan_kejadian": 4,
    "luar_negeri": 0,
-   "kasus_baru": 5,
+   "kasus_baru": 3,
    "digabung": 10
   },
   "timbang": {
    "DARURAT": 3,
    "JALUR KHUSUS": 58,
-   "TINDAK": 101,
-   "PANTAU": 244,
-   "TERCATAT": 1223
+   "TINDAK": 100,
+   "PANTAU": 245,
+   "TERCATAT": 1224
   },
   "teruskan": {
    "polda": 37,
    "kasus": 406
   },
   "kabarkan": {
-   "tanggapan_terlihat": 664,
-   "kasus": 1629,
+   "tanggapan_terlihat": 665,
+   "kasus": 1630,
    "tanggapan_sejak_berita_pertama": 557,
-   "median_jeda_jam": 15.5,
-   "n_jeda": 107,
-   "melewati_batas": 201
+   "median_jeda_jam": 14.9,
+   "n_jeda": 108,
+   "melewati_batas": 202
   },
   "arsipkan": {
-   "baris": 16358,
+   "baris": 16361,
    "dikoreksi": 77,
    "bulan": 3,
    "hari_riwayat": 28
@@ -382,7 +381,7 @@
    "prov": "Sumatera Utara",
    "topik": "jalanan",
    "nama": "Kejahatan jalanan",
-   "hari_ini": 7,
+   "hari_ini": 8,
    "rata": 3.32
   },
   {
