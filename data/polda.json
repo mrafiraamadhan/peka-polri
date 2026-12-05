@@ -1,20 +1,20 @@
 {
- "diperbarui_utc": "2026-12-05T19:45:23Z",
+ "diperbarui_utc": "2026-12-05T20:36:55Z",
  "jendela_hari": 30,
  "hari_riwayat": 28,
  "arsip_sejak_utc": "2026-10-27T13:00:00Z",
- "kasus_tanpa_polda": 5238,
+ "kasus_tanpa_polda": 5237,
  "polda": [
   {
    "polda": "Polda Jawa Timur",
    "provinsi": [
     "35"
    ],
-   "kasus": 912,
-   "perlu": 370,
+   "kasus": 915,
+   "perlu": 371,
    "perlu_tanggap": 78,
-   "persen_tanggap": 21.1,
-   "tanggap": 492,
+   "persen_tanggap": 21.0,
+   "tanggap": 494,
    "jalur_khusus": 45,
    "melewati_batas": 202,
    "median_jeda_jam": 14.1,
@@ -22,7 +22,7 @@
    "topik_teratas": [
     [
      "jalanan",
-     300
+     301
     ],
     [
      "darurat",
@@ -30,7 +30,7 @@
     ],
     [
      "narkoba",
-     119
+     120
     ]
    ]
   },
@@ -39,7 +39,7 @@
    "provinsi": [
     "32"
    ],
-   "kasus": 596,
+   "kasus": 597,
    "perlu": 209,
    "perlu_tanggap": 43,
    "persen_tanggap": 20.6,
@@ -55,7 +55,7 @@
     ],
     [
      "darurat",
-     176
+     177
     ],
     [
      "narkoba",
@@ -68,11 +68,11 @@
    "provinsi": [
     "31"
    ],
-   "kasus": 563,
+   "kasus": 564,
    "perlu": 198,
    "perlu_tanggap": 39,
    "persen_tanggap": 19.7,
-   "tanggap": 272,
+   "tanggap": 273,
    "jalur_khusus": 2,
    "melewati_batas": 134,
    "median_jeda_jam": 5.0,
@@ -84,7 +84,7 @@
     ],
     [
      "jalanan",
-     139
+     140
     ],
     [
      "narkoba",
@@ -126,11 +126,11 @@
    "provinsi": [
     "12"
    ],
-   "kasus": 437,
+   "kasus": 439,
    "perlu": 130,
    "perlu_tanggap": 28,
    "persen_tanggap": 21.5,
-   "tanggap": 269,
+   "tanggap": 271,
    "jalur_khusus": 17,
    "melewati_batas": 74,
    "median_jeda_jam": 12.6,
@@ -138,7 +138,7 @@
    "topik_teratas": [
     [
      "narkoba",
-     164
+     166
     ],
     [
      "jalanan",
@@ -271,11 +271,11 @@
    "provinsi": [
     "18"
    ],
-   "kasus": 249,
+   "kasus": 250,
    "perlu": 81,
    "perlu_tanggap": 12,
    "persen_tanggap": 14.8,
-   "tanggap": 145,
+   "tanggap": 146,
    "jalur_khusus": 18,
    "melewati_batas": 48,
    "median_jeda_jam": 18.8,
@@ -300,7 +300,7 @@
    "provinsi": [
     "36"
    ],
-   "kasus": 270,
+   "kasus": 271,
    "perlu": 76,
    "perlu_tanggap": 14,
    "persen_tanggap": 18.4,
@@ -312,7 +312,7 @@
    "topik_teratas": [
     [
      "darurat",
-     144
+     145
     ],
     [
      "jalanan",
@@ -329,11 +329,11 @@
    "provinsi": [
     "11"
    ],
-   "kasus": 344,
+   "kasus": 345,
    "perlu": 74,
    "perlu_tanggap": 15,
    "persen_tanggap": 20.3,
-   "tanggap": 134,
+   "tanggap": 135,
    "jalur_khusus": 14,
    "melewati_batas": 53,
    "median_jeda_jam": 4.0,
@@ -1413,6 +1413,28 @@
    "penanggung_jawab": "Kasat Binmas Polresta Malang Kota bersama pemerintah daerah"
   },
   {
+   "kode_kab": "3673",
+   "kabkota": "Kota Serang",
+   "kode_prov": "36",
+   "provinsi": "Banten",
+   "polda": "Polda Banten",
+   "polres": "Polresta Serang Kota",
+   "topik": "darurat",
+   "nama": "Bencana dan keadaan darurat",
+   "kejadian": 6,
+   "kasus": 38,
+   "tanggal": [
+    "2026-11-09",
+    "2026-11-12",
+    "2026-11-21",
+    "2026-11-25",
+    "2026-11-28",
+    "2026-12-06"
+   ],
+   "kejadian_ditanggapi": 3,
+   "penanggung_jawab": "Kasat Binmas Polresta Serang Kota bersama pemerintah daerah"
+  },
+  {
    "kode_kab": "3171",
    "kabkota": "Kota Jakarta Selatan",
    "kode_prov": "31",
@@ -1545,6 +1567,28 @@
    "penanggung_jawab": "Kasat Binmas Polres Sukabumi Kota bersama pemerintah daerah"
   },
   {
+   "kode_kab": "3275",
+   "kabkota": "Kota Bekasi",
+   "kode_prov": "32",
+   "provinsi": "Jawa Barat",
+   "polda": "Polda Metro Jaya",
+   "polres": "Polres Metro Bekasi Kota",
+   "topik": "jalanan",
+   "nama": "Kejahatan jalanan",
+   "kejadian": 6,
+   "kasus": 15,
+   "tanggal": [
+    "2026-11-14",
+    "2026-11-18",
+    "2026-11-22",
+    "2026-11-26",
+    "2026-11-30",
+    "2026-12-05"
+   ],
+   "kejadian_ditanggapi": 4,
+   "penanggung_jawab": "Kasat Binmas Polres Metro Bekasi Kota bersama pemerintah daerah"
+  },
+  {
    "kode_kab": "3172",
    "kabkota": "Kota Jakarta Timur",
    "kode_prov": "31",
@@ -1609,28 +1653,6 @@
    ],
    "kejadian_ditanggapi": 3,
    "penanggung_jawab": "Kasat Binmas Polres Metro Tangerang Kota bersama pemerintah daerah"
-  },
-  {
-   "kode_kab": "3275",
-   "kabkota": "Kota Bekasi",
-   "kode_prov": "32",
-   "provinsi": "Jawa Barat",
-   "polda": "Polda Metro Jaya",
-   "polres": "Polres Metro Bekasi Kota",
-   "topik": "jalanan",
-   "nama": "Kejahatan jalanan",
-   "kejadian": 6,
-   "kasus": 14,
-   "tanggal": [
-    "2026-11-14",
-    "2026-11-18",
-    "2026-11-22",
-    "2026-11-26",
-    "2026-11-30",
-    "2026-12-05"
-   ],
-   "kejadian_ditanggapi": 4,
-   "penanggung_jawab": "Kasat Binmas Polres Metro Bekasi Kota bersama pemerintah daerah"
   },
   {
    "kode_kab": "3174",
@@ -2313,27 +2335,6 @@
    ],
    "kejadian_ditanggapi": 5,
    "penanggung_jawab": "Kasat Binmas Polres Sanggau bersama pemerintah daerah"
-  },
-  {
-   "kode_kab": "3673",
-   "kabkota": "Kota Serang",
-   "kode_prov": "36",
-   "provinsi": "Banten",
-   "polda": "Polda Banten",
-   "polres": "Polresta Serang Kota",
-   "topik": "darurat",
-   "nama": "Bencana dan keadaan darurat",
-   "kejadian": 5,
-   "kasus": 37,
-   "tanggal": [
-    "2026-11-09",
-    "2026-11-12",
-    "2026-11-21",
-    "2026-11-25",
-    "2026-11-28"
-   ],
-   "kejadian_ditanggapi": 3,
-   "penanggung_jawab": "Kasat Binmas Polresta Serang Kota bersama pemerintah daerah"
   },
   {
    "kode_kab": "5371",
