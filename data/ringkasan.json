@@ -1,5 +1,5 @@
 {
- "diperbarui_utc": "2026-12-05T23:11:08Z",
+ "diperbarui_utc": "2026-12-05T23:14:12Z",
  "versi_aturan": "2026-10-31",
  "jalur_khusus_jenis": {
   "perkara": 15,
@@ -326,18 +326,18 @@
  },
  "langkah": {
   "dengar": {
-   "artikel": 882,
-   "sumber": 3
+   "artikel": 881,
+   "sumber": 4
   },
   "pilah": {
-   "relevan": 22,
-   "sudah_ada": 835,
+   "relevan": 1,
+   "sudah_ada": 878,
    "hoaks": 0,
    "tidak_relevan": 0,
-   "bukan_kejadian": 24,
+   "bukan_kejadian": 1,
    "luar_negeri": 1,
-   "kasus_baru": 9,
-   "digabung": 13
+   "kasus_baru": 1,
+   "digabung": 0
   },
   "timbang": {
    "DARURAT": 1,
@@ -356,10 +356,10 @@
    "tanggapan_sejak_berita_pertama": 576,
    "median_jeda_jam": 14.9,
    "n_jeda": 108,
-   "melewati_batas": 202
+   "melewati_batas": 203
   },
   "arsipkan": {
-   "baris": 16397,
+   "baris": 16398,
    "dikoreksi": 77,
    "bulan": 3,
    "hari_riwayat": 28
@@ -367,20 +367,20 @@
  },
  "lonjakan_wilayah": [
   {
-   "kode_prov": "94",
-   "prov": "Papua",
-   "topik": "konflik",
-   "nama": "Konflik dan kerumunan",
-   "hari_ini": 26,
-   "rata": 4.46
-  },
-  {
    "kode_prov": "12",
    "prov": "Sumatera Utara",
    "topik": "jalanan",
    "nama": "Kejahatan jalanan",
    "hari_ini": 9,
-   "rata": 3.36
+   "rata": 3.39
+  },
+  {
+   "kode_prov": "94",
+   "prov": "Papua",
+   "topik": "konflik",
+   "nama": "Konflik dan kerumunan",
+   "hari_ini": 25,
+   "rata": 4.46
   },
   {
    "kode_prov": "12",
@@ -407,7 +407,16 @@
    "rata": 1.04
   }
  ],
- "lonjakan_nasional": [],
+ "lonjakan_nasional": [
+  {
+   "topik": "konflik",
+   "nama": "Konflik dan kerumunan",
+   "kemarin": 4,
+   "rata28": 4.5,
+   "rasio": 0.9,
+   "lonjakan": false
+  }
+ ],
  "hari_riwayat": 28,
  "gempa_darurat": [],
  "hoaks_terbaru": [
