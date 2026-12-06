@@ -1,48 +1,48 @@
 {
- "diperbarui_utc": "2026-12-06T15:08:53Z",
+ "diperbarui_utc": "2026-12-06T16:00:35Z",
  "versi_aturan": "2026-10-31",
  "jalur_khusus_jenis": {
-  "perkara": 12,
-  "anggota": 23
+  "anggota": 24,
+  "perkara": 11
  },
  "anggota_sudah_ditangani": 8,
  "jendela_jam": 72,
  "status": {
   "DARURAT": 8,
   "JALUR KHUSUS": 35,
-  "TINDAK": 85,
-  "PANTAU": 252,
-  "TERCATAT": 1131
+  "TINDAK": 84,
+  "PANTAU": 255,
+  "TERCATAT": 1137
  },
- "kasus_aktif": 1511,
+ "kasus_aktif": 1519,
  "topik": {
   "anggota": {
    "nama": "Perilaku anggota",
-   "kasus": 33
+   "kasus": 34
   },
   "perempuan_anak": {
    "nama": "Kekerasan terhadap perempuan dan anak",
-   "kasus": 111
+   "kasus": 112
   },
   "narkoba": {
    "nama": "Narkoba",
-   "kasus": 244
+   "kasus": 245
   },
   "penipuan": {
    "nama": "Penipuan dan kejahatan daring",
-   "kasus": 122
+   "kasus": 124
   },
   "jalanan": {
    "nama": "Kejahatan jalanan",
-   "kasus": 358
+   "kasus": 360
   },
   "konflik": {
    "nama": "Konflik dan kerumunan",
-   "kasus": 241
+   "kasus": 243
   },
   "lalulintas": {
    "nama": "Lalu lintas",
-   "kasus": 77
+   "kasus": 76
   },
   "layanan": {
    "nama": "Layanan kepolisian",
@@ -67,7 +67,7 @@
    "DARURAT": 3,
    "JALUR KHUSUS": 3,
    "TINDAK": 1,
-   "PANTAU": 4,
+   "PANTAU": 3,
    "TERCATAT": 32
   },
   "17": {
@@ -103,14 +103,6 @@
    "PANTAU": 5,
    "TERCATAT": 35
   },
-  "53": {
-   "nama": "Nusa Tenggara Timur",
-   "polda": "Polda Nusa Tenggara Timur",
-   "JALUR KHUSUS": 2,
-   "TINDAK": 1,
-   "PANTAU": 2,
-   "TERCATAT": 7
-  },
   "15": {
    "nama": "Jambi",
    "polda": "Polda Jambi",
@@ -125,7 +117,7 @@
    "JALUR KHUSUS": 6,
    "TINDAK": 9,
    "PANTAU": 14,
-   "TERCATAT": 67
+   "TERCATAT": 69
   },
   "21": {
    "nama": "Kepulauan Riau",
@@ -157,7 +149,15 @@
    "JALUR KHUSUS": 1,
    "TINDAK": 7,
    "PANTAU": 11,
-   "TERCATAT": 38
+   "TERCATAT": 37
+  },
+  "53": {
+   "nama": "Nusa Tenggara Timur",
+   "polda": "Polda Nusa Tenggara Timur",
+   "JALUR KHUSUS": 1,
+   "TINDAK": 1,
+   "PANTAU": 2,
+   "TERCATAT": 7
   },
   "76": {
    "nama": "Sulawesi Barat",
@@ -180,12 +180,19 @@
    "PANTAU": 3,
    "TERCATAT": 6
   },
+  "82": {
+   "nama": "Maluku Utara",
+   "polda": "Polda Maluku Utara",
+   "JALUR KHUSUS": 1,
+   "PANTAU": 1,
+   "TERCATAT": 7
+  },
   "94": {
    "nama": "Papua",
    "polda": "Polda Papua",
    "TINDAK": 5,
    "PANTAU": 95,
-   "TERCATAT": 22
+   "TERCATAT": 23
   },
   "74": {
    "nama": "Sulawesi Tenggara",
@@ -227,13 +234,6 @@
    "PANTAU": 6,
    "TERCATAT": 19
   },
-  "51": {
-   "nama": "Bali",
-   "polda": "Polda Bali",
-   "TINDAK": 1,
-   "PANTAU": 2,
-   "TERCATAT": 6
-  },
   "13": {
    "nama": "Sumatera Barat",
    "polda": "Polda Sumatera Barat",
@@ -258,7 +258,7 @@
   "62": {
    "nama": "Kalimantan Tengah",
    "polda": "Polda Kalimantan Tengah",
-   "PANTAU": 1,
+   "PANTAU": 2,
    "TERCATAT": 12
   },
   "96": {
@@ -282,7 +282,7 @@
   "52": {
    "nama": "Nusa Tenggara Barat",
    "polda": "Polda Nusa Tenggara Barat",
-   "PANTAU": 1,
+   "PANTAU": 2,
    "TERCATAT": 7
   },
   "63": {
@@ -294,18 +294,19 @@
   "19": {
    "nama": "Kepulauan Bangka Belitung",
    "polda": "Polda Kepulauan Bangka Belitung",
-   "PANTAU": 2,
+   "PANTAU": 3,
    "TERCATAT": 5
+  },
+  "51": {
+   "nama": "Bali",
+   "polda": "Polda Bali",
+   "PANTAU": 2,
+   "TERCATAT": 7
   },
   "92": {
    "nama": "Papua Barat Daya",
    "polda": "Polda yang membawahi Papua Barat Daya",
    "TERCATAT": 3
-  },
-  "82": {
-   "nama": "Maluku Utara",
-   "polda": "Polda Maluku Utara",
-   "TERCATAT": 7
   },
   "95": {
    "nama": "Papua Selatan",
@@ -320,40 +321,40 @@
  },
  "langkah": {
   "dengar": {
-   "artikel": 907,
-   "sumber": 4
+   "artikel": 805,
+   "sumber": 2
   },
   "pilah": {
-   "relevan": 33,
-   "sudah_ada": 851,
-   "hoaks": 3,
-   "tidak_relevan": 5,
-   "bukan_kejadian": 14,
-   "luar_negeri": 1,
-   "kasus_baru": 11,
-   "digabung": 22
+   "relevan": 26,
+   "sudah_ada": 761,
+   "hoaks": 2,
+   "tidak_relevan": 3,
+   "bukan_kejadian": 13,
+   "luar_negeri": 0,
+   "kasus_baru": 17,
+   "digabung": 9
   },
   "timbang": {
    "DARURAT": 8,
    "JALUR KHUSUS": 35,
-   "TINDAK": 85,
-   "PANTAU": 252,
-   "TERCATAT": 1131
+   "TINDAK": 84,
+   "PANTAU": 255,
+   "TERCATAT": 1137
   },
   "teruskan": {
-   "polda": 34,
-   "kasus": 380
+   "polda": 35,
+   "kasus": 382
   },
   "kabarkan": {
-   "tanggapan_terlihat": 630,
-   "kasus": 1511,
-   "tanggapan_sejak_berita_pertama": 523,
+   "tanggapan_terlihat": 634,
+   "kasus": 1519,
+   "tanggapan_sejak_berita_pertama": 529,
    "median_jeda_jam": 16.9,
-   "n_jeda": 107,
-   "melewati_batas": 208
+   "n_jeda": 105,
+   "melewati_batas": 210
   },
   "arsipkan": {
-   "baris": 16694,
+   "baris": 16711,
    "dikoreksi": 77,
    "bulan": 3,
    "hari_riwayat": 28
@@ -365,7 +366,7 @@
    "prov": "Papua",
    "topik": "konflik",
    "nama": "Konflik dan kerumunan",
-   "hari_ini": 21,
+   "hari_ini": 22,
    "rata": 4.46
   },
   {
@@ -393,48 +394,8 @@
    "rata": 0.21
   }
  ],
- "lonjakan_nasional": [
-  {
-   "topik": "penipuan",
-   "nama": "Penipuan dan kejahatan daring",
-   "kemarin": 2,
-   "rata28": 3.6,
-   "rasio": 0.55,
-   "lonjakan": false
-  }
- ],
+ "lonjakan_nasional": [],
  "hari_riwayat": 28,
  "gempa_darurat": [],
- "hoaks_terbaru": [
-  {
-   "judul": "[SALAH] Prabowo Ancam Tidak Mau Jadi Presiden Lagi jika Rakyat Tolak MBG",
-   "url": "https://turnbackhoax.id/articles/37631-salah-prabowo-ancam-tidak-mau-jadi-presiden-lagi-jika-rakyat-tolak-mbg",
-   "terbit": null
-  },
-  {
-   "judul": "[PENIPUAN] Kuis Susun Kata Berhadiah Total Rp50 Juta dari Rans Entertainment",
-   "url": "https://turnbackhoax.id/articles/37630-penipuan-kuis-susun-kata-berhadiah-total-rp50-juta-dari-rans-entertainment",
-   "terbit": null
-  },
-  {
-   "judul": "[SALAH] Video Serangan ke Bandara King Khalid di Riyadh, Saudi Arabia",
-   "url": "https://turnbackhoax.id/articles/37622-salah-video-serangan-ke-bandara-king-khalid-di-riyadh-saudi-arabia",
-   "terbit": null
-  },
-  {
-   "judul": "[SALAH] Sugiono Resmi Terpilih Jadi Wapres",
-   "url": "https://turnbackhoax.id/articles/37621-salah-sugiono-resmi-terpilih-jadi-wapres",
-   "terbit": null
-  },
-  {
-   "judul": "[SALAH] Video “Warga Papua Demonstrasi Tuntut Prabowo Mundur karena Gibran Berhenti”",
-   "url": "https://turnbackhoax.id/articles/37620-salah-video-warga-papua-demonstrasi-tuntut-prabowo-mundur-karena-gibran-berhenti",
-   "terbit": null
-  },
-  {
-   "judul": "[SALAH] Kapolri Jenderal Suyudi Meminta Uji Forensik Ulang Ijazah Jokowi",
-   "url": "https://turnbackhoax.id/articles/37617-salah-kapolri-jenderal-suyudi-meminta-uji-forensik-ulang-ijazah-jokowi",
-   "terbit": null
-  }
- ]
+ "hoaks_terbaru": []
 }
