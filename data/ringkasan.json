@@ -1,24 +1,24 @@
 {
- "diperbarui_utc": "2026-12-06T16:53:05Z",
+ "diperbarui_utc": "2026-12-06T17:44:42Z",
  "versi_aturan": "2026-10-31",
  "jalur_khusus_jenis": {
   "anggota": 22,
-  "perkara": 11
+  "perkara": 10
  },
- "anggota_sudah_ditangani": 8,
+ "anggota_sudah_ditangani": 9,
  "jendela_jam": 72,
  "status": {
-  "DARURAT": 7,
-  "JALUR KHUSUS": 33,
-  "TINDAK": 83,
-  "PANTAU": 260,
-  "TERCATAT": 1144
+  "DARURAT": 6,
+  "JALUR KHUSUS": 32,
+  "TINDAK": 84,
+  "PANTAU": 259,
+  "TERCATAT": 1149
  },
- "kasus_aktif": 1527,
+ "kasus_aktif": 1530,
  "topik": {
   "anggota": {
    "nama": "Perilaku anggota",
-   "kasus": 32
+   "kasus": 33
   },
   "perempuan_anak": {
    "nama": "Kekerasan terhadap perempuan dan anak",
@@ -34,7 +34,7 @@
   },
   "jalanan": {
    "nama": "Kejahatan jalanan",
-   "kasus": 365
+   "kasus": 362
   },
   "konflik": {
    "nama": "Konflik dan kerumunan",
@@ -42,7 +42,7 @@
   },
   "lalulintas": {
    "nama": "Lalu lintas",
-   "kasus": 77
+   "kasus": 78
   },
   "layanan": {
    "nama": "Layanan kepolisian",
@@ -50,25 +50,25 @@
   },
   "darurat": {
    "nama": "Bencana dan keadaan darurat",
-   "kasus": 322
+   "kasus": 326
   }
  },
  "provinsi": {
+  "11": {
+   "nama": "Aceh",
+   "polda": "Polda Aceh",
+   "DARURAT": 1,
+   "JALUR KHUSUS": 3,
+   "TINDAK": 2,
+   "PANTAU": 3,
+   "TERCATAT": 34
+  },
   "31": {
    "nama": "DKI Jakarta",
    "polda": "Polda Metro Jaya",
    "DARURAT": 1,
    "PANTAU": 10,
    "TERCATAT": 24
-  },
-  "11": {
-   "nama": "Aceh",
-   "polda": "Polda Aceh",
-   "DARURAT": 2,
-   "JALUR KHUSUS": 3,
-   "TINDAK": 1,
-   "PANTAU": 3,
-   "TERCATAT": 32
   },
   "17": {
    "nama": "Bengkulu",
@@ -101,7 +101,7 @@
    "DARURAT": 1,
    "TINDAK": 5,
    "PANTAU": 5,
-   "TERCATAT": 34
+   "TERCATAT": 35
   },
   "15": {
    "nama": "Jambi",
@@ -119,28 +119,20 @@
    "PANTAU": 16,
    "TERCATAT": 70
   },
-  "21": {
-   "nama": "Kepulauan Riau",
-   "polda": "Polda Kepulauan Riau",
-   "JALUR KHUSUS": 1,
-   "TINDAK": 1,
-   "PANTAU": 3,
-   "TERCATAT": 12
-  },
   "35": {
    "nama": "Jawa Timur",
    "polda": "Polda Jawa Timur",
    "JALUR KHUSUS": 2,
    "TINDAK": 23,
    "PANTAU": 27,
-   "TERCATAT": 61
+   "TERCATAT": 60
   },
   "12": {
    "nama": "Sumatera Utara",
    "polda": "Polda Sumatera Utara",
    "JALUR KHUSUS": 4,
    "TINDAK": 1,
-   "PANTAU": 12,
+   "PANTAU": 11,
    "TERCATAT": 53
   },
   "53": {
@@ -198,6 +190,13 @@
    "polda": "Polda Sulawesi Tenggara",
    "TINDAK": 1,
    "PANTAU": 5,
+   "TERCATAT": 12
+  },
+  "21": {
+   "nama": "Kepulauan Riau",
+   "polda": "Polda Kepulauan Riau",
+   "TINDAK": 1,
+   "PANTAU": 3,
    "TERCATAT": 12
   },
   "97": {
@@ -324,36 +323,36 @@
    "sumber": 3
   },
   "pilah": {
-   "relevan": 38,
-   "sudah_ada": 851,
-   "hoaks": 4,
-   "tidak_relevan": 2,
-   "bukan_kejadian": 9,
-   "luar_negeri": 2,
-   "kasus_baru": 17,
+   "relevan": 28,
+   "sudah_ada": 872,
+   "hoaks": 0,
+   "tidak_relevan": 0,
+   "bukan_kejadian": 6,
+   "luar_negeri": 0,
+   "kasus_baru": 7,
    "digabung": 21
   },
   "timbang": {
-   "DARURAT": 7,
-   "JALUR KHUSUS": 33,
-   "TINDAK": 83,
-   "PANTAU": 260,
-   "TERCATAT": 1144
+   "DARURAT": 6,
+   "JALUR KHUSUS": 32,
+   "TINDAK": 84,
+   "PANTAU": 259,
+   "TERCATAT": 1149
   },
   "teruskan": {
    "polda": 35,
-   "kasus": 383
+   "kasus": 381
   },
   "kabarkan": {
-   "tanggapan_terlihat": 636,
-   "kasus": 1527,
+   "tanggapan_terlihat": 637,
+   "kasus": 1530,
    "tanggapan_sejak_berita_pertama": 529,
-   "median_jeda_jam": 16.9,
-   "n_jeda": 107,
-   "melewati_batas": 212
+   "median_jeda_jam": 17.4,
+   "n_jeda": 108,
+   "melewati_batas": 211
   },
   "arsipkan": {
-   "baris": 16728,
+   "baris": 16735,
    "dikoreksi": 77,
    "bulan": 3,
    "hari_riwayat": 28
@@ -366,15 +365,15 @@
    "topik": "konflik",
    "nama": "Konflik dan kerumunan",
    "hari_ini": 22,
-   "rata": 4.46
+   "rata": 5.25
   },
   {
    "kode_prov": "11",
    "prov": "Aceh",
    "topik": "anggota",
    "nama": "Perilaku anggota",
-   "hari_ini": 5,
-   "rata": 0.86
+   "hari_ini": 6,
+   "rata": 1.04
   },
   {
    "kode_prov": "11",
@@ -382,7 +381,7 @@
    "topik": "konflik",
    "nama": "Konflik dan kerumunan",
    "hari_ini": 7,
-   "rata": 0.18
+   "rata": 0.43
   },
   {
    "kode_prov": "91",
@@ -390,7 +389,7 @@
    "topik": "konflik",
    "nama": "Konflik dan kerumunan",
    "hari_ini": 5,
-   "rata": 0.21
+   "rata": 0.39
   }
  ],
  "lonjakan_nasional": [],
