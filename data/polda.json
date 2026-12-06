@@ -1,19 +1,19 @@
 {
- "diperbarui_utc": "2026-12-06T21:09:51Z",
+ "diperbarui_utc": "2026-12-06T21:50:39Z",
  "jendela_hari": 30,
  "hari_riwayat": 28,
  "arsip_sejak_utc": "2026-10-27T13:00:00Z",
- "kasus_tanpa_polda": 5202,
+ "kasus_tanpa_polda": 5203,
  "polda": [
   {
    "polda": "Polda Jawa Timur",
    "provinsi": [
     "35"
    ],
-   "kasus": 898,
-   "perlu": 375,
+   "kasus": 899,
+   "perlu": 376,
    "perlu_tanggap": 78,
-   "persen_tanggap": 20.8,
+   "persen_tanggap": 20.7,
    "tanggap": 479,
    "jalur_khusus": 43,
    "melewati_batas": 209,
@@ -68,7 +68,7 @@
    "provinsi": [
     "31"
    ],
-   "kasus": 565,
+   "kasus": 564,
    "perlu": 198,
    "perlu_tanggap": 40,
    "persen_tanggap": 20.2,
@@ -80,7 +80,7 @@
    "topik_teratas": [
     [
      "darurat",
-     164
+     163
     ],
     [
      "jalanan",
@@ -973,7 +973,7 @@
    "persen_tanggap": 0.0,
    "tanggap": 11,
    "jalur_khusus": 2,
-   "melewati_batas": 7,
+   "melewati_batas": 6,
    "median_jeda_jam": null,
    "n_jeda": 0,
    "topik_teratas": [
@@ -1675,28 +1675,6 @@
    "penanggung_jawab": "Kasat Binmas Polresta Barelang bersama pemerintah daerah"
   },
   {
-   "kode_kab": "3671",
-   "kabkota": "Kota Tangerang",
-   "kode_prov": "36",
-   "provinsi": "Banten",
-   "polda": "Polda Metro Jaya",
-   "polres": "Polres Metro Tangerang Kota",
-   "topik": "darurat",
-   "nama": "Bencana dan keadaan darurat",
-   "kejadian": 6,
-   "kasus": 13,
-   "tanggal": [
-    "2026-11-07",
-    "2026-11-13",
-    "2026-11-17",
-    "2026-11-23",
-    "2026-11-29",
-    "2026-12-03"
-   ],
-   "kejadian_ditanggapi": 3,
-   "penanggung_jawab": "Kasat Binmas Polres Metro Tangerang Kota bersama pemerintah daerah"
-  },
-  {
    "kode_kab": "3276",
    "kabkota": "Kota Depok",
    "kode_prov": "32",
@@ -1717,6 +1695,28 @@
    ],
    "kejadian_ditanggapi": 1,
    "penanggung_jawab": "Kasat Binmas Polres Metro Depok bersama pemerintah daerah"
+  },
+  {
+   "kode_kab": "3671",
+   "kabkota": "Kota Tangerang",
+   "kode_prov": "36",
+   "provinsi": "Banten",
+   "polda": "Polda Metro Jaya",
+   "polres": "Polres Metro Tangerang Kota",
+   "topik": "darurat",
+   "nama": "Bencana dan keadaan darurat",
+   "kejadian": 6,
+   "kasus": 12,
+   "tanggal": [
+    "2026-11-07",
+    "2026-11-13",
+    "2026-11-17",
+    "2026-11-23",
+    "2026-11-29",
+    "2026-12-03"
+   ],
+   "kejadian_ditanggapi": 3,
+   "penanggung_jawab": "Kasat Binmas Polres Metro Tangerang Kota bersama pemerintah daerah"
   },
   {
    "kode_kab": "1212",
@@ -1915,6 +1915,28 @@
    ],
    "kejadian_ditanggapi": 6,
    "penanggung_jawab": "Kasat Binmas Polres Metro Jakarta Barat bersama pemerintah daerah"
+  },
+  {
+   "kode_kab": "3509",
+   "kabkota": "Kabupaten Jember",
+   "kode_prov": "35",
+   "provinsi": "Jawa Timur",
+   "polda": "Polda Jawa Timur",
+   "polres": "Polres Jember",
+   "topik": "lalulintas",
+   "nama": "Lalu lintas",
+   "kejadian": 6,
+   "kasus": 8,
+   "tanggal": [
+    "2026-11-08",
+    "2026-11-12",
+    "2026-11-18",
+    "2026-11-25",
+    "2026-12-01",
+    "2026-12-07"
+   ],
+   "kejadian_ditanggapi": 1,
+   "penanggung_jawab": "Kasat Binmas Polres Jember bersama pemerintah daerah"
   },
   {
    "kode_kab": "5371",
@@ -2402,27 +2424,6 @@
    ],
    "kejadian_ditanggapi": 2,
    "penanggung_jawab": "Kasat Binmas Polres Pesisir Selatan bersama pemerintah daerah"
-  },
-  {
-   "kode_kab": "1473",
-   "kabkota": "Kota Dumai",
-   "kode_prov": "14",
-   "provinsi": "Riau",
-   "polda": "Polda Riau",
-   "polres": "Polres Dumai",
-   "topik": "narkoba",
-   "nama": "Narkoba",
-   "kejadian": 5,
-   "kasus": 11,
-   "tanggal": [
-    "2026-11-08",
-    "2026-11-11",
-    "2026-11-18",
-    "2026-11-24",
-    "2026-11-28"
-   ],
-   "kejadian_ditanggapi": 5,
-   "penanggung_jawab": "Kasat Binmas Polres Dumai bersama pemerintah daerah"
   }
  ],
  "aturan_rawan": {
