@@ -1,9 +1,9 @@
 {
- "diperbarui_utc": "2026-12-06T20:18:34Z",
+ "diperbarui_utc": "2026-12-06T21:09:51Z",
  "jendela_hari": 30,
  "hari_riwayat": 28,
  "arsip_sejak_utc": "2026-10-27T13:00:00Z",
- "kasus_tanpa_polda": 5205,
+ "kasus_tanpa_polda": 5202,
  "polda": [
   {
    "polda": "Polda Jawa Timur",
@@ -267,35 +267,6 @@
    ]
   },
   {
-   "polda": "Polda Lampung",
-   "provinsi": [
-    "18"
-   ],
-   "kasus": 249,
-   "perlu": 80,
-   "perlu_tanggap": 12,
-   "persen_tanggap": 15.0,
-   "tanggap": 147,
-   "jalur_khusus": 18,
-   "melewati_batas": 52,
-   "median_jeda_jam": 18.8,
-   "n_jeda": 12,
-   "topik_teratas": [
-    [
-     "jalanan",
-     87
-    ],
-    [
-     "narkoba",
-     57
-    ],
-    [
-     "darurat",
-     34
-    ]
-   ]
-  },
-  {
    "polda": "Polda Aceh",
    "provinsi": [
     "11"
@@ -354,6 +325,35 @@
    ]
   },
   {
+   "polda": "Polda Lampung",
+   "provinsi": [
+    "18"
+   ],
+   "kasus": 247,
+   "perlu": 78,
+   "perlu_tanggap": 12,
+   "persen_tanggap": 15.4,
+   "tanggap": 147,
+   "jalur_khusus": 18,
+   "melewati_batas": 50,
+   "median_jeda_jam": 18.8,
+   "n_jeda": 12,
+   "topik_teratas": [
+    [
+     "jalanan",
+     87
+    ],
+    [
+     "narkoba",
+     57
+    ],
+    [
+     "darurat",
+     34
+    ]
+   ]
+  },
+  {
    "polda": "Polda Riau",
    "provinsi": [
     "14"
@@ -387,11 +387,11 @@
    "provinsi": [
     "64"
    ],
-   "kasus": 183,
+   "kasus": 184,
    "perlu": 55,
    "perlu_tanggap": 8,
    "persen_tanggap": 14.5,
-   "tanggap": 84,
+   "tanggap": 85,
    "jalur_khusus": 1,
    "melewati_batas": 43,
    "median_jeda_jam": 4.5,
@@ -399,7 +399,7 @@
    "topik_teratas": [
     [
      "darurat",
-     63
+     64
     ],
     [
      "narkoba",
@@ -445,11 +445,11 @@
    "provinsi": [
     "53"
    ],
-   "kasus": 124,
+   "kasus": 125,
    "perlu": 55,
    "perlu_tanggap": 15,
    "persen_tanggap": 27.3,
-   "tanggap": 67,
+   "tanggap": 68,
    "jalur_khusus": 9,
    "melewati_batas": 29,
    "median_jeda_jam": 9.4,
@@ -461,7 +461,7 @@
     ],
     [
      "jalanan",
-     30
+     31
     ],
     [
      "darurat",
@@ -1917,6 +1917,28 @@
    "penanggung_jawab": "Kasat Binmas Polres Metro Jakarta Barat bersama pemerintah daerah"
   },
   {
+   "kode_kab": "5371",
+   "kabkota": "Kota Kupang",
+   "kode_prov": "53",
+   "provinsi": "Nusa Tenggara Timur",
+   "polda": "Polda Nusa Tenggara Timur",
+   "polres": "Polresta Kupang Kota",
+   "topik": "jalanan",
+   "nama": "Kejahatan jalanan",
+   "kejadian": 6,
+   "kasus": 8,
+   "tanggal": [
+    "2026-11-11",
+    "2026-11-14",
+    "2026-11-18",
+    "2026-11-23",
+    "2026-11-27",
+    "2026-12-06"
+   ],
+   "kejadian_ditanggapi": 5,
+   "penanggung_jawab": "Kasat Binmas Polresta Kupang Kota bersama pemerintah daerah"
+  },
+  {
    "kode_kab": "7371",
    "kabkota": "Kota Makassar",
    "kode_prov": "73",
@@ -2401,27 +2423,6 @@
    ],
    "kejadian_ditanggapi": 5,
    "penanggung_jawab": "Kasat Binmas Polres Dumai bersama pemerintah daerah"
-  },
-  {
-   "kode_kab": "3172",
-   "kabkota": "Kota Jakarta Timur",
-   "kode_prov": "31",
-   "provinsi": "DKI Jakarta",
-   "polda": "Polda Metro Jaya",
-   "polres": "Polres Metro Jakarta Timur",
-   "topik": "konflik",
-   "nama": "Konflik dan kerumunan",
-   "kejadian": 5,
-   "kasus": 11,
-   "tanggal": [
-    "2026-11-16",
-    "2026-11-19",
-    "2026-11-22",
-    "2026-11-26",
-    "2026-12-06"
-   ],
-   "kejadian_ditanggapi": 5,
-   "penanggung_jawab": "Kasat Binmas Polres Metro Jakarta Timur bersama pemerintah daerah"
   }
  ],
  "aturan_rawan": {
