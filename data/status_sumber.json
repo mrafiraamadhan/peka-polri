@@ -1,40 +1,40 @@
 {
- "diperbarui_utc": "2026-12-07T01:16:52Z",
+ "diperbarui_utc": "2026-12-07T02:08:14Z",
  "sumber": {
   "Berita daring (Google News RSS)": {
-   "dicek_utc": "2026-12-07T01:17:23Z",
+   "dicek_utc": "2026-12-07T02:08:44Z",
    "ok": true,
-   "n": 904,
+   "n": 903,
    "pesan": "10 dari 10 kueri berhasil",
    "berkas": "kasus_terkini.json"
   },
   "Daftar hoaks TurnBackHoax (MAFINDO)": {
-   "dicek_utc": "2026-12-07T01:17:25Z",
+   "dicek_utc": "2026-12-07T02:08:45Z",
    "ok": true,
    "n": 10,
    "pesan": "10 klaim terbaru",
    "berkas": "ringkasan.json"
   },
   "Gempa BMKG": {
-   "dicek_utc": "2026-12-07T01:17:26Z",
+   "dicek_utc": "2026-12-07T02:08:46Z",
    "ok": true,
    "n": 3,
    "pesan": "3 dari 3 berkas",
    "berkas": "bmkg.json"
   },
   "Volume berita GDELT (90 hari)": {
-   "dicek_utc": "2026-12-07T01:17:45Z",
-   "ok": false,
+   "dicek_utc": "2026-12-07T02:09:40Z",
+   "ok": true,
    "n": 9,
-   "pesan": "0 dari 7 topik diperbarui; topik lain memakai deret terakhir (GDELT membatasi permintaan (429))",
+   "pesan": "1 dari 7 topik diperbarui; topik lain memakai deret terakhir (GDELT membatasi permintaan (429))",
    "berkas": "gdelt_tren.json"
   }
  },
  "log": [
-  "01:16:52 PEKA mulai 2026-12-07T01:16:52Z ",
-  "01:17:23 dengar berita: 904 artikel dari 10 kueri (Google ok 10, Bing 0)",
-  "01:17:45 dengar GDELT: 0/7 topik diperbarui | berhenti: GDELT membatasi permintaan (429)",
-  "01:17:45 pilah: {'masuk': 904, 'sudah_ada': 867, 'bukan_kejadian': 4, 'tidak_relevan': 3, 'hoaks': 3, 'luar_negeri': 1, 'gabung': 13, 'kasus_baru': 13, 'relevan': 26}",
-  "01:17:46 papan Polda: 38 Polda berkasus | titik rawan: 516"
+  "02:08:15 PEKA mulai 2026-12-07T02:08:14Z ",
+  "02:08:44 dengar berita: 903 artikel dari 10 kueri (Google ok 10, Bing 0)",
+  "02:09:40 dengar GDELT: 1/7 topik diperbarui | berhenti: GDELT membatasi permintaan (429)",
+  "02:09:40 pilah: {'masuk': 903, 'sudah_ada': 849, 'bukan_kejadian': 12, 'hoaks': 5, 'tidak_relevan': 2, 'gabung': 19, 'kasus_baru': 16, 'relevan': 35}",
+  "02:09:41 papan Polda: 38 Polda berkasus | titik rawan: 518"
  ]
 }
