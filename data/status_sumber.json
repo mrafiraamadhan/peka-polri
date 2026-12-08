@@ -1,40 +1,40 @@
 {
- "diperbarui_utc": "2026-12-07T23:57:57Z",
+ "diperbarui_utc": "2026-12-08T00:49:41Z",
  "sumber": {
   "Berita daring (Google News RSS)": {
-   "dicek_utc": "2026-12-07T23:58:28Z",
+   "dicek_utc": "2026-12-08T00:50:11Z",
    "ok": true,
    "n": 904,
    "pesan": "10 dari 10 kueri berhasil",
    "berkas": "kasus_terkini.json"
   },
   "Daftar hoaks TurnBackHoax (MAFINDO)": {
-   "dicek_utc": "2026-12-07T23:58:30Z",
+   "dicek_utc": "2026-12-08T00:50:12Z",
    "ok": true,
    "n": 10,
    "pesan": "10 klaim terbaru",
    "berkas": "ringkasan.json"
   },
   "Gempa BMKG": {
-   "dicek_utc": "2026-12-07T23:58:30Z",
+   "dicek_utc": "2026-12-08T00:50:13Z",
    "ok": true,
    "n": 3,
    "pesan": "3 dari 3 berkas",
    "berkas": "bmkg.json"
   },
   "Volume berita GDELT (90 hari)": {
-   "dicek_utc": "2026-12-07T23:59:08Z",
-   "ok": true,
+   "dicek_utc": "2026-12-08T00:50:32Z",
+   "ok": false,
    "n": 9,
-   "pesan": "1 dari 9 topik diperbarui; topik lain memakai deret terakhir (GDELT membatasi permintaan (429))",
+   "pesan": "0 dari 8 topik diperbarui; topik lain memakai deret terakhir (GDELT membatasi permintaan (429))",
    "berkas": "gdelt_tren.json"
   }
  },
  "log": [
-  "23:57:58 PEKA mulai 2026-12-07T23:57:57Z ",
-  "23:58:28 dengar berita: 904 artikel dari 10 kueri (Google ok 10, Bing 0)",
-  "23:59:08 dengar GDELT: 1/9 topik diperbarui | berhenti: GDELT membatasi permintaan (429)",
-  "23:59:08 pilah: {'masuk': 904, 'sudah_ada': 870, 'bukan_kejadian': 6, 'tidak_relevan': 2, 'hoaks': 3, 'gabung': 17, 'kasus_baru': 6, 'relevan': 23}",
-  "23:59:08 papan Polda: 38 Polda berkasus | titik rawan: 527"
+  "00:49:42 PEKA mulai 2026-12-08T00:49:41Z ",
+  "00:50:11 dengar berita: 904 artikel dari 10 kueri (Google ok 10, Bing 0)",
+  "00:50:32 dengar GDELT: 0/8 topik diperbarui | berhenti: GDELT membatasi permintaan (429)",
+  "00:50:32 pilah: {'masuk': 904, 'sudah_ada': 879, 'bukan_kejadian': 8, 'tidak_relevan': 2, 'gabung': 11, 'kasus_baru': 4, 'relevan': 15}",
+  "00:50:33 papan Polda: 38 Polda berkasus | titik rawan: 527"
  ]
 }
