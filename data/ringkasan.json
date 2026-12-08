@@ -1,5 +1,5 @@
 {
- "diperbarui_utc": "2026-12-08T21:49:09Z",
+ "diperbarui_utc": "2026-12-08T22:40:39Z",
  "versi_aturan": "2026-10-31",
  "jalur_khusus_jenis": {
   "perkara": 10,
@@ -10,11 +10,11 @@
  "status": {
   "DARURAT": 0,
   "JALUR KHUSUS": 32,
-  "TINDAK": 97,
-  "PANTAU": 266,
-  "TERCATAT": 1109
+  "TINDAK": 99,
+  "PANTAU": 263,
+  "TERCATAT": 1115
  },
- "kasus_aktif": 1504,
+ "kasus_aktif": 1509,
  "topik": {
   "anggota": {
    "nama": "Perilaku anggota",
@@ -22,7 +22,7 @@
   },
   "perempuan_anak": {
    "nama": "Kekerasan terhadap perempuan dan anak",
-   "kasus": 117
+   "kasus": 118
   },
   "narkoba": {
    "nama": "Narkoba",
@@ -34,11 +34,11 @@
   },
   "jalanan": {
    "nama": "Kejahatan jalanan",
-   "kasus": 317
+   "kasus": 318
   },
   "konflik": {
    "nama": "Konflik dan kerumunan",
-   "kasus": 253
+   "kasus": 252
   },
   "lalulintas": {
    "nama": "Lalu lintas",
@@ -50,7 +50,7 @@
   },
   "darurat": {
    "nama": "Bencana dan keadaan darurat",
-   "kasus": 319
+   "kasus": 323
   }
  },
  "provinsi": {
@@ -67,15 +67,15 @@
    "JALUR KHUSUS": 1,
    "TINDAK": 2,
    "PANTAU": 7,
-   "TERCATAT": 48
+   "TERCATAT": 49
   },
   "32": {
    "nama": "Jawa Barat",
    "polda": "Polda Jawa Barat",
    "JALUR KHUSUS": 3,
-   "TINDAK": 13,
-   "PANTAU": 17,
-   "TERCATAT": 69
+   "TINDAK": 14,
+   "PANTAU": 16,
+   "TERCATAT": 67
   },
   "12": {
    "nama": "Sumatera Utara",
@@ -193,7 +193,7 @@
    "nama": "DKI Jakarta",
    "polda": "Polda Metro Jaya",
    "TINDAK": 5,
-   "PANTAU": 8,
+   "PANTAU": 7,
    "TERCATAT": 27
   },
   "62": {
@@ -206,7 +206,7 @@
   "52": {
    "nama": "Nusa Tenggara Barat",
    "polda": "Polda Nusa Tenggara Barat",
-   "TINDAK": 2,
+   "TINDAK": 3,
    "PANTAU": 2,
    "TERCATAT": 8
   },
@@ -276,7 +276,7 @@
    "nama": "Sumatera Barat",
    "polda": "Polda Sumatera Barat",
    "PANTAU": 5,
-   "TERCATAT": 24
+   "TERCATAT": 25
   },
   "65": {
    "nama": "Kalimantan Utara",
@@ -293,7 +293,7 @@
   "63": {
    "nama": "Kalimantan Selatan",
    "polda": "Polda Kalimantan Selatan",
-   "PANTAU": 2,
+   "PANTAU": 1,
    "TERCATAT": 11
   },
   "75": {
@@ -320,40 +320,40 @@
  },
  "langkah": {
   "dengar": {
-   "artikel": 882,
+   "artikel": 878,
    "sumber": 3
   },
   "pilah": {
-   "relevan": 8,
-   "sudah_ada": 873,
-   "hoaks": 0,
+   "relevan": 26,
+   "sudah_ada": 842,
+   "hoaks": 3,
    "tidak_relevan": 1,
-   "bukan_kejadian": 0,
-   "luar_negeri": 0,
-   "kasus_baru": 3,
-   "digabung": 5
+   "bukan_kejadian": 5,
+   "luar_negeri": 1,
+   "kasus_baru": 12,
+   "digabung": 14
   },
   "timbang": {
    "DARURAT": 0,
    "JALUR KHUSUS": 32,
-   "TINDAK": 97,
-   "PANTAU": 266,
-   "TERCATAT": 1109
+   "TINDAK": 99,
+   "PANTAU": 263,
+   "TERCATAT": 1115
   },
   "teruskan": {
    "polda": 35,
-   "kasus": 395
+   "kasus": 394
   },
   "kabarkan": {
-   "tanggapan_terlihat": 638,
-   "kasus": 1504,
-   "tanggapan_sejak_berita_pertama": 528,
-   "median_jeda_jam": 22.5,
-   "n_jeda": 110,
-   "melewati_batas": 215
+   "tanggapan_terlihat": 639,
+   "kasus": 1509,
+   "tanggapan_sejak_berita_pertama": 530,
+   "median_jeda_jam": 22.7,
+   "n_jeda": 109,
+   "melewati_batas": 213
   },
   "arsipkan": {
-   "baris": 17692,
+   "baris": 17704,
    "dikoreksi": 77,
    "bulan": 3,
    "hari_riwayat": 28
