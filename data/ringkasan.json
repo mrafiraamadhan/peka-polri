@@ -1,5 +1,5 @@
 {
- "diperbarui_utc": "2026-12-08T06:05:05Z",
+ "diperbarui_utc": "2026-12-08T06:56:22Z",
  "versi_aturan": "2026-10-31",
  "jalur_khusus_jenis": {
   "perkara": 9,
@@ -11,10 +11,10 @@
   "DARURAT": 1,
   "JALUR KHUSUS": 30,
   "TINDAK": 87,
-  "PANTAU": 265,
-  "TERCATAT": 1099
+  "PANTAU": 260,
+  "TERCATAT": 1079
  },
- "kasus_aktif": 1482,
+ "kasus_aktif": 1457,
  "topik": {
   "anggota": {
    "nama": "Perilaku anggota",
@@ -22,27 +22,27 @@
   },
   "perempuan_anak": {
    "nama": "Kekerasan terhadap perempuan dan anak",
-   "kasus": 123
+   "kasus": 115
   },
   "narkoba": {
    "nama": "Narkoba",
-   "kasus": 240
+   "kasus": 239
   },
   "penipuan": {
    "nama": "Penipuan dan kejahatan daring",
-   "kasus": 116
+   "kasus": 110
   },
   "jalanan": {
    "nama": "Kejahatan jalanan",
-   "kasus": 327
+   "kasus": 319
   },
   "konflik": {
    "nama": "Konflik dan kerumunan",
-   "kasus": 240
+   "kasus": 241
   },
   "lalulintas": {
    "nama": "Lalu lintas",
-   "kasus": 87
+   "kasus": 88
   },
   "layanan": {
    "nama": "Layanan kepolisian",
@@ -50,7 +50,7 @@
   },
   "darurat": {
    "nama": "Bencana dan keadaan darurat",
-   "kasus": 312
+   "kasus": 308
   }
  },
  "provinsi": {
@@ -60,7 +60,7 @@
    "DARURAT": 1,
    "TINDAK": 4,
    "PANTAU": 8,
-   "TERCATAT": 29
+   "TERCATAT": 26
   },
   "53": {
    "nama": "Nusa Tenggara Timur",
@@ -75,23 +75,23 @@
    "JALUR KHUSUS": 3,
    "TINDAK": 2,
    "PANTAU": 7,
-   "TERCATAT": 46
+   "TERCATAT": 45
   },
   "32": {
    "nama": "Jawa Barat",
    "polda": "Polda Jawa Barat",
    "JALUR KHUSUS": 4,
-   "TINDAK": 11,
-   "PANTAU": 18,
-   "TERCATAT": 69
+   "TINDAK": 12,
+   "PANTAU": 17,
+   "TERCATAT": 66
   },
   "12": {
    "nama": "Sumatera Utara",
    "polda": "Polda Sumatera Utara",
    "JALUR KHUSUS": 1,
-   "TINDAK": 4,
-   "PANTAU": 18,
-   "TERCATAT": 45
+   "TINDAK": 3,
+   "PANTAU": 17,
+   "TERCATAT": 47
   },
   "82": {
    "nama": "Maluku Utara",
@@ -105,7 +105,7 @@
    "polda": "Polda Kepulauan Bangka Belitung",
    "JALUR KHUSUS": 3,
    "TINDAK": 1,
-   "PANTAU": 5,
+   "PANTAU": 4,
    "TERCATAT": 7
   },
   "76": {
@@ -135,8 +135,8 @@
    "polda": "Polda Jawa Tengah",
    "JALUR KHUSUS": 1,
    "TINDAK": 10,
-   "PANTAU": 12,
-   "TERCATAT": 32
+   "PANTAU": 11,
+   "TERCATAT": 31
   },
   "73": {
    "nama": "Sulawesi Selatan",
@@ -175,14 +175,14 @@
    "polda": "Polda Riau",
    "TINDAK": 4,
    "PANTAU": 6,
-   "TERCATAT": 25
+   "TERCATAT": 24
   },
   "36": {
    "nama": "Banten",
    "polda": "Polda Banten",
    "TINDAK": 2,
    "PANTAU": 2,
-   "TERCATAT": 23
+   "TERCATAT": 22
   },
   "74": {
    "nama": "Sulawesi Tenggara",
@@ -223,8 +223,8 @@
    "nama": "Sumatera Selatan",
    "polda": "Polda Sumatera Selatan",
    "TINDAK": 2,
-   "PANTAU": 10,
-   "TERCATAT": 23
+   "PANTAU": 9,
+   "TERCATAT": 24
   },
   "72": {
    "nama": "Sulawesi Tengah",
@@ -238,7 +238,7 @@
    "polda": "Polda Sumatera Barat",
    "TINDAK": 1,
    "PANTAU": 4,
-   "TERCATAT": 21
+   "TERCATAT": 20
   },
   "17": {
    "nama": "Bengkulu",
@@ -265,7 +265,7 @@
    "nama": "DI Yogyakarta",
    "polda": "Polda DI Yogyakarta",
    "PANTAU": 3,
-   "TERCATAT": 9
+   "TERCATAT": 10
   },
   "65": {
    "nama": "Kalimantan Utara",
@@ -277,7 +277,7 @@
    "nama": "Kalimantan Tengah",
    "polda": "Polda Kalimantan Tengah",
    "PANTAU": 4,
-   "TERCATAT": 9
+   "TERCATAT": 8
   },
   "63": {
    "nama": "Kalimantan Selatan",
@@ -289,7 +289,7 @@
    "nama": "Bali",
    "polda": "Polda Bali",
    "PANTAU": 6,
-   "TERCATAT": 5
+   "TERCATAT": 4
   },
   "15": {
    "nama": "Jambi",
@@ -307,53 +307,53 @@
    "polda": "Polda yang membawahi Papua Barat Daya",
    "TERCATAT": 2
   },
-  "75": {
-   "nama": "Gorontalo",
-   "polda": "Polda Gorontalo",
-   "TERCATAT": 2
-  },
   "95": {
    "nama": "Papua Selatan",
    "polda": "Polda yang membawahi Papua Selatan",
+   "TERCATAT": 1
+  },
+  "75": {
+   "nama": "Gorontalo",
+   "polda": "Polda Gorontalo",
    "TERCATAT": 1
   }
  },
  "langkah": {
   "dengar": {
-   "artikel": 897,
-   "sumber": 3
+   "artikel": 893,
+   "sumber": 4
   },
   "pilah": {
-   "relevan": 44,
-   "sudah_ada": 834,
-   "hoaks": 2,
+   "relevan": 46,
+   "sudah_ada": 822,
+   "hoaks": 4,
    "tidak_relevan": 3,
-   "bukan_kejadian": 13,
-   "luar_negeri": 1,
-   "kasus_baru": 14,
+   "bukan_kejadian": 18,
+   "luar_negeri": 0,
+   "kasus_baru": 16,
    "digabung": 30
   },
   "timbang": {
    "DARURAT": 1,
    "JALUR KHUSUS": 30,
    "TINDAK": 87,
-   "PANTAU": 265,
-   "TERCATAT": 1099
+   "PANTAU": 260,
+   "TERCATAT": 1079
   },
   "teruskan": {
    "polda": 34,
-   "kasus": 383
+   "kasus": 378
   },
   "kabarkan": {
-   "tanggapan_terlihat": 640,
-   "kasus": 1482,
-   "tanggapan_sejak_berita_pertama": 525,
-   "median_jeda_jam": 20.2,
-   "n_jeda": 115,
-   "melewati_batas": 198
+   "tanggapan_terlihat": 625,
+   "kasus": 1457,
+   "tanggapan_sejak_berita_pertama": 509,
+   "median_jeda_jam": 21.8,
+   "n_jeda": 116,
+   "melewati_batas": 203
   },
   "arsipkan": {
-   "baris": 17379,
+   "baris": 17395,
    "dikoreksi": 77,
    "bulan": 3,
    "hari_riwayat": 28
@@ -361,20 +361,20 @@
  },
  "lonjakan_wilayah": [
   {
-   "kode_prov": "73",
-   "prov": "Sulawesi Selatan",
-   "topik": "konflik",
-   "nama": "Konflik dan kerumunan",
-   "hari_ini": 7,
-   "rata": 1.04
-  },
-  {
    "kode_prov": "94",
    "prov": "Papua",
    "topik": "konflik",
    "nama": "Konflik dan kerumunan",
-   "hari_ini": 29,
+   "hari_ini": 30,
    "rata": 6.54
+  },
+  {
+   "kode_prov": "73",
+   "prov": "Sulawesi Selatan",
+   "topik": "konflik",
+   "nama": "Konflik dan kerumunan",
+   "hari_ini": 5,
+   "rata": 1.04
   },
   {
    "kode_prov": "12",
@@ -385,7 +385,16 @@
    "rata": 2.86
   }
  ],
- "lonjakan_nasional": [],
+ "lonjakan_nasional": [
+  {
+   "topik": "konflik",
+   "nama": "Konflik dan kerumunan",
+   "kemarin": 0,
+   "rata28": 4.0,
+   "rasio": 0.0,
+   "lonjakan": false
+  }
+ ],
  "hari_riwayat": 28,
  "gempa_darurat": [],
  "hoaks_terbaru": [
