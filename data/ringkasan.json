@@ -1,5 +1,5 @@
 {
- "diperbarui_utc": "2026-12-08T20:57:55Z",
+ "diperbarui_utc": "2026-12-08T21:49:09Z",
  "versi_aturan": "2026-10-31",
  "jalur_khusus_jenis": {
   "perkara": 10,
@@ -12,9 +12,9 @@
   "JALUR KHUSUS": 32,
   "TINDAK": 97,
   "PANTAU": 266,
-  "TERCATAT": 1107
+  "TERCATAT": 1109
  },
- "kasus_aktif": 1502,
+ "kasus_aktif": 1504,
  "topik": {
   "anggota": {
    "nama": "Perilaku anggota",
@@ -34,7 +34,7 @@
   },
   "jalanan": {
    "nama": "Kejahatan jalanan",
-   "kasus": 315
+   "kasus": 317
   },
   "konflik": {
    "nama": "Konflik dan kerumunan",
@@ -152,7 +152,7 @@
    "JALUR KHUSUS": 1,
    "TINDAK": 3,
    "PANTAU": 3,
-   "TERCATAT": 12
+   "TERCATAT": 13
   },
   "15": {
    "nama": "Jambi",
@@ -282,7 +282,7 @@
    "nama": "Kalimantan Utara",
    "polda": "Polda Kalimantan Utara",
    "PANTAU": 4,
-   "TERCATAT": 2
+   "TERCATAT": 1
   },
   "72": {
    "nama": "Sulawesi Tengah",
@@ -320,54 +320,46 @@
  },
  "langkah": {
   "dengar": {
-   "artikel": 881,
+   "artikel": 882,
    "sumber": 3
   },
   "pilah": {
-   "relevan": 6,
-   "sudah_ada": 869,
+   "relevan": 8,
+   "sudah_ada": 873,
    "hoaks": 0,
    "tidak_relevan": 1,
-   "bukan_kejadian": 5,
+   "bukan_kejadian": 0,
    "luar_negeri": 0,
-   "kasus_baru": 2,
-   "digabung": 4
+   "kasus_baru": 3,
+   "digabung": 5
   },
   "timbang": {
    "DARURAT": 0,
    "JALUR KHUSUS": 32,
    "TINDAK": 97,
    "PANTAU": 266,
-   "TERCATAT": 1107
+   "TERCATAT": 1109
   },
   "teruskan": {
    "polda": 35,
    "kasus": 395
   },
   "kabarkan": {
-   "tanggapan_terlihat": 637,
-   "kasus": 1502,
-   "tanggapan_sejak_berita_pertama": 527,
+   "tanggapan_terlihat": 638,
+   "kasus": 1504,
+   "tanggapan_sejak_berita_pertama": 528,
    "median_jeda_jam": 22.5,
    "n_jeda": 110,
-   "melewati_batas": 213
+   "melewati_batas": 215
   },
   "arsipkan": {
-   "baris": 17689,
+   "baris": 17692,
    "dikoreksi": 77,
    "bulan": 3,
    "hari_riwayat": 28
   }
  },
  "lonjakan_wilayah": [
-  {
-   "kode_prov": "12",
-   "prov": "Sumatera Utara",
-   "topik": "darurat",
-   "nama": "Bencana dan keadaan darurat",
-   "hari_ini": 8,
-   "rata": 3.11
-  },
   {
    "kode_prov": "94",
    "prov": "Papua",
@@ -385,11 +377,19 @@
    "rata": 2.29
   },
   {
+   "kode_prov": "12",
+   "prov": "Sumatera Utara",
+   "topik": "darurat",
+   "nama": "Bencana dan keadaan darurat",
+   "hari_ini": 7,
+   "rata": 3.11
+  },
+  {
    "kode_prov": "73",
    "prov": "Sulawesi Selatan",
    "topik": "konflik",
    "nama": "Konflik dan kerumunan",
-   "hari_ini": 6,
+   "hari_ini": 5,
    "rata": 1.25
   },
   {
