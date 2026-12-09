@@ -1,5 +1,5 @@
 {
- "diperbarui_utc": "2026-12-08T23:31:58Z",
+ "diperbarui_utc": "2026-12-09T00:23:17Z",
  "jendela_hari": 30,
  "hari_riwayat": 28,
  "arsip_sejak_utc": "2026-10-27T13:00:00Z",
@@ -39,19 +39,19 @@
    "provinsi": [
     "32"
    ],
-   "kasus": 610,
-   "perlu": 224,
+   "kasus": 612,
+   "perlu": 225,
    "perlu_tanggap": 45,
-   "persen_tanggap": 20.1,
-   "tanggap": 301,
+   "persen_tanggap": 20.0,
+   "tanggap": 302,
    "jalur_khusus": 14,
-   "melewati_batas": 131,
+   "melewati_batas": 132,
    "median_jeda_jam": 15.5,
    "n_jeda": 45,
    "topik_teratas": [
     [
      "jalanan",
-     182
+     183
     ],
     [
      "darurat",
@@ -74,7 +74,7 @@
    "persen_tanggap": 21.2,
    "tanggap": 292,
    "jalur_khusus": 3,
-   "melewati_batas": 130,
+   "melewati_batas": 131,
    "median_jeda_jam": 7.2,
    "n_jeda": 43,
    "topik_teratas": [
@@ -103,7 +103,7 @@
    "persen_tanggap": 17.1,
    "tanggap": 217,
    "jalur_khusus": 10,
-   "melewati_batas": 115,
+   "melewati_batas": 114,
    "median_jeda_jam": 12.4,
    "n_jeda": 32,
    "topik_teratas": [
@@ -117,7 +117,7 @@
     ],
     [
      "lalulintas",
-     67
+     68
     ]
    ]
   },
@@ -126,19 +126,19 @@
    "provinsi": [
     "94"
    ],
-   "kasus": 256,
+   "kasus": 257,
    "perlu": 181,
    "perlu_tanggap": 9,
    "persen_tanggap": 5.0,
-   "tanggap": 71,
+   "tanggap": 72,
    "jalur_khusus": 2,
-   "melewati_batas": 150,
+   "melewati_batas": 151,
    "median_jeda_jam": 26.1,
    "n_jeda": 9,
    "topik_teratas": [
     [
      "konflik",
-     206
+     207
     ],
     [
      "jalanan",
@@ -300,7 +300,7 @@
    "provinsi": [
     "11"
    ],
-   "kasus": 368,
+   "kasus": 367,
    "perlu": 80,
    "perlu_tanggap": 17,
    "persen_tanggap": 21.2,
@@ -312,7 +312,7 @@
    "topik_teratas": [
     [
      "darurat",
-     198
+     197
     ],
     [
      "jalanan",
@@ -387,13 +387,13 @@
    "provinsi": [
     "64"
    ],
-   "kasus": 192,
+   "kasus": 193,
    "perlu": 58,
    "perlu_tanggap": 8,
    "persen_tanggap": 13.8,
-   "tanggap": 89,
+   "tanggap": 90,
    "jalur_khusus": 1,
-   "melewati_batas": 47,
+   "melewati_batas": 46,
    "median_jeda_jam": 4.5,
    "n_jeda": 8,
    "topik_teratas": [
@@ -407,7 +407,7 @@
     ],
     [
      "jalanan",
-     35
+     36
     ]
    ]
   },
@@ -654,7 +654,7 @@
    "persen_tanggap": 6.1,
    "tanggap": 19,
    "jalur_khusus": 3,
-   "melewati_batas": 27,
+   "melewati_batas": 28,
    "median_jeda_jam": 7.1,
    "n_jeda": 2,
    "topik_teratas": [
@@ -822,11 +822,11 @@
    "provinsi": [
     "17"
    ],
-   "kasus": 74,
+   "kasus": 73,
    "perlu": 22,
    "perlu_tanggap": 1,
    "persen_tanggap": 4.5,
-   "tanggap": 31,
+   "tanggap": 30,
    "jalur_khusus": 1,
    "melewati_batas": 14,
    "median_jeda_jam": 19.2,
@@ -842,7 +842,7 @@
     ],
     [
      "narkoba",
-     10
+     9
     ]
    ]
   },
@@ -2059,6 +2059,28 @@
    "penanggung_jawab": "Kasat Binmas Polresta Deli Serdang bersama pemerintah daerah"
   },
   {
+   "kode_kab": "3205",
+   "kabkota": "Kabupaten Garut",
+   "kode_prov": "32",
+   "provinsi": "Jawa Barat",
+   "polda": "Polda Jawa Barat",
+   "polres": "Polres Garut",
+   "topik": "jalanan",
+   "nama": "Kejahatan jalanan",
+   "kejadian": 6,
+   "kasus": 10,
+   "tanggal": [
+    "2026-11-11",
+    "2026-11-17",
+    "2026-11-20",
+    "2026-11-24",
+    "2026-11-30",
+    "2026-12-09"
+   ],
+   "kejadian_ditanggapi": 6,
+   "penanggung_jawab": "Kasat Binmas Polres Garut bersama pemerintah daerah"
+  },
+  {
    "kode_kab": "3603",
    "kabkota": "Kabupaten Tangerang",
    "kode_prov": "36",
@@ -2429,27 +2451,6 @@
    ],
    "kejadian_ditanggapi": 3,
    "penanggung_jawab": "Kasat Binmas Polres Bener Meriah bersama pemerintah daerah"
-  },
-  {
-   "kode_kab": "3404",
-   "kabkota": "Kabupaten Sleman",
-   "kode_prov": "34",
-   "provinsi": "DI Yogyakarta",
-   "polda": "Polda DI Yogyakarta",
-   "polres": "Polresta Sleman",
-   "topik": "konflik",
-   "nama": "Konflik dan kerumunan",
-   "kejadian": 5,
-   "kasus": 15,
-   "tanggal": [
-    "2026-11-09",
-    "2026-11-19",
-    "2026-11-22",
-    "2026-11-26",
-    "2026-12-07"
-   ],
-   "kejadian_ditanggapi": 4,
-   "penanggung_jawab": "Kasat Binmas Polresta Sleman bersama pemerintah daerah"
   }
  ],
  "aturan_rawan": {
