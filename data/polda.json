@@ -1,9 +1,9 @@
 {
- "diperbarui_utc": "2026-12-10T21:29:09Z",
+ "diperbarui_utc": "2026-12-10T22:20:26Z",
  "jendela_hari": 30,
  "hari_riwayat": 28,
  "arsip_sejak_utc": "2026-10-27T13:00:00Z",
- "kasus_tanpa_polda": 5174,
+ "kasus_tanpa_polda": 5177,
  "polda": [
   {
    "polda": "Polda Jawa Timur",
@@ -39,23 +39,23 @@
    "provinsi": [
     "32"
    ],
-   "kasus": 616,
+   "kasus": 614,
    "perlu": 229,
    "perlu_tanggap": 45,
    "persen_tanggap": 19.7,
-   "tanggap": 297,
+   "tanggap": 295,
    "jalur_khusus": 12,
-   "melewati_batas": 136,
+   "melewati_batas": 137,
    "median_jeda_jam": 15.5,
    "n_jeda": 45,
    "topik_teratas": [
     [
      "jalanan",
-     176
+     175
     ],
     [
      "darurat",
-     173
+     172
     ],
     [
      "narkoba",
@@ -157,13 +157,13 @@
    ],
    "kasus": 461,
    "perlu": 145,
-   "perlu_tanggap": 28,
-   "persen_tanggap": 19.3,
-   "tanggap": 267,
+   "perlu_tanggap": 29,
+   "persen_tanggap": 20.0,
+   "tanggap": 268,
    "jalur_khusus": 19,
    "melewati_batas": 85,
-   "median_jeda_jam": 24.2,
-   "n_jeda": 28,
+   "median_jeda_jam": 23.5,
+   "n_jeda": 29,
    "topik_teratas": [
     [
      "narkoba",
@@ -561,7 +561,7 @@
    "provinsi": [
     "52"
    ],
-   "kasus": 148,
+   "kasus": 146,
    "perlu": 42,
    "perlu_tanggap": 6,
    "persen_tanggap": 14.3,
@@ -581,7 +581,7 @@
     ],
     [
      "darurat",
-     25
+     24
     ]
    ]
   },
@@ -2273,28 +2273,6 @@
    "penanggung_jawab": "Kasat Binmas Polres Tabanan bersama pemerintah daerah"
   },
   {
-   "kode_kab": "3274",
-   "kabkota": "Kota Cirebon",
-   "kode_prov": "32",
-   "provinsi": "Jawa Barat",
-   "polda": "Polda Jawa Barat",
-   "polres": "Polres Cirebon Kota",
-   "topik": "jalanan",
-   "nama": "Kejahatan jalanan",
-   "kejadian": 6,
-   "kasus": 7,
-   "tanggal": [
-    "2026-11-11",
-    "2026-11-18",
-    "2026-11-25",
-    "2026-11-29",
-    "2026-12-04",
-    "2026-12-10"
-   ],
-   "kejadian_ditanggapi": 4,
-   "penanggung_jawab": "Kasat Binmas Polres Cirebon Kota bersama pemerintah daerah"
-  },
-  {
    "kode_kab": "3604",
    "kabkota": "Kabupaten Serang",
    "kode_prov": "36",
@@ -2440,6 +2418,27 @@
    ],
    "kejadian_ditanggapi": 3,
    "penanggung_jawab": "Kasat Binmas Polrestabes Semarang bersama pemerintah daerah"
+  },
+  {
+   "kode_kab": "1106",
+   "kabkota": "Kabupaten Aceh Tengah",
+   "kode_prov": "11",
+   "provinsi": "Aceh",
+   "polda": "Polda Aceh",
+   "polres": "Polres Aceh Tengah",
+   "topik": "darurat",
+   "nama": "Bencana dan keadaan darurat",
+   "kejadian": 5,
+   "kasus": 13,
+   "tanggal": [
+    "2026-11-15",
+    "2026-11-24",
+    "2026-11-29",
+    "2026-12-04",
+    "2026-12-08"
+   ],
+   "kejadian_ditanggapi": 5,
+   "penanggung_jawab": "Kasat Binmas Polres Aceh Tengah bersama pemerintah daerah"
   }
  ],
  "aturan_rawan": {
