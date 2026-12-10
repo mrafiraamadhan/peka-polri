@@ -1,5 +1,5 @@
 {
- "diperbarui_utc": "2026-12-10T22:20:26Z",
+ "diperbarui_utc": "2026-12-10T23:12:13Z",
  "versi_aturan": "2026-10-31",
  "jalur_khusus_jenis": {
   "perkara": 7,
@@ -11,10 +11,10 @@
   "DARURAT": 0,
   "JALUR KHUSUS": 30,
   "TINDAK": 95,
-  "PANTAU": 280,
-  "TERCATAT": 1180
+  "PANTAU": 281,
+  "TERCATAT": 1177
  },
- "kasus_aktif": 1585,
+ "kasus_aktif": 1583,
  "topik": {
   "anggota": {
    "nama": "Perilaku anggota",
@@ -26,11 +26,11 @@
   },
   "narkoba": {
    "nama": "Narkoba",
-   "kasus": 309
+   "kasus": 307
   },
   "penipuan": {
    "nama": "Penipuan dan kejahatan daring",
-   "kasus": 140
+   "kasus": 139
   },
   "jalanan": {
    "nama": "Kejahatan jalanan",
@@ -50,7 +50,7 @@
   },
   "darurat": {
    "nama": "Bencana dan keadaan darurat",
-   "kasus": 359
+   "kasus": 360
   }
  },
  "provinsi": {
@@ -67,7 +67,7 @@
    "JALUR KHUSUS": 2,
    "TINDAK": 16,
    "PANTAU": 16,
-   "TERCATAT": 83
+   "TERCATAT": 84
   },
   "33": {
    "nama": "Jawa Tengah",
@@ -99,7 +99,7 @@
    "JALUR KHUSUS": 3,
    "TINDAK": 23,
    "PANTAU": 22,
-   "TERCATAT": 84
+   "TERCATAT": 83
   },
   "12": {
    "nama": "Sumatera Utara",
@@ -107,7 +107,7 @@
    "JALUR KHUSUS": 2,
    "TINDAK": 3,
    "PANTAU": 14,
-   "TERCATAT": 61
+   "TERCATAT": 62
   },
   "15": {
    "nama": "Jambi",
@@ -152,7 +152,7 @@
    "polda": "Polda Aceh",
    "JALUR KHUSUS": 3,
    "TINDAK": 3,
-   "PANTAU": 37,
+   "PANTAU": 38,
    "TERCATAT": 17
   },
   "96": {
@@ -310,54 +310,46 @@
  },
  "langkah": {
   "dengar": {
-   "artikel": 871,
-   "sumber": 4
+   "artikel": 872,
+   "sumber": 3
   },
   "pilah": {
-   "relevan": 13,
-   "sudah_ada": 858,
+   "relevan": 10,
+   "sudah_ada": 859,
    "hoaks": 0,
-   "tidak_relevan": 0,
-   "bukan_kejadian": 0,
+   "tidak_relevan": 1,
+   "bukan_kejadian": 2,
    "luar_negeri": 0,
-   "kasus_baru": 4,
-   "digabung": 9
+   "kasus_baru": 3,
+   "digabung": 7
   },
   "timbang": {
    "DARURAT": 0,
    "JALUR KHUSUS": 30,
    "TINDAK": 95,
-   "PANTAU": 280,
-   "TERCATAT": 1180
+   "PANTAU": 281,
+   "TERCATAT": 1177
   },
   "teruskan": {
    "polda": 33,
-   "kasus": 405
+   "kasus": 406
   },
   "kabarkan": {
-   "tanggapan_terlihat": 680,
-   "kasus": 1585,
-   "tanggapan_sejak_berita_pertama": 557,
+   "tanggapan_terlihat": 678,
+   "kasus": 1583,
+   "tanggapan_sejak_berita_pertama": 555,
    "median_jeda_jam": 22.7,
    "n_jeda": 123,
-   "melewati_batas": 223
+   "melewati_batas": 227
   },
   "arsipkan": {
-   "baris": 18562,
+   "baris": 18565,
    "dikoreksi": 77,
    "bulan": 3,
    "hari_riwayat": 28
   }
  },
  "lonjakan_wilayah": [
-  {
-   "kode_prov": "94",
-   "prov": "Papua",
-   "topik": "konflik",
-   "nama": "Konflik dan kerumunan",
-   "hari_ini": 23,
-   "rata": 9.29
-  },
   {
    "kode_prov": "11",
    "prov": "Aceh",
@@ -373,6 +365,14 @@
    "nama": "Konflik dan kerumunan",
    "hari_ini": 6,
    "rata": 2.25
+  },
+  {
+   "kode_prov": "94",
+   "prov": "Papua",
+   "topik": "konflik",
+   "nama": "Konflik dan kerumunan",
+   "hari_ini": 21,
+   "rata": 9.29
   },
   {
    "kode_prov": "14",
@@ -391,16 +391,7 @@
    "rata": 2.39
   }
  ],
- "lonjakan_nasional": [
-  {
-   "topik": "narkoba",
-   "nama": "Narkoba",
-   "kemarin": 0,
-   "rata28": 2.9,
-   "rasio": 0.0,
-   "lonjakan": false
-  }
- ],
+ "lonjakan_nasional": [],
  "hari_riwayat": 28,
  "gempa_darurat": [],
  "hoaks_terbaru": [
