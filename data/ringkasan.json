@@ -1,5 +1,5 @@
 {
- "diperbarui_utc": "2026-12-10T17:10:32Z",
+ "diperbarui_utc": "2026-12-10T18:02:13Z",
  "versi_aturan": "2026-10-31",
  "jalur_khusus_jenis": {
   "perkara": 7,
@@ -11,10 +11,10 @@
   "DARURAT": 0,
   "JALUR KHUSUS": 29,
   "TINDAK": 96,
-  "PANTAU": 285,
-  "TERCATAT": 1170
+  "PANTAU": 284,
+  "TERCATAT": 1167
  },
- "kasus_aktif": 1580,
+ "kasus_aktif": 1576,
  "topik": {
   "anggota": {
    "nama": "Perilaku anggota",
@@ -22,7 +22,7 @@
   },
   "perempuan_anak": {
    "nama": "Kekerasan terhadap perempuan dan anak",
-   "kasus": 110
+   "kasus": 107
   },
   "narkoba": {
    "nama": "Narkoba",
@@ -30,7 +30,7 @@
   },
   "penipuan": {
    "nama": "Penipuan dan kejahatan daring",
-   "kasus": 140
+   "kasus": 138
   },
   "jalanan": {
    "nama": "Kejahatan jalanan",
@@ -42,7 +42,7 @@
   },
   "lalulintas": {
    "nama": "Lalu lintas",
-   "kasus": 77
+   "kasus": 78
   },
   "layanan": {
    "nama": "Layanan kepolisian",
@@ -67,7 +67,7 @@
    "JALUR KHUSUS": 2,
    "TINDAK": 16,
    "PANTAU": 16,
-   "TERCATAT": 84
+   "TERCATAT": 85
   },
   "33": {
    "nama": "Jawa Tengah",
@@ -166,7 +166,7 @@
    "nama": "DKI Jakarta",
    "polda": "Polda Metro Jaya",
    "TINDAK": 7,
-   "PANTAU": 11,
+   "PANTAU": 10,
    "TERCATAT": 26
   },
   "64": {
@@ -310,40 +310,40 @@
  },
  "langkah": {
   "dengar": {
-   "artikel": 869,
-   "sumber": 3
+   "artikel": 769,
+   "sumber": 4
   },
   "pilah": {
-   "relevan": 20,
-   "sudah_ada": 839,
+   "relevan": 4,
+   "sudah_ada": 760,
    "hoaks": 0,
-   "tidak_relevan": 1,
-   "bukan_kejadian": 9,
-   "luar_negeri": 0,
-   "kasus_baru": 9,
-   "digabung": 11
+   "tidak_relevan": 0,
+   "bukan_kejadian": 4,
+   "luar_negeri": 1,
+   "kasus_baru": 3,
+   "digabung": 1
   },
   "timbang": {
    "DARURAT": 0,
    "JALUR KHUSUS": 29,
    "TINDAK": 96,
-   "PANTAU": 285,
-   "TERCATAT": 1170
+   "PANTAU": 284,
+   "TERCATAT": 1167
   },
   "teruskan": {
    "polda": 33,
-   "kasus": 410
+   "kasus": 409
   },
   "kabarkan": {
    "tanggapan_terlihat": 676,
-   "kasus": 1580,
+   "kasus": 1576,
    "tanggapan_sejak_berita_pertama": 554,
    "median_jeda_jam": 22.7,
    "n_jeda": 122,
-   "melewati_batas": 225
+   "melewati_batas": 224
   },
   "arsipkan": {
-   "baris": 18532,
+   "baris": 18535,
    "dikoreksi": 77,
    "bulan": 3,
    "hari_riwayat": 28
@@ -380,7 +380,7 @@
    "topik": "darurat",
    "nama": "Bencana dan keadaan darurat",
    "hari_ini": 14,
-   "rata": 6.86
+   "rata": 6.89
   },
   {
    "kode_prov": "35",
@@ -399,7 +399,24 @@
    "rata": 2.79
   }
  ],
- "lonjakan_nasional": [],
+ "lonjakan_nasional": [
+  {
+   "topik": "darurat",
+   "nama": "Bencana dan keadaan darurat",
+   "kemarin": 2,
+   "rata28": 6.6,
+   "rasio": 0.3,
+   "lonjakan": false
+  },
+  {
+   "topik": "perempuan_anak",
+   "nama": "Kekerasan terhadap perempuan dan anak",
+   "kemarin": 0,
+   "rata28": 1.5,
+   "rasio": 0.0,
+   "lonjakan": false
+  }
+ ],
  "hari_riwayat": 28,
  "gempa_darurat": [],
  "hoaks_terbaru": [
