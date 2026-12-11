@@ -1,32 +1,32 @@
 {
- "diperbarui_utc": "2026-12-11T20:08:29Z",
+ "diperbarui_utc": "2026-12-11T21:00:12Z",
  "versi_aturan": "2026-10-31",
  "jalur_khusus_jenis": {
   "perkara": 10,
   "anggota": 24
  },
- "anggota_sudah_ditangani": 12,
+ "anggota_sudah_ditangani": 11,
  "jendela_jam": 72,
  "status": {
-  "DARURAT": 4,
+  "DARURAT": 1,
   "JALUR KHUSUS": 34,
-  "TINDAK": 85,
-  "PANTAU": 240,
-  "TERCATAT": 1174
+  "TINDAK": 86,
+  "PANTAU": 241,
+  "TERCATAT": 1176
  },
- "kasus_aktif": 1537,
+ "kasus_aktif": 1538,
  "topik": {
   "anggota": {
    "nama": "Perilaku anggota",
-   "kasus": 37
+   "kasus": 36
   },
   "perempuan_anak": {
    "nama": "Kekerasan terhadap perempuan dan anak",
-   "kasus": 104
+   "kasus": 105
   },
   "narkoba": {
    "nama": "Narkoba",
-   "kasus": 301
+   "kasus": 302
   },
   "penipuan": {
    "nama": "Penipuan dan kejahatan daring",
@@ -54,24 +54,6 @@
   }
  },
  "provinsi": {
-  "32": {
-   "nama": "Jawa Barat",
-   "polda": "Polda Jawa Barat",
-   "DARURAT": 2,
-   "JALUR KHUSUS": 2,
-   "TINDAK": 16,
-   "PANTAU": 17,
-   "TERCATAT": 84
-  },
-  "35": {
-   "nama": "Jawa Timur",
-   "polda": "Polda Jawa Timur",
-   "DARURAT": 1,
-   "JALUR KHUSUS": 3,
-   "TINDAK": 19,
-   "PANTAU": 25,
-   "TERCATAT": 80
-  },
   "76": {
    "nama": "Sulawesi Barat",
    "polda": "Polda Sulawesi Barat",
@@ -86,6 +68,14 @@
    "JALUR KHUSUS": 1,
    "PANTAU": 1,
    "TERCATAT": 7
+  },
+  "32": {
+   "nama": "Jawa Barat",
+   "polda": "Polda Jawa Barat",
+   "JALUR KHUSUS": 2,
+   "TINDAK": 16,
+   "PANTAU": 18,
+   "TERCATAT": 86
   },
   "21": {
    "nama": "Kepulauan Riau",
@@ -117,7 +107,7 @@
    "JALUR KHUSUS": 2,
    "TINDAK": 2,
    "PANTAU": 2,
-   "TERCATAT": 9
+   "TERCATAT": 8
   },
   "82": {
    "nama": "Maluku Utara",
@@ -149,6 +139,14 @@
    "TINDAK": 3,
    "PANTAU": 7,
    "TERCATAT": 44
+  },
+  "35": {
+   "nama": "Jawa Timur",
+   "polda": "Polda Jawa Timur",
+   "JALUR KHUSUS": 3,
+   "TINDAK": 20,
+   "PANTAU": 25,
+   "TERCATAT": 80
   },
   "73": {
    "nama": "Sulawesi Selatan",
@@ -315,40 +313,40 @@
  },
  "langkah": {
   "dengar": {
-   "artikel": 870,
-   "sumber": 2
+   "artikel": 871,
+   "sumber": 4
   },
   "pilah": {
-   "relevan": 12,
-   "sudah_ada": 846,
+   "relevan": 7,
+   "sudah_ada": 859,
    "hoaks": 0,
-   "tidak_relevan": 0,
-   "bukan_kejadian": 12,
+   "tidak_relevan": 3,
+   "bukan_kejadian": 2,
    "luar_negeri": 0,
-   "kasus_baru": 5,
-   "digabung": 7
+   "kasus_baru": 2,
+   "digabung": 5
   },
   "timbang": {
-   "DARURAT": 4,
+   "DARURAT": 1,
    "JALUR KHUSUS": 34,
-   "TINDAK": 85,
-   "PANTAU": 240,
-   "TERCATAT": 1174
+   "TINDAK": 86,
+   "PANTAU": 241,
+   "TERCATAT": 1176
   },
   "teruskan": {
    "polda": 34,
-   "kasus": 363
+   "kasus": 362
   },
   "kabarkan": {
-   "tanggapan_terlihat": 635,
-   "kasus": 1537,
-   "tanggapan_sejak_berita_pertama": 516,
+   "tanggapan_terlihat": 634,
+   "kasus": 1538,
+   "tanggapan_sejak_berita_pertama": 515,
    "median_jeda_jam": 20.2,
    "n_jeda": 119,
-   "melewati_batas": 204
+   "melewati_batas": 202
   },
   "arsipkan": {
-   "baris": 18956,
+   "baris": 18958,
    "dikoreksi": 77,
    "bulan": 3,
    "hari_riwayat": 28
@@ -380,8 +378,48 @@
    "rata": 1.0
   }
  ],
- "lonjakan_nasional": [],
+ "lonjakan_nasional": [
+  {
+   "topik": "lalulintas",
+   "nama": "Lalu lintas",
+   "kemarin": 0,
+   "rata28": 0.0,
+   "rasio": null,
+   "lonjakan": false
+  }
+ ],
  "hari_riwayat": 28,
  "gempa_darurat": [],
- "hoaks_terbaru": []
+ "hoaks_terbaru": [
+  {
+   "judul": "[SALAH] Prabowo Mengatakan Hati-Hati Pergerakan Partai Solidaritas Indonesia (PSI)",
+   "url": "https://turnbackhoax.id/articles/37697-salah-prabowo-mengatakan-hati-hati-pergerakan-partai-solidaritas-indonesia-psi",
+   "terbit": null
+  },
+  {
+   "judul": "[SALAH] \"Orang Papua Membakar Semua Toko Orang Pendatang\"",
+   "url": "https://turnbackhoax.id/articles/37696-salah-orang-papua-membakar-semua-toko-orang-pendatang",
+   "terbit": null
+  },
+  {
+   "judul": "[SALAH] Menteri ESDM Resmikan Taman Nasional Ujung Kulon Sebagai Wilayah Tambang",
+   "url": "https://turnbackhoax.id/articles/37691-salah-menteri-esdm-resmikan-taman-nasional-ujung-kulon-sebagai-wilayah-tambang",
+   "terbit": null
+  },
+  {
+   "judul": "[SALAH] Felix Siauw Bergabung dengan PSI",
+   "url": "https://turnbackhoax.id/articles/37690-salah-felix-siauw-bergabung-dengan-psi",
+   "terbit": null
+  },
+  {
+   "judul": "[SALAH] Siswa SMA Diancam Penjara karena Mengkritik Menu MBG",
+   "url": "https://turnbackhoax.id/articles/37681-salah-siswa-sma-diancam-penjara-karena-mengkritik-menu-mbg",
+   "terbit": null
+  },
+  {
+   "judul": "[SALAH] Prabowo Wacanakan Penutupan Warung Kelontong di Desa",
+   "url": "https://turnbackhoax.id/articles/37680-salah-prabowo-wacanakan-penutupan-warung-kelontong-di-desa",
+   "terbit": null
+  }
+ ]
 }
