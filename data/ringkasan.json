@@ -1,5 +1,5 @@
 {
- "diperbarui_utc": "2026-12-11T21:52:05Z",
+ "diperbarui_utc": "2026-12-11T22:43:51Z",
  "versi_aturan": "2026-10-31",
  "jalur_khusus_jenis": {
   "perkara": 10,
@@ -10,11 +10,11 @@
  "status": {
   "DARURAT": 1,
   "JALUR KHUSUS": 34,
-  "TINDAK": 86,
+  "TINDAK": 85,
   "PANTAU": 241,
-  "TERCATAT": 1175
+  "TERCATAT": 1167
  },
- "kasus_aktif": 1537,
+ "kasus_aktif": 1528,
  "topik": {
   "anggota": {
    "nama": "Perilaku anggota",
@@ -22,7 +22,7 @@
   },
   "perempuan_anak": {
    "nama": "Kekerasan terhadap perempuan dan anak",
-   "kasus": 105
+   "kasus": 104
   },
   "narkoba": {
    "nama": "Narkoba",
@@ -30,19 +30,19 @@
   },
   "penipuan": {
    "nama": "Penipuan dan kejahatan daring",
-   "kasus": 142
+   "kasus": 139
   },
   "jalanan": {
    "nama": "Kejahatan jalanan",
-   "kasus": 316
+   "kasus": 315
   },
   "konflik": {
    "nama": "Konflik dan kerumunan",
-   "kasus": 217
+   "kasus": 216
   },
   "lalulintas": {
    "nama": "Lalu lintas",
-   "kasus": 65
+   "kasus": 64
   },
   "layanan": {
    "nama": "Layanan kepolisian",
@@ -50,7 +50,7 @@
   },
   "darurat": {
    "nama": "Bencana dan keadaan darurat",
-   "kasus": 355
+   "kasus": 353
   }
  },
  "provinsi": {
@@ -91,7 +91,7 @@
    "JALUR KHUSUS": 3,
    "TINDAK": 6,
    "PANTAU": 14,
-   "TERCATAT": 56
+   "TERCATAT": 55
   },
   "15": {
    "nama": "Jambi",
@@ -128,7 +128,7 @@
    "nama": "Nusa Tenggara Barat",
    "polda": "Polda Nusa Tenggara Barat",
    "JALUR KHUSUS": 2,
-   "TINDAK": 4,
+   "TINDAK": 3,
    "PANTAU": 2,
    "TERCATAT": 13
   },
@@ -169,7 +169,7 @@
    "polda": "Polda Sumatera Barat",
    "JALUR KHUSUS": 2,
    "PANTAU": 2,
-   "TERCATAT": 28
+   "TERCATAT": 26
   },
   "64": {
    "nama": "Kalimantan Timur",
@@ -313,40 +313,40 @@
  },
  "langkah": {
   "dengar": {
-   "artikel": 870,
-   "sumber": 4
+   "artikel": 871,
+   "sumber": 2
   },
   "pilah": {
-   "relevan": 9,
-   "sudah_ada": 857,
+   "relevan": 13,
+   "sudah_ada": 851,
    "hoaks": 0,
-   "tidak_relevan": 0,
-   "bukan_kejadian": 4,
+   "tidak_relevan": 1,
+   "bukan_kejadian": 6,
    "luar_negeri": 0,
-   "kasus_baru": 2,
+   "kasus_baru": 6,
    "digabung": 7
   },
   "timbang": {
    "DARURAT": 1,
    "JALUR KHUSUS": 34,
-   "TINDAK": 86,
+   "TINDAK": 85,
    "PANTAU": 241,
-   "TERCATAT": 1175
+   "TERCATAT": 1167
   },
   "teruskan": {
    "polda": 34,
-   "kasus": 362
+   "kasus": 361
   },
   "kabarkan": {
-   "tanggapan_terlihat": 633,
-   "kasus": 1537,
-   "tanggapan_sejak_berita_pertama": 514,
+   "tanggapan_terlihat": 630,
+   "kasus": 1528,
+   "tanggapan_sejak_berita_pertama": 511,
    "median_jeda_jam": 20.2,
    "n_jeda": 119,
    "melewati_batas": 203
   },
   "arsipkan": {
-   "baris": 18960,
+   "baris": 18966,
    "dikoreksi": 77,
    "bulan": 3,
    "hari_riwayat": 28
@@ -378,48 +378,8 @@
    "rata": 1.0
   }
  ],
- "lonjakan_nasional": [
-  {
-   "topik": "perempuan_anak",
-   "nama": "Kekerasan terhadap perempuan dan anak",
-   "kemarin": 1,
-   "rata28": 1.5,
-   "rasio": 0.68,
-   "lonjakan": false
-  }
- ],
+ "lonjakan_nasional": [],
  "hari_riwayat": 28,
  "gempa_darurat": [],
- "hoaks_terbaru": [
-  {
-   "judul": "[SALAH] Prabowo Mengatakan Hati-Hati Pergerakan Partai Solidaritas Indonesia (PSI)",
-   "url": "https://turnbackhoax.id/articles/37697-salah-prabowo-mengatakan-hati-hati-pergerakan-partai-solidaritas-indonesia-psi",
-   "terbit": null
-  },
-  {
-   "judul": "[SALAH] \"Orang Papua Membakar Semua Toko Orang Pendatang\"",
-   "url": "https://turnbackhoax.id/articles/37696-salah-orang-papua-membakar-semua-toko-orang-pendatang",
-   "terbit": null
-  },
-  {
-   "judul": "[SALAH] Menteri ESDM Resmikan Taman Nasional Ujung Kulon Sebagai Wilayah Tambang",
-   "url": "https://turnbackhoax.id/articles/37691-salah-menteri-esdm-resmikan-taman-nasional-ujung-kulon-sebagai-wilayah-tambang",
-   "terbit": null
-  },
-  {
-   "judul": "[SALAH] Felix Siauw Bergabung dengan PSI",
-   "url": "https://turnbackhoax.id/articles/37690-salah-felix-siauw-bergabung-dengan-psi",
-   "terbit": null
-  },
-  {
-   "judul": "[SALAH] Siswa SMA Diancam Penjara karena Mengkritik Menu MBG",
-   "url": "https://turnbackhoax.id/articles/37681-salah-siswa-sma-diancam-penjara-karena-mengkritik-menu-mbg",
-   "terbit": null
-  },
-  {
-   "judul": "[SALAH] Prabowo Wacanakan Penutupan Warung Kelontong di Desa",
-   "url": "https://turnbackhoax.id/articles/37680-salah-prabowo-wacanakan-penutupan-warung-kelontong-di-desa",
-   "terbit": null
-  }
- ]
+ "hoaks_terbaru": []
 }
