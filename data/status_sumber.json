@@ -1,40 +1,40 @@
 {
- "diperbarui_utc": "2026-12-11T12:58:18Z",
+ "diperbarui_utc": "2026-12-11T13:49:49Z",
  "sumber": {
   "Berita daring (Google News RSS)": {
-   "dicek_utc": "2026-12-11T12:58:51Z",
-   "ok": true,
-   "n": 871,
-   "pesan": "10 dari 10 kueri berhasil",
+   "dicek_utc": "2026-12-11T13:56:36Z",
+   "ok": false,
+   "n": 0,
+   "pesan": "Google anggota: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22oknum+polisi%22+OR+%22oknum+anggota%22+OR+propam+OR+%22laporan+ditolak%22+OR+%22salah+tangkap%22+OR",
    "berkas": "kasus_terkini.json"
   },
   "Daftar hoaks TurnBackHoax (MAFINDO)": {
-   "dicek_utc": "2026-12-11T12:58:52Z",
+   "dicek_utc": "2026-12-11T13:56:38Z",
    "ok": true,
    "n": 10,
    "pesan": "10 klaim terbaru",
    "berkas": "ringkasan.json"
   },
   "Gempa BMKG": {
-   "dicek_utc": "2026-12-11T12:58:55Z",
+   "dicek_utc": "2026-12-11T13:56:38Z",
    "ok": true,
    "n": 3,
    "pesan": "3 dari 3 berkas",
    "berkas": "bmkg.json"
   },
   "Volume berita GDELT (90 hari)": {
-   "dicek_utc": "2026-12-11T12:59:12Z",
-   "ok": false,
+   "dicek_utc": "2026-12-11T13:57:20Z",
+   "ok": true,
    "n": 9,
-   "pesan": "0 dari 6 topik diperbarui; topik lain memakai deret terakhir (GDELT membatasi permintaan (429))",
+   "pesan": "1 dari 7 topik diperbarui; topik lain memakai deret terakhir (GDELT membatasi permintaan (429))",
    "berkas": "gdelt_tren.json"
   }
  },
  "log": [
-  "12:58:18 PEKA mulai 2026-12-11T12:58:18Z ",
-  "12:58:51 dengar berita: 871 artikel dari 10 kueri (Google ok 10, Bing 0)",
-  "12:59:12 dengar GDELT: 0/6 topik diperbarui | berhenti: GDELT membatasi permintaan (429)",
-  "12:59:13 pilah: {'masuk': 871, 'sudah_ada': 795, 'bukan_kejadian': 20, 'hoaks': 1, 'tidak_relevan': 3, 'kasus_baru': 30, 'gabung': 22, 'relevan': 52}",
-  "12:59:13 papan Polda: 38 Polda berkasus | titik rawan: 524"
+  "13:49:49 PEKA mulai 2026-12-11T13:49:49Z ",
+  "13:56:36 dengar berita: 0 artikel dari 10 kueri (Google ok 0, Bing 10)",
+  "13:57:20 dengar GDELT: 1/7 topik diperbarui | berhenti: GDELT membatasi permintaan (429)",
+  "13:57:20 pilah: {'relevan': 0}",
+  "13:57:21 papan Polda: 38 Polda berkasus | titik rawan: 523"
  ]
 }
