@@ -1,20 +1,20 @@
 {
- "diperbarui_utc": "2026-12-11T18:25:28Z",
+ "diperbarui_utc": "2026-12-11T19:16:58Z",
  "versi_aturan": "2026-10-31",
  "jalur_khusus_jenis": {
-  "perkara": 9,
+  "perkara": 10,
   "anggota": 24
  },
  "anggota_sudah_ditangani": 12,
  "jendela_jam": 72,
  "status": {
   "DARURAT": 4,
-  "JALUR KHUSUS": 33,
+  "JALUR KHUSUS": 34,
   "TINDAK": 85,
-  "PANTAU": 241,
-  "TERCATAT": 1169
+  "PANTAU": 238,
+  "TERCATAT": 1174
  },
- "kasus_aktif": 1532,
+ "kasus_aktif": 1535,
  "topik": {
   "anggota": {
    "nama": "Perilaku anggota",
@@ -26,23 +26,23 @@
   },
   "narkoba": {
    "nama": "Narkoba",
-   "kasus": 299
+   "kasus": 300
   },
   "penipuan": {
    "nama": "Penipuan dan kejahatan daring",
-   "kasus": 141
+   "kasus": 143
   },
   "jalanan": {
    "nama": "Kejahatan jalanan",
-   "kasus": 315
+   "kasus": 314
   },
   "konflik": {
    "nama": "Konflik dan kerumunan",
-   "kasus": 217
+   "kasus": 216
   },
   "lalulintas": {
    "nama": "Lalu lintas",
-   "kasus": 64
+   "kasus": 65
   },
   "layanan": {
    "nama": "Layanan kepolisian",
@@ -50,7 +50,7 @@
   },
   "darurat": {
    "nama": "Bencana dan keadaan darurat",
-   "kasus": 354
+   "kasus": 355
   }
  },
  "provinsi": {
@@ -60,7 +60,7 @@
    "DARURAT": 2,
    "JALUR KHUSUS": 2,
    "TINDAK": 16,
-   "PANTAU": 17,
+   "PANTAU": 16,
    "TERCATAT": 85
   },
   "35": {
@@ -164,7 +164,7 @@
    "JALUR KHUSUS": 1,
    "TINDAK": 1,
    "PANTAU": 7,
-   "TERCATAT": 14
+   "TERCATAT": 15
   },
   "13": {
    "nama": "Sumatera Barat",
@@ -193,13 +193,13 @@
    "polda": "Polda Metro Jaya",
    "TINDAK": 5,
    "PANTAU": 8,
-   "TERCATAT": 23
+   "TERCATAT": 22
   },
   "36": {
    "nama": "Banten",
    "polda": "Polda Banten",
    "TINDAK": 2,
-   "PANTAU": 9,
+   "PANTAU": 8,
    "TERCATAT": 35
   },
   "61": {
@@ -282,8 +282,8 @@
   "72": {
    "nama": "Sulawesi Tengah",
    "polda": "Polda Sulawesi Tengah",
-   "PANTAU": 6,
-   "TERCATAT": 13
+   "PANTAU": 5,
+   "TERCATAT": 14
   },
   "81": {
    "nama": "Maluku",
@@ -315,40 +315,40 @@
  },
  "langkah": {
   "dengar": {
-   "artikel": 872,
+   "artikel": 871,
    "sumber": 3
   },
   "pilah": {
-   "relevan": 16,
-   "sudah_ada": 849,
-   "hoaks": 1,
-   "tidak_relevan": 1,
-   "bukan_kejadian": 5,
-   "luar_negeri": 0,
-   "kasus_baru": 5,
-   "digabung": 11
+   "relevan": 8,
+   "sudah_ada": 858,
+   "hoaks": 0,
+   "tidak_relevan": 0,
+   "bukan_kejadian": 4,
+   "luar_negeri": 1,
+   "kasus_baru": 6,
+   "digabung": 2
   },
   "timbang": {
    "DARURAT": 4,
-   "JALUR KHUSUS": 33,
+   "JALUR KHUSUS": 34,
    "TINDAK": 85,
-   "PANTAU": 241,
-   "TERCATAT": 1169
+   "PANTAU": 238,
+   "TERCATAT": 1174
   },
   "teruskan": {
    "polda": 34,
-   "kasus": 363
+   "kasus": 361
   },
   "kabarkan": {
-   "tanggapan_terlihat": 635,
-   "kasus": 1532,
+   "tanggapan_terlihat": 636,
+   "kasus": 1535,
    "tanggapan_sejak_berita_pertama": 517,
-   "median_jeda_jam": 21.2,
-   "n_jeda": 118,
-   "melewati_batas": 206
+   "median_jeda_jam": 20.2,
+   "n_jeda": 119,
+   "melewati_batas": 204
   },
   "arsipkan": {
-   "baris": 18945,
+   "baris": 18951,
    "dikoreksi": 77,
    "bulan": 3,
    "hari_riwayat": 28
