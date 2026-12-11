@@ -1,5 +1,5 @@
 {
- "diperbarui_utc": "2026-12-11T21:00:12Z",
+ "diperbarui_utc": "2026-12-11T21:52:05Z",
  "versi_aturan": "2026-10-31",
  "jalur_khusus_jenis": {
   "perkara": 10,
@@ -12,9 +12,9 @@
   "JALUR KHUSUS": 34,
   "TINDAK": 86,
   "PANTAU": 241,
-  "TERCATAT": 1176
+  "TERCATAT": 1175
  },
- "kasus_aktif": 1538,
+ "kasus_aktif": 1537,
  "topik": {
   "anggota": {
    "nama": "Perilaku anggota",
@@ -26,7 +26,7 @@
   },
   "narkoba": {
    "nama": "Narkoba",
-   "kasus": 302
+   "kasus": 301
   },
   "penipuan": {
    "nama": "Penipuan dan kejahatan daring",
@@ -34,7 +34,7 @@
   },
   "jalanan": {
    "nama": "Kejahatan jalanan",
-   "kasus": 314
+   "kasus": 316
   },
   "konflik": {
    "nama": "Konflik dan kerumunan",
@@ -50,7 +50,7 @@
   },
   "darurat": {
    "nama": "Bencana dan keadaan darurat",
-   "kasus": 357
+   "kasus": 355
   }
  },
  "provinsi": {
@@ -75,7 +75,7 @@
    "JALUR KHUSUS": 2,
    "TINDAK": 16,
    "PANTAU": 18,
-   "TERCATAT": 86
+   "TERCATAT": 85
   },
   "21": {
    "nama": "Kepulauan Riau",
@@ -281,7 +281,7 @@
    "nama": "Sulawesi Tengah",
    "polda": "Polda Sulawesi Tengah",
    "PANTAU": 5,
-   "TERCATAT": 14
+   "TERCATAT": 13
   },
   "81": {
    "nama": "Maluku",
@@ -313,40 +313,40 @@
  },
  "langkah": {
   "dengar": {
-   "artikel": 871,
+   "artikel": 870,
    "sumber": 4
   },
   "pilah": {
-   "relevan": 7,
-   "sudah_ada": 859,
+   "relevan": 9,
+   "sudah_ada": 857,
    "hoaks": 0,
-   "tidak_relevan": 3,
-   "bukan_kejadian": 2,
+   "tidak_relevan": 0,
+   "bukan_kejadian": 4,
    "luar_negeri": 0,
    "kasus_baru": 2,
-   "digabung": 5
+   "digabung": 7
   },
   "timbang": {
    "DARURAT": 1,
    "JALUR KHUSUS": 34,
    "TINDAK": 86,
    "PANTAU": 241,
-   "TERCATAT": 1176
+   "TERCATAT": 1175
   },
   "teruskan": {
    "polda": 34,
    "kasus": 362
   },
   "kabarkan": {
-   "tanggapan_terlihat": 634,
-   "kasus": 1538,
-   "tanggapan_sejak_berita_pertama": 515,
+   "tanggapan_terlihat": 633,
+   "kasus": 1537,
+   "tanggapan_sejak_berita_pertama": 514,
    "median_jeda_jam": 20.2,
    "n_jeda": 119,
-   "melewati_batas": 202
+   "melewati_batas": 203
   },
   "arsipkan": {
-   "baris": 18958,
+   "baris": 18960,
    "dikoreksi": 77,
    "bulan": 3,
    "hari_riwayat": 28
@@ -358,7 +358,7 @@
    "prov": "Jawa Timur",
    "topik": "konflik",
    "nama": "Konflik dan kerumunan",
-   "hari_ini": 6,
+   "hari_ini": 5,
    "rata": 2.46
   },
   {
@@ -380,11 +380,11 @@
  ],
  "lonjakan_nasional": [
   {
-   "topik": "lalulintas",
-   "nama": "Lalu lintas",
-   "kemarin": 0,
-   "rata28": 0.0,
-   "rasio": null,
+   "topik": "perempuan_anak",
+   "nama": "Kekerasan terhadap perempuan dan anak",
+   "kemarin": 1,
+   "rata28": 1.5,
+   "rasio": 0.68,
    "lonjakan": false
   }
  ],
