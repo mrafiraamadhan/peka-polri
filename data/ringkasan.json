@@ -1,24 +1,24 @@
 {
- "diperbarui_utc": "2026-12-11T02:39:32Z",
+ "diperbarui_utc": "2026-12-11T03:30:56Z",
  "versi_aturan": "2026-10-31",
  "jalur_khusus_jenis": {
-  "perkara": 5,
-  "anggota": 23
+  "perkara": 6,
+  "anggota": 22
  },
  "anggota_sudah_ditangani": 12,
  "jendela_jam": 72,
  "status": {
   "DARURAT": 0,
   "JALUR KHUSUS": 28,
-  "TINDAK": 96,
-  "PANTAU": 242,
-  "TERCATAT": 1194
+  "TINDAK": 94,
+  "PANTAU": 244,
+  "TERCATAT": 1200
  },
- "kasus_aktif": 1560,
+ "kasus_aktif": 1566,
  "topik": {
   "anggota": {
    "nama": "Perilaku anggota",
-   "kasus": 36
+   "kasus": 35
   },
   "perempuan_anak": {
    "nama": "Kekerasan terhadap perempuan dan anak",
@@ -26,7 +26,7 @@
   },
   "narkoba": {
    "nama": "Narkoba",
-   "kasus": 303
+   "kasus": 302
   },
   "penipuan": {
    "nama": "Penipuan dan kejahatan daring",
@@ -34,15 +34,15 @@
   },
   "jalanan": {
    "nama": "Kejahatan jalanan",
-   "kasus": 313
+   "kasus": 325
   },
   "konflik": {
    "nama": "Konflik dan kerumunan",
-   "kasus": 226
+   "kasus": 224
   },
   "lalulintas": {
    "nama": "Lalu lintas",
-   "kasus": 80
+   "kasus": 78
   },
   "layanan": {
    "nama": "Layanan kepolisian",
@@ -65,8 +65,8 @@
    "nama": "Jawa Barat",
    "polda": "Polda Jawa Barat",
    "JALUR KHUSUS": 2,
-   "TINDAK": 16,
-   "PANTAU": 16,
+   "TINDAK": 15,
+   "PANTAU": 17,
    "TERCATAT": 83
   },
   "33": {
@@ -77,21 +77,13 @@
    "PANTAU": 18,
    "TERCATAT": 35
   },
-  "18": {
-   "nama": "Lampung",
-   "polda": "Polda Lampung",
-   "JALUR KHUSUS": 1,
-   "TINDAK": 1,
-   "PANTAU": 3,
-   "TERCATAT": 18
-  },
   "35": {
    "nama": "Jawa Timur",
    "polda": "Polda Jawa Timur",
    "JALUR KHUSUS": 4,
    "TINDAK": 22,
-   "PANTAU": 23,
-   "TERCATAT": 80
+   "PANTAU": 24,
+   "TERCATAT": 81
   },
   "12": {
    "nama": "Sumatera Utara",
@@ -144,15 +136,16 @@
    "polda": "Polda Aceh",
    "JALUR KHUSUS": 3,
    "TINDAK": 3,
-   "PANTAU": 4,
-   "TERCATAT": 51
+   "PANTAU": 5,
+   "TERCATAT": 48
   },
   "73": {
    "nama": "Sulawesi Selatan",
    "polda": "Polda Sulawesi Selatan",
+   "JALUR KHUSUS": 1,
    "TINDAK": 4,
-   "PANTAU": 10,
-   "TERCATAT": 18
+   "PANTAU": 9,
+   "TERCATAT": 17
   },
   "96": {
    "nama": "Papua Tengah",
@@ -164,7 +157,7 @@
   "31": {
    "nama": "DKI Jakarta",
    "polda": "Polda Metro Jaya",
-   "TINDAK": 7,
+   "TINDAK": 6,
    "PANTAU": 9,
    "TERCATAT": 22
   },
@@ -194,7 +187,14 @@
    "polda": "Polda Banten",
    "TINDAK": 3,
    "PANTAU": 6,
-   "TERCATAT": 34
+   "TERCATAT": 35
+  },
+  "34": {
+   "nama": "DI Yogyakarta",
+   "polda": "Polda DI Yogyakarta",
+   "TINDAK": 1,
+   "PANTAU": 6,
+   "TERCATAT": 23
   },
   "62": {
    "nama": "Kalimantan Tengah",
@@ -214,14 +214,7 @@
    "nama": "Papua",
    "polda": "Polda Papua",
    "TINDAK": 1,
-   "PANTAU": 72,
-   "TERCATAT": 22
-  },
-  "34": {
-   "nama": "DI Yogyakarta",
-   "polda": "Polda DI Yogyakarta",
-   "TINDAK": 1,
-   "PANTAU": 5,
+   "PANTAU": 71,
    "TERCATAT": 22
   },
   "16": {
@@ -230,6 +223,13 @@
    "TINDAK": 3,
    "PANTAU": 6,
    "TERCATAT": 30
+  },
+  "18": {
+   "nama": "Lampung",
+   "polda": "Polda Lampung",
+   "TINDAK": 1,
+   "PANTAU": 3,
+   "TERCATAT": 18
   },
   "51": {
    "nama": "Bali",
@@ -267,19 +267,19 @@
    "nama": "Sumatera Barat",
    "polda": "Polda Sumatera Barat",
    "PANTAU": 2,
-   "TERCATAT": 29
+   "TERCATAT": 30
   },
   "91": {
    "nama": "Papua Barat",
    "polda": "Polda Papua Barat",
    "PANTAU": 1,
-   "TERCATAT": 2
+   "TERCATAT": 1
   },
   "72": {
    "nama": "Sulawesi Tengah",
    "polda": "Polda Sulawesi Tengah",
    "PANTAU": 4,
-   "TERCATAT": 13
+   "TERCATAT": 14
   },
   "81": {
    "nama": "Maluku",
@@ -310,54 +310,46 @@
  },
  "langkah": {
   "dengar": {
-   "artikel": 873,
+   "artikel": 871,
    "sumber": 3
   },
   "pilah": {
-   "relevan": 42,
-   "sudah_ada": 801,
-   "hoaks": 0,
-   "tidak_relevan": 4,
-   "bukan_kejadian": 26,
-   "luar_negeri": 0,
-   "kasus_baru": 18,
-   "digabung": 24
+   "relevan": 48,
+   "sudah_ada": 792,
+   "hoaks": 2,
+   "tidak_relevan": 5,
+   "bukan_kejadian": 22,
+   "luar_negeri": 2,
+   "kasus_baru": 27,
+   "digabung": 21
   },
   "timbang": {
    "DARURAT": 0,
    "JALUR KHUSUS": 28,
-   "TINDAK": 96,
-   "PANTAU": 242,
-   "TERCATAT": 1194
+   "TINDAK": 94,
+   "PANTAU": 244,
+   "TERCATAT": 1200
   },
   "teruskan": {
    "polda": 33,
    "kasus": 366
   },
   "kabarkan": {
-   "tanggapan_terlihat": 660,
-   "kasus": 1560,
-   "tanggapan_sejak_berita_pertama": 540,
-   "median_jeda_jam": 22.5,
+   "tanggapan_terlihat": 666,
+   "kasus": 1566,
+   "tanggapan_sejak_berita_pertama": 546,
+   "median_jeda_jam": 21.2,
    "n_jeda": 120,
-   "melewati_batas": 211
+   "melewati_batas": 210
   },
   "arsipkan": {
-   "baris": 18603,
+   "baris": 18630,
    "dikoreksi": 77,
    "bulan": 3,
    "hari_riwayat": 28
   }
  },
  "lonjakan_wilayah": [
-  {
-   "kode_prov": "35",
-   "prov": "Jawa Timur",
-   "topik": "konflik",
-   "nama": "Konflik dan kerumunan",
-   "hari_ini": 5,
-   "rata": 2.25
-  },
   {
    "kode_prov": "14",
    "prov": "Riau",
@@ -388,6 +380,11 @@
  "gempa_darurat": [],
  "hoaks_terbaru": [
   {
+   "judul": "[SALAH] Felix Siauw Bergabung dengan PSI",
+   "url": "https://turnbackhoax.id/articles/37690-salah-felix-siauw-bergabung-dengan-psi",
+   "terbit": null
+  },
+  {
    "judul": "[SALAH] Siswa SMA Diancam Penjara karena Mengkritik Menu MBG",
    "url": "https://turnbackhoax.id/articles/37681-salah-siswa-sma-diancam-penjara-karena-mengkritik-menu-mbg",
    "terbit": null
@@ -410,11 +407,6 @@
   {
    "judul": "[SALAH] Prabowo Pangkas Anggaran IKN karena Tak Minat Pindahkan Ibu Kota",
    "url": "https://turnbackhoax.id/articles/37670-salah-prabowo-pangkas-anggaran-ikn-karena-tak-minat-pindahkan-ibu-kota",
-   "terbit": null
-  },
-  {
-   "judul": "[PENIPUAN] Tautan BLT Rp 900.000 dari Kementerian Sosial",
-   "url": "https://turnbackhoax.id/articles/37669-penipuan-tautan-blt-rp-900-000-dari-kementerian-sosial",
    "terbit": null
   }
  ]
