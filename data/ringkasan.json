@@ -1,20 +1,20 @@
 {
- "diperbarui_utc": "2026-12-12T05:36:43Z",
+ "diperbarui_utc": "2026-12-12T06:27:59Z",
  "versi_aturan": "2026-10-31",
  "jalur_khusus_jenis": {
   "perkara": 11,
-  "anggota": 21
+  "anggota": 19
  },
- "anggota_sudah_ditangani": 11,
+ "anggota_sudah_ditangani": 13,
  "jendela_jam": 72,
  "status": {
   "DARURAT": 0,
-  "JALUR KHUSUS": 32,
-  "TINDAK": 82,
-  "PANTAU": 248,
-  "TERCATAT": 1109
+  "JALUR KHUSUS": 30,
+  "TINDAK": 81,
+  "PANTAU": 245,
+  "TERCATAT": 1106
  },
- "kasus_aktif": 1471,
+ "kasus_aktif": 1462,
  "topik": {
   "anggota": {
    "nama": "Perilaku anggota",
@@ -26,31 +26,31 @@
   },
   "narkoba": {
    "nama": "Narkoba",
-   "kasus": 302
+   "kasus": 301
   },
   "penipuan": {
    "nama": "Penipuan dan kejahatan daring",
-   "kasus": 140
+   "kasus": 139
   },
   "jalanan": {
    "nama": "Kejahatan jalanan",
-   "kasus": 295
+   "kasus": 293
   },
   "konflik": {
    "nama": "Konflik dan kerumunan",
-   "kasus": 196
+   "kasus": 195
   },
   "lalulintas": {
    "nama": "Lalu lintas",
-   "kasus": 66
+   "kasus": 65
   },
   "layanan": {
    "nama": "Layanan kepolisian",
-   "kasus": 1
+   "kasus": 2
   },
   "darurat": {
    "nama": "Bencana dan keadaan darurat",
-   "kasus": 339
+   "kasus": 335
   }
  },
  "provinsi": {
@@ -64,18 +64,18 @@
   "32": {
    "nama": "Jawa Barat",
    "polda": "Polda Jawa Barat",
-   "JALUR KHUSUS": 2,
+   "JALUR KHUSUS": 1,
    "TINDAK": 15,
-   "PANTAU": 16,
-   "TERCATAT": 85
+   "PANTAU": 15,
+   "TERCATAT": 83
   },
   "12": {
    "nama": "Sumatera Utara",
    "polda": "Polda Sumatera Utara",
    "JALUR KHUSUS": 5,
    "TINDAK": 7,
-   "PANTAU": 16,
-   "TERCATAT": 55
+   "PANTAU": 15,
+   "TERCATAT": 56
   },
   "21": {
    "nama": "Kepulauan Riau",
@@ -91,14 +91,14 @@
    "JALUR KHUSUS": 1,
    "TINDAK": 1,
    "PANTAU": 1,
-   "TERCATAT": 8
+   "TERCATAT": 7
   },
   "11": {
    "nama": "Aceh",
    "polda": "Polda Aceh",
    "JALUR KHUSUS": 3,
    "TINDAK": 3,
-   "PANTAU": 7,
+   "PANTAU": 8,
    "TERCATAT": 43
   },
   "19": {
@@ -113,7 +113,7 @@
    "nama": "Jawa Timur",
    "polda": "Polda Jawa Timur",
    "JALUR KHUSUS": 3,
-   "TINDAK": 19,
+   "TINDAK": 17,
    "PANTAU": 29,
    "TERCATAT": 79
   },
@@ -123,7 +123,7 @@
    "JALUR KHUSUS": 2,
    "TINDAK": 3,
    "PANTAU": 6,
-   "TERCATAT": 12
+   "TERCATAT": 11
   },
   "52": {
    "nama": "Nusa Tenggara Barat",
@@ -131,7 +131,7 @@
    "JALUR KHUSUS": 1,
    "TINDAK": 3,
    "PANTAU": 2,
-   "TERCATAT": 13
+   "TERCATAT": 14
   },
   "51": {
    "nama": "Bali",
@@ -139,7 +139,7 @@
    "JALUR KHUSUS": 1,
    "TINDAK": 2,
    "PANTAU": 9,
-   "TERCATAT": 18
+   "TERCATAT": 19
   },
   "13": {
    "nama": "Sumatera Barat",
@@ -148,21 +148,13 @@
    "PANTAU": 4,
    "TERCATAT": 27
   },
-  "64": {
-   "nama": "Kalimantan Timur",
-   "polda": "Polda Kalimantan Timur",
-   "JALUR KHUSUS": 1,
-   "TINDAK": 4,
-   "PANTAU": 2,
-   "TERCATAT": 15
-  },
   "14": {
    "nama": "Riau",
    "polda": "Polda Riau",
    "JALUR KHUSUS": 1,
    "TINDAK": 2,
-   "PANTAU": 6,
-   "TERCATAT": 26
+   "PANTAU": 5,
+   "TERCATAT": 27
   },
   "96": {
    "nama": "Papua Tengah",
@@ -178,6 +170,13 @@
    "PANTAU": 8,
    "TERCATAT": 22
   },
+  "64": {
+   "nama": "Kalimantan Timur",
+   "polda": "Polda Kalimantan Timur",
+   "TINDAK": 4,
+   "PANTAU": 2,
+   "TERCATAT": 16
+  },
   "36": {
    "nama": "Banten",
    "polda": "Polda Banten",
@@ -190,7 +189,7 @@
    "polda": "Polda Jawa Tengah",
    "TINDAK": 3,
    "PANTAU": 20,
-   "TERCATAT": 30
+   "TERCATAT": 29
   },
   "61": {
    "nama": "Kalimantan Barat",
@@ -211,13 +210,12 @@
    "polda": "Polda Sulawesi Barat",
    "TINDAK": 1,
    "PANTAU": 1,
-   "TERCATAT": 4
+   "TERCATAT": 3
   },
   "63": {
    "nama": "Kalimantan Selatan",
    "polda": "Polda Kalimantan Selatan",
-   "TINDAK": 1,
-   "PANTAU": 1,
+   "TINDAK": 2,
    "TERCATAT": 6
   },
   "72": {
@@ -232,7 +230,7 @@
    "polda": "Polda Sumatera Selatan",
    "TINDAK": 1,
    "PANTAU": 4,
-   "TERCATAT": 31
+   "TERCATAT": 29
   },
   "62": {
    "nama": "Kalimantan Tengah",
@@ -281,7 +279,7 @@
    "nama": "Sulawesi Tenggara",
    "polda": "Polda Sulawesi Tenggara",
    "PANTAU": 2,
-   "TERCATAT": 12
+   "TERCATAT": 13
   },
   "81": {
    "nama": "Maluku",
@@ -312,54 +310,46 @@
  },
  "langkah": {
   "dengar": {
-   "artikel": 878,
+   "artikel": 876,
    "sumber": 3
   },
   "pilah": {
-   "relevan": 68,
-   "sudah_ada": 776,
-   "hoaks": 2,
+   "relevan": 29,
+   "sudah_ada": 820,
+   "hoaks": 3,
    "tidak_relevan": 3,
-   "bukan_kejadian": 26,
-   "luar_negeri": 3,
-   "kasus_baru": 21,
-   "digabung": 47
+   "bukan_kejadian": 20,
+   "luar_negeri": 1,
+   "kasus_baru": 15,
+   "digabung": 14
   },
   "timbang": {
    "DARURAT": 0,
-   "JALUR KHUSUS": 32,
-   "TINDAK": 82,
-   "PANTAU": 248,
-   "TERCATAT": 1109
+   "JALUR KHUSUS": 30,
+   "TINDAK": 81,
+   "PANTAU": 245,
+   "TERCATAT": 1106
   },
   "teruskan": {
    "polda": 33,
-   "kasus": 362
+   "kasus": 356
   },
   "kabarkan": {
    "tanggapan_terlihat": 603,
-   "kasus": 1471,
-   "tanggapan_sejak_berita_pertama": 483,
+   "kasus": 1462,
+   "tanggapan_sejak_berita_pertama": 481,
    "median_jeda_jam": 18.9,
-   "n_jeda": 120,
-   "melewati_batas": 191
+   "n_jeda": 122,
+   "melewati_batas": 188
   },
   "arsipkan": {
-   "baris": 19067,
+   "baris": 19082,
    "dikoreksi": 77,
    "bulan": 3,
    "hari_riwayat": 28
   }
  },
  "lonjakan_wilayah": [
-  {
-   "kode_prov": "36",
-   "prov": "Banten",
-   "topik": "narkoba",
-   "nama": "Narkoba",
-   "hari_ini": 5,
-   "rata": 1.25
-  },
   {
    "kode_prov": "35",
    "prov": "Jawa Timur",
@@ -373,7 +363,7 @@
    "prov": "Bali",
    "topik": "narkoba",
    "nama": "Narkoba",
-   "hari_ini": 12,
+   "hari_ini": 13,
    "rata": 1.0
   },
   {
@@ -381,14 +371,19 @@
    "prov": "Jawa Barat",
    "topik": "narkoba",
    "nama": "Narkoba",
-   "hari_ini": 6,
-   "rata": 2.36
+   "hari_ini": 7,
+   "rata": 2.39
   }
  ],
  "lonjakan_nasional": [],
  "hari_riwayat": 28,
  "gempa_darurat": [],
  "hoaks_terbaru": [
+  {
+   "judul": "[SALAH] Cloud Seeding Menghasilkan Hujan Asam Berbahaya",
+   "url": "https://turnbackhoax.id/articles/37700-salah-cloud-seeding-menghasilkan-hujan-asam-berbahaya",
+   "terbit": null
+  },
   {
    "judul": "[SALAH] Prabowo Mengatakan Hati-Hati Pergerakan Partai Solidaritas Indonesia (PSI)",
    "url": "https://turnbackhoax.id/articles/37697-salah-prabowo-mengatakan-hati-hati-pergerakan-partai-solidaritas-indonesia-psi",
@@ -412,11 +407,6 @@
   {
    "judul": "[SALAH] Siswa SMA Diancam Penjara karena Mengkritik Menu MBG",
    "url": "https://turnbackhoax.id/articles/37681-salah-siswa-sma-diancam-penjara-karena-mengkritik-menu-mbg",
-   "terbit": null
-  },
-  {
-   "judul": "[SALAH] Prabowo Wacanakan Penutupan Warung Kelontong di Desa",
-   "url": "https://turnbackhoax.id/articles/37680-salah-prabowo-wacanakan-penutupan-warung-kelontong-di-desa",
    "terbit": null
   }
  ]
