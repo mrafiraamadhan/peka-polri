@@ -1,19 +1,19 @@
 {
- "diperbarui_utc": "2026-12-11T23:35:32Z",
+ "diperbarui_utc": "2026-12-12T00:27:07Z",
  "jendela_hari": 30,
  "hari_riwayat": 28,
  "arsip_sejak_utc": "2026-10-27T13:00:00Z",
- "kasus_tanpa_polda": 5154,
+ "kasus_tanpa_polda": 5152,
  "polda": [
   {
    "polda": "Polda Jawa Timur",
    "provinsi": [
     "35"
    ],
-   "kasus": 885,
-   "perlu": 401,
+   "kasus": 884,
+   "perlu": 400,
    "perlu_tanggap": 90,
-   "persen_tanggap": 22.4,
+   "persen_tanggap": 22.5,
    "tanggap": 462,
    "jalur_khusus": 39,
    "melewati_batas": 223,
@@ -39,11 +39,11 @@
    "provinsi": [
     "94"
    ],
-   "kasus": 321,
+   "kasus": 320,
    "perlu": 244,
    "perlu_tanggap": 9,
    "persen_tanggap": 3.7,
-   "tanggap": 77,
+   "tanggap": 76,
    "jalur_khusus": 2,
    "melewati_batas": 214,
    "median_jeda_jam": 26.1,
@@ -55,7 +55,7 @@
     ],
     [
      "jalanan",
-     12
+     11
     ],
     [
      "darurat",
@@ -69,9 +69,9 @@
     "32"
    ],
    "kasus": 611,
-   "perlu": 225,
+   "perlu": 226,
    "perlu_tanggap": 43,
-   "persen_tanggap": 19.1,
+   "persen_tanggap": 19.0,
    "tanggap": 293,
    "jalur_khusus": 11,
    "melewati_batas": 136,
@@ -84,11 +84,11 @@
     ],
     [
      "darurat",
-     174
+     173
     ],
     [
      "narkoba",
-     61
+     62
     ]
    ]
   },
@@ -97,15 +97,15 @@
    "provinsi": [
     "31"
    ],
-   "kasus": 573,
-   "perlu": 201,
-   "perlu_tanggap": 43,
-   "persen_tanggap": 21.4,
-   "tanggap": 282,
+   "kasus": 572,
+   "perlu": 200,
+   "perlu_tanggap": 42,
+   "persen_tanggap": 21.0,
+   "tanggap": 281,
    "jalur_khusus": 4,
    "melewati_batas": 129,
-   "median_jeda_jam": 10.5,
-   "n_jeda": 43,
+   "median_jeda_jam": 11.0,
+   "n_jeda": 42,
    "topik_teratas": [
     [
      "darurat",
@@ -155,19 +155,19 @@
    "provinsi": [
     "12"
    ],
-   "kasus": 464,
-   "perlu": 149,
-   "perlu_tanggap": 31,
-   "persen_tanggap": 20.8,
-   "tanggap": 267,
+   "kasus": 463,
+   "perlu": 148,
+   "perlu_tanggap": 30,
+   "persen_tanggap": 20.3,
+   "tanggap": 266,
    "jalur_khusus": 20,
    "melewati_batas": 86,
-   "median_jeda_jam": 23.5,
-   "n_jeda": 31,
+   "median_jeda_jam": 24.2,
+   "n_jeda": 30,
    "topik_teratas": [
     [
      "narkoba",
-     169
+     168
     ],
     [
      "jalanan",
@@ -416,11 +416,11 @@
    "provinsi": [
     "51"
    ],
-   "kasus": 193,
-   "perlu": 58,
+   "kasus": 195,
+   "perlu": 59,
    "perlu_tanggap": 5,
-   "persen_tanggap": 8.6,
-   "tanggap": 80,
+   "persen_tanggap": 8.5,
+   "tanggap": 81,
    "jalur_khusus": 1,
    "melewati_batas": 46,
    "median_jeda_jam": 2.0,
@@ -436,7 +436,7 @@
     ],
     [
      "narkoba",
-     29
+     31
     ]
    ]
   },
@@ -1505,28 +1505,6 @@
    "penanggung_jawab": "Kasat Binmas Polresta Serang Kota bersama pemerintah daerah"
   },
   {
-   "kode_kab": "1275",
-   "kabkota": "Kota Medan",
-   "kode_prov": "12",
-   "provinsi": "Sumatera Utara",
-   "polda": "Polda Sumatera Utara",
-   "polres": "Polrestabes Medan",
-   "topik": "narkoba",
-   "nama": "Narkoba",
-   "kejadian": 6,
-   "kasus": 24,
-   "tanggal": [
-    "2026-11-12",
-    "2026-11-16",
-    "2026-11-21",
-    "2026-11-27",
-    "2026-12-04",
-    "2026-12-07"
-   ],
-   "kejadian_ditanggapi": 6,
-   "penanggung_jawab": "Kasat Binmas Polrestabes Medan bersama pemerintah daerah"
-  },
-  {
    "kode_kab": "3171",
    "kabkota": "Kota Jakarta Selatan",
    "kode_prov": "31",
@@ -1547,6 +1525,28 @@
    ],
    "kejadian_ditanggapi": 4,
    "penanggung_jawab": "Kasat Binmas Polres Metro Jakarta Selatan bersama pemerintah daerah"
+  },
+  {
+   "kode_kab": "1275",
+   "kabkota": "Kota Medan",
+   "kode_prov": "12",
+   "provinsi": "Sumatera Utara",
+   "polda": "Polda Sumatera Utara",
+   "polres": "Polrestabes Medan",
+   "topik": "narkoba",
+   "nama": "Narkoba",
+   "kejadian": 6,
+   "kasus": 23,
+   "tanggal": [
+    "2026-11-12",
+    "2026-11-16",
+    "2026-11-21",
+    "2026-11-27",
+    "2026-12-04",
+    "2026-12-07"
+   ],
+   "kejadian_ditanggapi": 6,
+   "penanggung_jawab": "Kasat Binmas Polrestabes Medan bersama pemerintah daerah"
   },
   {
    "kode_kab": "3275",
