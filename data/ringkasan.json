@@ -1,5 +1,5 @@
 {
- "diperbarui_utc": "2026-12-12T20:39:28Z",
+ "diperbarui_utc": "2026-12-12T21:31:10Z",
  "versi_aturan": "2026-10-31",
  "jalur_khusus_jenis": {
   "anggota": 18,
@@ -11,10 +11,10 @@
   "DARURAT": 1,
   "JALUR KHUSUS": 31,
   "TINDAK": 79,
-  "PANTAU": 231,
-  "TERCATAT": 1073
+  "PANTAU": 230,
+  "TERCATAT": 1080
  },
- "kasus_aktif": 1415,
+ "kasus_aktif": 1421,
  "topik": {
   "anggota": {
    "nama": "Perilaku anggota",
@@ -30,11 +30,11 @@
   },
   "penipuan": {
    "nama": "Penipuan dan kejahatan daring",
-   "kasus": 119
+   "kasus": 118
   },
   "jalanan": {
    "nama": "Kejahatan jalanan",
-   "kasus": 268
+   "kasus": 272
   },
   "konflik": {
    "nama": "Konflik dan kerumunan",
@@ -50,7 +50,7 @@
   },
   "darurat": {
    "nama": "Bencana dan keadaan darurat",
-   "kasus": 330
+   "kasus": 333
   }
  },
  "provinsi": {
@@ -82,8 +82,8 @@
    "polda": "Polda Jawa Timur",
    "JALUR KHUSUS": 3,
    "TINDAK": 17,
-   "PANTAU": 31,
-   "TERCATAT": 73
+   "PANTAU": 30,
+   "TERCATAT": 74
   },
   "21": {
    "nama": "Kepulauan Riau",
@@ -181,7 +181,7 @@
    "polda": "Polda Jawa Tengah",
    "TINDAK": 4,
    "PANTAU": 17,
-   "TERCATAT": 24
+   "TERCATAT": 25
   },
   "61": {
    "nama": "Kalimantan Barat",
@@ -202,7 +202,7 @@
    "polda": "Polda Sulawesi Tengah",
    "TINDAK": 1,
    "PANTAU": 3,
-   "TERCATAT": 14
+   "TERCATAT": 15
   },
   "76": {
    "nama": "Sulawesi Barat",
@@ -308,40 +308,40 @@
  },
  "langkah": {
   "dengar": {
-   "artikel": 856,
-   "sumber": 4
+   "artikel": 855,
+   "sumber": 3
   },
   "pilah": {
-   "relevan": 6,
-   "sudah_ada": 847,
+   "relevan": 21,
+   "sudah_ada": 825,
    "hoaks": 0,
-   "tidak_relevan": 1,
-   "bukan_kejadian": 2,
+   "tidak_relevan": 0,
+   "bukan_kejadian": 9,
    "luar_negeri": 0,
-   "kasus_baru": 2,
-   "digabung": 4
+   "kasus_baru": 7,
+   "digabung": 14
   },
   "timbang": {
    "DARURAT": 1,
    "JALUR KHUSUS": 31,
    "TINDAK": 79,
-   "PANTAU": 231,
-   "TERCATAT": 1073
+   "PANTAU": 230,
+   "TERCATAT": 1080
   },
   "teruskan": {
    "polda": 34,
-   "kasus": 342
+   "kasus": 341
   },
   "kabarkan": {
-   "tanggapan_terlihat": 581,
-   "kasus": 1415,
-   "tanggapan_sejak_berita_pertama": 472,
+   "tanggapan_terlihat": 586,
+   "kasus": 1421,
+   "tanggapan_sejak_berita_pertama": 477,
    "median_jeda_jam": 16.5,
    "n_jeda": 109,
    "melewati_batas": 192
   },
   "arsipkan": {
-   "baris": 19319,
+   "baris": 19326,
    "dikoreksi": 77,
    "bulan": 3,
    "hari_riwayat": 28
@@ -370,7 +370,7 @@
    "topik": "narkoba",
    "nama": "Narkoba",
    "hari_ini": 5,
-   "rata": 1.39
+   "rata": 1.43
   },
   {
    "kode_prov": "35",
@@ -397,16 +397,7 @@
    "rata": 1.89
   }
  ],
- "lonjakan_nasional": [
-  {
-   "topik": "jalanan",
-   "nama": "Kejahatan jalanan",
-   "kemarin": 0,
-   "rata28": 0.6,
-   "rasio": 0.0,
-   "lonjakan": false
-  }
- ],
+ "lonjakan_nasional": [],
  "hari_riwayat": 28,
  "gempa_darurat": [],
  "hoaks_terbaru": [
