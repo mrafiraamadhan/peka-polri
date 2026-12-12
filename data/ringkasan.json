@@ -1,20 +1,20 @@
 {
- "diperbarui_utc": "2026-12-12T16:23:06Z",
+ "diperbarui_utc": "2026-12-12T17:14:20Z",
  "versi_aturan": "2026-10-31",
  "jalur_khusus_jenis": {
   "anggota": 18,
-  "perkara": 12
+  "perkara": 13
  },
  "anggota_sudah_ditangani": 13,
  "jendela_jam": 72,
  "status": {
   "DARURAT": 0,
-  "JALUR KHUSUS": 30,
+  "JALUR KHUSUS": 31,
   "TINDAK": 77,
   "PANTAU": 234,
-  "TERCATAT": 1072
+  "TERCATAT": 1070
  },
- "kasus_aktif": 1413,
+ "kasus_aktif": 1412,
  "topik": {
   "anggota": {
    "nama": "Perilaku anggota",
@@ -22,7 +22,7 @@
   },
   "perempuan_anak": {
    "nama": "Kekerasan terhadap perempuan dan anak",
-   "kasus": 99
+   "kasus": 100
   },
   "narkoba": {
    "nama": "Narkoba",
@@ -30,15 +30,15 @@
   },
   "penipuan": {
    "nama": "Penipuan dan kejahatan daring",
-   "kasus": 121
+   "kasus": 120
   },
   "jalanan": {
    "nama": "Kejahatan jalanan",
-   "kasus": 271
+   "kasus": 270
   },
   "konflik": {
    "nama": "Konflik dan kerumunan",
-   "kasus": 168
+   "kasus": 170
   },
   "lalulintas": {
    "nama": "Lalu lintas",
@@ -50,7 +50,7 @@
   },
   "darurat": {
    "nama": "Bencana dan keadaan darurat",
-   "kasus": 330
+   "kasus": 328
   }
  },
  "provinsi": {
@@ -68,7 +68,7 @@
    "JALUR KHUSUS": 3,
    "TINDAK": 17,
    "PANTAU": 32,
-   "TERCATAT": 78
+   "TERCATAT": 75
   },
   "21": {
    "nama": "Kepulauan Riau",
@@ -84,6 +84,14 @@
    "JALUR KHUSUS": 2,
    "PANTAU": 5,
    "TERCATAT": 23
+  },
+  "32": {
+   "nama": "Jawa Barat",
+   "polda": "Polda Jawa Barat",
+   "JALUR KHUSUS": 1,
+   "TINDAK": 15,
+   "PANTAU": 15,
+   "TERCATAT": 80
   },
   "11": {
    "nama": "Aceh",
@@ -136,7 +144,7 @@
    "nama": "Sulawesi Utara",
    "polda": "Polda Sulawesi Utara",
    "JALUR KHUSUS": 1,
-   "PANTAU": 2,
+   "PANTAU": 3,
    "TERCATAT": 3
   },
   "19": {
@@ -145,13 +153,6 @@
    "TINDAK": 2,
    "PANTAU": 2,
    "TERCATAT": 4
-  },
-  "32": {
-   "nama": "Jawa Barat",
-   "polda": "Polda Jawa Barat",
-   "TINDAK": 15,
-   "PANTAU": 16,
-   "TERCATAT": 79
   },
   "31": {
    "nama": "DKI Jakarta",
@@ -220,7 +221,7 @@
    "polda": "Polda Kalimantan Timur",
    "TINDAK": 5,
    "PANTAU": 7,
-   "TERCATAT": 27
+   "TERCATAT": 26
   },
   "96": {
    "nama": "Papua Tengah",
@@ -238,7 +239,7 @@
    "nama": "Papua",
    "polda": "Polda Papua",
    "PANTAU": 49,
-   "TERCATAT": 14
+   "TERCATAT": 15
   },
   "65": {
    "nama": "Kalimantan Utara",
@@ -310,36 +311,36 @@
    "sumber": 3
   },
   "pilah": {
-   "relevan": 28,
-   "sudah_ada": 822,
-   "hoaks": 0,
-   "tidak_relevan": 0,
-   "bukan_kejadian": 5,
+   "relevan": 31,
+   "sudah_ada": 806,
+   "hoaks": 2,
+   "tidak_relevan": 1,
+   "bukan_kejadian": 15,
    "luar_negeri": 1,
-   "kasus_baru": 13,
-   "digabung": 15
+   "kasus_baru": 8,
+   "digabung": 23
   },
   "timbang": {
    "DARURAT": 0,
-   "JALUR KHUSUS": 30,
+   "JALUR KHUSUS": 31,
    "TINDAK": 77,
    "PANTAU": 234,
-   "TERCATAT": 1072
+   "TERCATAT": 1070
   },
   "teruskan": {
    "polda": 34,
-   "kasus": 341
+   "kasus": 342
   },
   "kabarkan": {
-   "tanggapan_terlihat": 585,
-   "kasus": 1413,
-   "tanggapan_sejak_berita_pertama": 476,
+   "tanggapan_terlihat": 582,
+   "kasus": 1412,
+   "tanggapan_sejak_berita_pertama": 475,
    "median_jeda_jam": 16.5,
-   "n_jeda": 109,
-   "melewati_batas": 189
+   "n_jeda": 107,
+   "melewati_batas": 190
   },
   "arsipkan": {
-   "baris": 19298,
+   "baris": 19306,
    "dikoreksi": 77,
    "bulan": 3,
    "hari_riwayat": 28
@@ -351,8 +352,8 @@
    "prov": "Jawa Barat",
    "topik": "narkoba",
    "nama": "Narkoba",
-   "hari_ini": 8,
-   "rata": 2.39
+   "hari_ini": 7,
+   "rata": 2.54
   },
   {
    "kode_prov": "51",
@@ -360,7 +361,7 @@
    "topik": "narkoba",
    "nama": "Narkoba",
    "hari_ini": 9,
-   "rata": 1.0
+   "rata": 1.32
   },
   {
    "kode_prov": "35",
@@ -368,7 +369,7 @@
    "topik": "konflik",
    "nama": "Konflik dan kerumunan",
    "hari_ini": 6,
-   "rata": 2.46
+   "rata": 2.64
   },
   {
    "kode_prov": "65",
@@ -376,7 +377,7 @@
    "topik": "narkoba",
    "nama": "Narkoba",
    "hari_ini": 6,
-   "rata": 0.75
+   "rata": 0.93
   },
   {
    "kode_prov": "64",
@@ -384,7 +385,7 @@
    "topik": "narkoba",
    "nama": "Narkoba",
    "hari_ini": 17,
-   "rata": 1.36
+   "rata": 1.89
   }
  ],
  "lonjakan_nasional": [],
