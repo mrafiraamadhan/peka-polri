@@ -1,9 +1,9 @@
 {
- "diperbarui_utc": "2026-12-13T21:58:58Z",
+ "diperbarui_utc": "2026-12-13T22:50:48Z",
  "jendela_hari": 30,
  "hari_riwayat": 28,
  "arsip_sejak_utc": "2026-10-27T13:00:00Z",
- "kasus_tanpa_polda": 5172,
+ "kasus_tanpa_polda": 5174,
  "polda": [
   {
    "polda": "Polda Jawa Timur",
@@ -68,7 +68,7 @@
    "provinsi": [
     "32"
    ],
-   "kasus": 622,
+   "kasus": 623,
    "perlu": 231,
    "perlu_tanggap": 49,
    "persen_tanggap": 21.2,
@@ -79,11 +79,11 @@
    "n_jeda": 49,
    "topik_teratas": [
     [
-     "jalanan",
-     174
+     "darurat",
+     175
     ],
     [
-     "darurat",
+     "jalanan",
      174
     ],
     [
@@ -132,7 +132,7 @@
    "persen_tanggap": 17.5,
    "tanggap": 183,
    "jalur_khusus": 9,
-   "melewati_batas": 123,
+   "melewati_batas": 124,
    "median_jeda_jam": 11.0,
    "n_jeda": 35,
    "topik_teratas": [
@@ -155,10 +155,10 @@
    "provinsi": [
     "12"
    ],
-   "kasus": 469,
-   "perlu": 156,
+   "kasus": 470,
+   "perlu": 157,
    "perlu_tanggap": 31,
-   "persen_tanggap": 19.9,
+   "persen_tanggap": 19.7,
    "tanggap": 271,
    "jalur_khusus": 22,
    "melewati_batas": 90,
@@ -300,13 +300,13 @@
    "provinsi": [
     "34"
    ],
-   "kasus": 174,
-   "perlu": 82,
+   "kasus": 173,
+   "perlu": 81,
    "perlu_tanggap": 14,
-   "persen_tanggap": 17.1,
+   "persen_tanggap": 17.3,
    "tanggap": 94,
    "jalur_khusus": 4,
-   "melewati_batas": 61,
+   "melewati_batas": 60,
    "median_jeda_jam": 18.5,
    "n_jeda": 14,
    "topik_teratas": [
@@ -316,7 +316,7 @@
     ],
     [
      "jalanan",
-     38
+     37
     ],
     [
      "lalulintas",
@@ -619,7 +619,7 @@
    "provinsi": [
     "62"
    ],
-   "kasus": 143,
+   "kasus": 142,
    "perlu": 40,
    "perlu_tanggap": 2,
    "persen_tanggap": 5.0,
@@ -635,7 +635,7 @@
     ],
     [
      "darurat",
-     43
+     42
     ],
     [
      "jalanan",
@@ -1683,28 +1683,6 @@
    "penanggung_jawab": "Kasat Binmas Polresta Balikpapan bersama pemerintah daerah"
   },
   {
-   "kode_kab": "3404",
-   "kabkota": "Kabupaten Sleman",
-   "kode_prov": "34",
-   "provinsi": "DI Yogyakarta",
-   "polda": "Polda DI Yogyakarta",
-   "polres": "Polresta Sleman",
-   "topik": "jalanan",
-   "nama": "Kejahatan jalanan",
-   "kejadian": 6,
-   "kasus": 14,
-   "tanggal": [
-    "2026-11-14",
-    "2026-11-19",
-    "2026-11-26",
-    "2026-12-01",
-    "2026-12-04",
-    "2026-12-10"
-   ],
-   "kejadian_ditanggapi": 4,
-   "penanggung_jawab": "Kasat Binmas Polresta Sleman bersama pemerintah daerah"
-  },
-  {
    "kode_kab": "3172",
    "kabkota": "Kota Jakarta Timur",
    "kode_prov": "31",
@@ -2446,6 +2424,27 @@
    ],
    "kejadian_ditanggapi": 4,
    "penanggung_jawab": "Kasat Binmas Polresta Kendari bersama pemerintah daerah"
+  },
+  {
+   "kode_kab": "2171",
+   "kabkota": "Kota Batam",
+   "kode_prov": "21",
+   "provinsi": "Kepulauan Riau",
+   "polda": "Polda Kepulauan Riau",
+   "polres": "Polresta Barelang",
+   "topik": "jalanan",
+   "nama": "Kejahatan jalanan",
+   "kejadian": 5,
+   "kasus": 17,
+   "tanggal": [
+    "2026-11-18",
+    "2026-11-30",
+    "2026-12-03",
+    "2026-12-06",
+    "2026-12-11"
+   ],
+   "kejadian_ditanggapi": 5,
+   "penanggung_jawab": "Kasat Binmas Polresta Barelang bersama pemerintah daerah"
   }
  ],
  "aturan_rawan": {
