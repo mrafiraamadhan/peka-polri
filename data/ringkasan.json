@@ -1,5 +1,5 @@
 {
- "diperbarui_utc": "2026-12-13T18:32:32Z",
+ "diperbarui_utc": "2026-12-13T19:24:15Z",
  "versi_aturan": "2026-10-31",
  "jalur_khusus_jenis": {
   "anggota": 19,
@@ -11,10 +11,10 @@
   "DARURAT": 3,
   "JALUR KHUSUS": 34,
   "TINDAK": 70,
-  "PANTAU": 215,
-  "TERCATAT": 1054
+  "PANTAU": 216,
+  "TERCATAT": 1051
  },
- "kasus_aktif": 1376,
+ "kasus_aktif": 1374,
  "topik": {
   "anggota": {
    "nama": "Perilaku anggota",
@@ -34,7 +34,7 @@
   },
   "jalanan": {
    "nama": "Kejahatan jalanan",
-   "kasus": 258
+   "kasus": 256
   },
   "konflik": {
    "nama": "Konflik dan kerumunan",
@@ -154,7 +154,7 @@
    "JALUR KHUSUS": 1,
    "TINDAK": 1,
    "PANTAU": 5,
-   "TERCATAT": 22
+   "TERCATAT": 21
   },
   "63": {
    "nama": "Kalimantan Selatan",
@@ -185,7 +185,7 @@
    "polda": "Polda Lampung",
    "TINDAK": 1,
    "PANTAU": 6,
-   "TERCATAT": 10
+   "TERCATAT": 9
   },
   "16": {
    "nama": "Sumatera Selatan",
@@ -206,13 +206,13 @@
    "polda": "Polda Metro Jaya",
    "TINDAK": 3,
    "PANTAU": 6,
-   "TERCATAT": 31
+   "TERCATAT": 32
   },
   "74": {
    "nama": "Sulawesi Tenggara",
    "polda": "Polda Sulawesi Tenggara",
    "TINDAK": 1,
-   "PANTAU": 1,
+   "PANTAU": 2,
    "TERCATAT": 6
   },
   "34": {
@@ -318,40 +318,40 @@
  },
  "langkah": {
   "dengar": {
-   "artikel": 864,
+   "artikel": 863,
    "sumber": 4
   },
   "pilah": {
-   "relevan": 14,
+   "relevan": 12,
    "sudah_ada": 846,
    "hoaks": 0,
-   "tidak_relevan": 1,
+   "tidak_relevan": 2,
    "bukan_kejadian": 2,
    "luar_negeri": 1,
-   "kasus_baru": 5,
-   "digabung": 9
+   "kasus_baru": 2,
+   "digabung": 10
   },
   "timbang": {
    "DARURAT": 3,
    "JALUR KHUSUS": 34,
    "TINDAK": 70,
-   "PANTAU": 215,
-   "TERCATAT": 1054
+   "PANTAU": 216,
+   "TERCATAT": 1051
   },
   "teruskan": {
    "polda": 34,
-   "kasus": 322
+   "kasus": 323
   },
   "kabarkan": {
-   "tanggapan_terlihat": 577,
-   "kasus": 1376,
-   "tanggapan_sejak_berita_pertama": 458,
-   "median_jeda_jam": 17.5,
-   "n_jeda": 119,
-   "melewati_batas": 175
+   "tanggapan_terlihat": 575,
+   "kasus": 1374,
+   "tanggapan_sejak_berita_pertama": 457,
+   "median_jeda_jam": 17.0,
+   "n_jeda": 118,
+   "melewati_batas": 176
   },
   "arsipkan": {
-   "baris": 19689,
+   "baris": 19691,
    "dikoreksi": 77,
    "bulan": 3,
    "hari_riwayat": 28
@@ -393,11 +393,11 @@
  ],
  "lonjakan_nasional": [
   {
-   "topik": "lalulintas",
-   "nama": "Lalu lintas",
+   "topik": "perempuan_anak",
+   "nama": "Kekerasan terhadap perempuan dan anak",
    "kemarin": 0,
-   "rata28": 0.0,
-   "rasio": null,
+   "rata28": 1.4,
+   "rasio": 0.0,
    "lonjakan": false
   }
  ],
