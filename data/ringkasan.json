@@ -1,24 +1,24 @@
 {
- "diperbarui_utc": "2026-12-14T19:01:13Z",
+ "diperbarui_utc": "2026-12-14T19:54:05Z",
  "versi_aturan": "2026-10-31",
  "jalur_khusus_jenis": {
-  "anggota": 32,
+  "anggota": 33,
   "perkara": 13
  },
- "anggota_sudah_ditangani": 16,
+ "anggota_sudah_ditangani": 17,
  "jendela_jam": 72,
  "status": {
-  "DARURAT": 2,
-  "JALUR KHUSUS": 45,
+  "DARURAT": 1,
+  "JALUR KHUSUS": 46,
   "TINDAK": 88,
   "PANTAU": 296,
-  "TERCATAT": 1055
+  "TERCATAT": 1056
  },
- "kasus_aktif": 1486,
+ "kasus_aktif": 1487,
  "topik": {
   "anggota": {
    "nama": "Perilaku anggota",
-   "kasus": 49
+   "kasus": 51
   },
   "perempuan_anak": {
    "nama": "Kekerasan terhadap perempuan dan anak",
@@ -38,7 +38,7 @@
   },
   "konflik": {
    "nama": "Konflik dan kerumunan",
-   "kasus": 149
+   "kasus": 148
   },
   "lalulintas": {
    "nama": "Lalu lintas",
@@ -54,14 +54,6 @@
   }
  },
  "provinsi": {
-  "14": {
-   "nama": "Riau",
-   "polda": "Polda Riau",
-   "DARURAT": 1,
-   "TINDAK": 1,
-   "PANTAU": 5,
-   "TERCATAT": 20
-  },
   "52": {
    "nama": "Nusa Tenggara Barat",
    "polda": "Polda Nusa Tenggara Barat",
@@ -95,7 +87,7 @@
   "64": {
    "nama": "Kalimantan Timur",
    "polda": "Polda Kalimantan Timur",
-   "JALUR KHUSUS": 5,
+   "JALUR KHUSUS": 6,
    "TINDAK": 4,
    "PANTAU": 14,
    "TERCATAT": 50
@@ -113,7 +105,7 @@
    "polda": "Polda Banten",
    "JALUR KHUSUS": 1,
    "TINDAK": 3,
-   "PANTAU": 11,
+   "PANTAU": 10,
    "TERCATAT": 28
   },
   "31": {
@@ -122,7 +114,7 @@
    "JALUR KHUSUS": 2,
    "TINDAK": 1,
    "PANTAU": 5,
-   "TERCATAT": 40
+   "TERCATAT": 39
   },
   "73": {
    "nama": "Sulawesi Selatan",
@@ -187,6 +179,13 @@
    "TINDAK": 2,
    "PANTAU": 3,
    "TERCATAT": 12
+  },
+  "14": {
+   "nama": "Riau",
+   "polda": "Polda Riau",
+   "TINDAK": 1,
+   "PANTAU": 5,
+   "TERCATAT": 21
   },
   "97": {
    "nama": "Papua Pegunungan",
@@ -324,40 +323,40 @@
  },
  "langkah": {
   "dengar": {
-   "artikel": 674,
+   "artikel": 877,
    "sumber": 3
   },
   "pilah": {
-   "relevan": 19,
-   "sudah_ada": 650,
-   "hoaks": 0,
-   "tidak_relevan": 1,
-   "bukan_kejadian": 3,
-   "luar_negeri": 1,
-   "kasus_baru": 8,
-   "digabung": 11
+   "relevan": 7,
+   "sudah_ada": 856,
+   "hoaks": 3,
+   "tidak_relevan": 4,
+   "bukan_kejadian": 7,
+   "luar_negeri": 0,
+   "kasus_baru": 3,
+   "digabung": 4
   },
   "timbang": {
-   "DARURAT": 2,
-   "JALUR KHUSUS": 45,
+   "DARURAT": 1,
+   "JALUR KHUSUS": 46,
    "TINDAK": 88,
    "PANTAU": 296,
-   "TERCATAT": 1055
+   "TERCATAT": 1056
   },
   "teruskan": {
    "polda": 36,
    "kasus": 431
   },
   "kabarkan": {
-   "tanggapan_terlihat": 604,
-   "kasus": 1486,
-   "tanggapan_sejak_berita_pertama": 492,
+   "tanggapan_terlihat": 605,
+   "kasus": 1487,
+   "tanggapan_sejak_berita_pertama": 493,
    "median_jeda_jam": 16.5,
    "n_jeda": 112,
-   "melewati_batas": 189
+   "melewati_batas": 188
   },
   "arsipkan": {
-   "baris": 20226,
+   "baris": 20229,
    "dikoreksi": 77,
    "bulan": 3,
    "hari_riwayat": 28
@@ -369,8 +368,8 @@
    "prov": "Tanpa lokasi",
    "topik": "narkoba",
    "nama": "Narkoba",
-   "hari_ini": 69,
-   "rata": 29.64
+   "hari_ini": 70,
+   "rata": 29.71
   },
   {
    "kode_prov": null,
@@ -417,7 +416,7 @@
    "prov": "Tanpa lokasi",
    "topik": "anggota",
    "nama": "Perilaku anggota",
-   "hari_ini": 15,
+   "hari_ini": 16,
    "rata": 7.18
   },
   {
@@ -429,17 +428,39 @@
    "rata": 0.89
   }
  ],
- "lonjakan_nasional": [
-  {
-   "topik": "konflik",
-   "nama": "Konflik dan kerumunan",
-   "kemarin": 0,
-   "rata28": 3.6,
-   "rasio": 0.0,
-   "lonjakan": false
-  }
- ],
+ "lonjakan_nasional": [],
  "hari_riwayat": 28,
  "gempa_darurat": [],
- "hoaks_terbaru": []
+ "hoaks_terbaru": [
+  {
+   "judul": "[SALAH] Video “Prabowo Kunjungi Jokowi dan Gibran di Solo”",
+   "url": "https://turnbackhoax.id/articles/37709-salah-video-prabowo-kunjungi-jokowi-dan-gibran-di-solo",
+   "terbit": null
+  },
+  {
+   "judul": "[SALAH] MUI Cabut Label Halal Semua Restoran Cepat Saji Asal Amerika Serikat di Indonesia",
+   "url": "https://turnbackhoax.id/articles/37705-salah-mui-cabut-label-halal-semua-restoran-cepat-saji-asal-amerika-serikat-di-indonesia",
+   "terbit": null
+  },
+  {
+   "judul": "[SALAH] Polisi Temukan Bunker Harta Milik Jokowi",
+   "url": "https://turnbackhoax.id/articles/37704-salah-polisi-temukan-bunker-harta-milik-jokowi",
+   "terbit": null
+  },
+  {
+   "judul": "[PENIPUAN] Pendaftaran Bantuan Hari Raya Natal 2026 dari Bimas Kristen",
+   "url": "https://turnbackhoax.id/articles/37703-penipuan-pendaftaran-bantuan-hari-raya-natal-2026-dari-bimas-kristen",
+   "terbit": null
+  },
+  {
+   "judul": "[SALAH] Cloud Seeding Menghasilkan Hujan Asam Berbahaya",
+   "url": "https://turnbackhoax.id/articles/37700-salah-cloud-seeding-menghasilkan-hujan-asam-berbahaya",
+   "terbit": null
+  },
+  {
+   "judul": "[SALAH] Prabowo Mengatakan Hati-Hati Pergerakan Partai Solidaritas Indonesia (PSI)",
+   "url": "https://turnbackhoax.id/articles/37697-salah-prabowo-mengatakan-hati-hati-pergerakan-partai-solidaritas-indonesia-psi",
+   "terbit": null
+  }
+ ]
 }
