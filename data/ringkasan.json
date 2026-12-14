@@ -1,24 +1,24 @@
 {
- "diperbarui_utc": "2026-12-14T09:27:23Z",
+ "diperbarui_utc": "2026-12-14T10:25:01Z",
  "versi_aturan": "2026-10-31",
  "jalur_khusus_jenis": {
-  "anggota": 21,
-  "perkara": 12
+  "anggota": 24,
+  "perkara": 13
  },
  "anggota_sudah_ditangani": 11,
  "jendela_jam": 72,
  "status": {
   "DARURAT": 2,
-  "JALUR KHUSUS": 33,
-  "TINDAK": 78,
-  "PANTAU": 229,
-  "TERCATAT": 1013
+  "JALUR KHUSUS": 37,
+  "TINDAK": 79,
+  "PANTAU": 235,
+  "TERCATAT": 1033
  },
- "kasus_aktif": 1355,
+ "kasus_aktif": 1386,
  "topik": {
   "anggota": {
    "nama": "Perilaku anggota",
-   "kasus": 33
+   "kasus": 36
   },
   "perempuan_anak": {
    "nama": "Kekerasan terhadap perempuan dan anak",
@@ -26,23 +26,23 @@
   },
   "narkoba": {
    "nama": "Narkoba",
-   "kasus": 332
+   "kasus": 343
   },
   "penipuan": {
    "nama": "Penipuan dan kejahatan daring",
-   "kasus": 102
+   "kasus": 107
   },
   "jalanan": {
    "nama": "Kejahatan jalanan",
-   "kasus": 235
+   "kasus": 237
   },
   "konflik": {
    "nama": "Konflik dan kerumunan",
-   "kasus": 138
+   "kasus": 140
   },
   "lalulintas": {
    "nama": "Lalu lintas",
-   "kasus": 87
+   "kasus": 89
   },
   "layanan": {
    "nama": "Layanan kepolisian",
@@ -50,7 +50,7 @@
   },
   "darurat": {
    "nama": "Bencana dan keadaan darurat",
-   "kasus": 330
+   "kasus": 336
   }
  },
  "provinsi": {
@@ -60,14 +60,14 @@
    "DARURAT": 1,
    "TINDAK": 6,
    "PANTAU": 13,
-   "TERCATAT": 20
+   "TERCATAT": 21
   },
   "32": {
    "nama": "Jawa Barat",
    "polda": "Polda Jawa Barat",
    "DARURAT": 1,
    "JALUR KHUSUS": 1,
-   "TINDAK": 13,
+   "TINDAK": 14,
    "PANTAU": 10,
    "TERCATAT": 63
   },
@@ -76,23 +76,23 @@
    "polda": "Polda Sumatera Barat",
    "JALUR KHUSUS": 2,
    "PANTAU": 5,
-   "TERCATAT": 20
+   "TERCATAT": 19
   },
   "12": {
    "nama": "Sumatera Utara",
    "polda": "Polda Sumatera Utara",
    "JALUR KHUSUS": 4,
-   "TINDAK": 6,
-   "PANTAU": 15,
-   "TERCATAT": 40
+   "TINDAK": 7,
+   "PANTAU": 14,
+   "TERCATAT": 39
   },
   "64": {
    "nama": "Kalimantan Timur",
    "polda": "Polda Kalimantan Timur",
    "JALUR KHUSUS": 4,
    "TINDAK": 3,
-   "PANTAU": 11,
-   "TERCATAT": 33
+   "PANTAU": 14,
+   "TERCATAT": 40
   },
   "36": {
    "nama": "Banten",
@@ -100,7 +100,7 @@
    "JALUR KHUSUS": 1,
    "TINDAK": 4,
    "PANTAU": 10,
-   "TERCATAT": 23
+   "TERCATAT": 25
   },
   "14": {
    "nama": "Riau",
@@ -148,7 +148,23 @@
    "JALUR KHUSUS": 1,
    "TINDAK": 18,
    "PANTAU": 27,
-   "TERCATAT": 71
+   "TERCATAT": 72
+  },
+  "31": {
+   "nama": "DKI Jakarta",
+   "polda": "Polda Metro Jaya",
+   "JALUR KHUSUS": 1,
+   "TINDAK": 2,
+   "PANTAU": 22,
+   "TERCATAT": 21
+  },
+  "21": {
+   "nama": "Kepulauan Riau",
+   "polda": "Polda Kepulauan Riau",
+   "JALUR KHUSUS": 1,
+   "TINDAK": 3,
+   "PANTAU": 3,
+   "TERCATAT": 9
   },
   "18": {
    "nama": "Lampung",
@@ -167,22 +183,8 @@
    "nama": "Sulawesi Tengah",
    "polda": "Polda Sulawesi Tengah",
    "TINDAK": 1,
-   "PANTAU": 6,
-   "TERCATAT": 12
-  },
-  "21": {
-   "nama": "Kepulauan Riau",
-   "polda": "Polda Kepulauan Riau",
-   "TINDAK": 3,
-   "PANTAU": 3,
-   "TERCATAT": 8
-  },
-  "31": {
-   "nama": "DKI Jakarta",
-   "polda": "Polda Metro Jaya",
-   "TINDAK": 3,
-   "PANTAU": 22,
-   "TERCATAT": 20
+   "PANTAU": 5,
+   "TERCATAT": 11
   },
   "51": {
    "nama": "Bali",
@@ -209,8 +211,8 @@
    "nama": "DI Yogyakarta",
    "polda": "Polda DI Yogyakarta",
    "TINDAK": 2,
-   "PANTAU": 4,
-   "TERCATAT": 12
+   "PANTAU": 7,
+   "TERCATAT": 13
   },
   "97": {
    "nama": "Papua Pegunungan",
@@ -241,13 +243,13 @@
   "94": {
    "nama": "Papua",
    "polda": "Polda Papua",
-   "PANTAU": 23,
-   "TERCATAT": 13
+   "PANTAU": 24,
+   "TERCATAT": 12
   },
   "61": {
    "nama": "Kalimantan Barat",
    "polda": "Polda Kalimantan Barat",
-   "PANTAU": 5,
+   "PANTAU": 4,
    "TERCATAT": 13
   },
   "19": {
@@ -260,7 +262,7 @@
    "nama": "Nusa Tenggara Barat",
    "polda": "Polda Nusa Tenggara Barat",
    "PANTAU": 2,
-   "TERCATAT": 13
+   "TERCATAT": 12
   },
   "65": {
    "nama": "Kalimantan Utara",
@@ -272,7 +274,7 @@
    "nama": "Maluku",
    "polda": "Polda Maluku",
    "PANTAU": 2,
-   "TERCATAT": 2
+   "TERCATAT": 3
   },
   "76": {
    "nama": "Sulawesi Barat",
@@ -292,15 +294,16 @@
    "PANTAU": 1,
    "TERCATAT": 2
   },
+  "75": {
+   "nama": "Gorontalo",
+   "polda": "Polda Gorontalo",
+   "PANTAU": 1,
+   "TERCATAT": 4
+  },
   "91": {
    "nama": "Papua Barat",
    "polda": "Polda Papua Barat",
    "TERCATAT": 2
-  },
-  "75": {
-   "nama": "Gorontalo",
-   "polda": "Polda Gorontalo",
-   "TERCATAT": 4
   },
   "82": {
    "nama": "Maluku Utara",
@@ -315,54 +318,46 @@
  },
  "langkah": {
   "dengar": {
-   "artikel": 0,
+   "artikel": 857,
    "sumber": 2
   },
   "pilah": {
-   "relevan": 0,
-   "sudah_ada": 0,
+   "relevan": 133,
+   "sudah_ada": 657,
    "hoaks": 0,
-   "tidak_relevan": 0,
-   "bukan_kejadian": 0,
-   "luar_negeri": 0,
-   "kasus_baru": 0,
-   "digabung": 0
+   "tidak_relevan": 10,
+   "bukan_kejadian": 54,
+   "luar_negeri": 3,
+   "kasus_baru": 54,
+   "digabung": 79
   },
   "timbang": {
    "DARURAT": 2,
-   "JALUR KHUSUS": 33,
-   "TINDAK": 78,
-   "PANTAU": 229,
-   "TERCATAT": 1013
+   "JALUR KHUSUS": 37,
+   "TINDAK": 79,
+   "PANTAU": 235,
+   "TERCATAT": 1033
   },
   "teruskan": {
-   "polda": 34,
-   "kasus": 342
+   "polda": 35,
+   "kasus": 353
   },
   "kabarkan": {
-   "tanggapan_terlihat": 545,
-   "kasus": 1355,
-   "tanggapan_sejak_berita_pertama": 438,
-   "median_jeda_jam": 19.3,
-   "n_jeda": 107,
-   "melewati_batas": 173
+   "tanggapan_terlihat": 558,
+   "kasus": 1386,
+   "tanggapan_sejak_berita_pertama": 449,
+   "median_jeda_jam": 17.5,
+   "n_jeda": 109,
+   "melewati_batas": 178
   },
   "arsipkan": {
-   "baris": 19927,
+   "baris": 19981,
    "dikoreksi": 77,
    "bulan": 3,
    "hari_riwayat": 28
   }
  },
  "lonjakan_wilayah": [
-  {
-   "kode_prov": "31",
-   "prov": "DKI Jakarta",
-   "topik": "darurat",
-   "nama": "Bencana dan keadaan darurat",
-   "hari_ini": 11,
-   "rata": 4.25
-  },
   {
    "kode_prov": null,
    "prov": "Tanpa lokasi",
@@ -372,11 +367,19 @@
    "rata": 8.04
   },
   {
+   "kode_prov": "31",
+   "prov": "DKI Jakarta",
+   "topik": "darurat",
+   "nama": "Bencana dan keadaan darurat",
+   "hari_ini": 10,
+   "rata": 4.25
+  },
+  {
    "kode_prov": "64",
    "prov": "Kalimantan Timur",
    "topik": "narkoba",
    "nama": "Narkoba",
-   "hari_ini": 7,
+   "hari_ini": 16,
    "rata": 2.18
   },
   {
@@ -384,43 +387,20 @@
    "prov": "Jawa Barat",
    "topik": "lalulintas",
    "nama": "Lalu lintas",
-   "hari_ini": 5,
+   "hari_ini": 7,
    "rata": 2.32
+  },
+  {
+   "kode_prov": "35",
+   "prov": "Jawa Timur",
+   "topik": "penipuan",
+   "nama": "Penipuan dan kejahatan daring",
+   "hari_ini": 5,
+   "rata": 1.39
   }
  ],
  "lonjakan_nasional": [],
  "hari_riwayat": 28,
  "gempa_darurat": [],
- "hoaks_terbaru": [
-  {
-   "judul": "[SALAH] MUI Cabut Label Halal Semua Restoran Cepat Saji Asal Amerika Serikat di Indonesia",
-   "url": "https://turnbackhoax.id/articles/37705-salah-mui-cabut-label-halal-semua-restoran-cepat-saji-asal-amerika-serikat-di-indonesia",
-   "terbit": null
-  },
-  {
-   "judul": "[SALAH] Polisi Temukan Bunker Harta Milik Jokowi",
-   "url": "https://turnbackhoax.id/articles/37704-salah-polisi-temukan-bunker-harta-milik-jokowi",
-   "terbit": null
-  },
-  {
-   "judul": "[PENIPUAN] Pendaftaran Bantuan Hari Raya Natal 2026 dari Bimas Kristen",
-   "url": "https://turnbackhoax.id/articles/37703-penipuan-pendaftaran-bantuan-hari-raya-natal-2026-dari-bimas-kristen",
-   "terbit": null
-  },
-  {
-   "judul": "[SALAH] Cloud Seeding Menghasilkan Hujan Asam Berbahaya",
-   "url": "https://turnbackhoax.id/articles/37700-salah-cloud-seeding-menghasilkan-hujan-asam-berbahaya",
-   "terbit": null
-  },
-  {
-   "judul": "[SALAH] Prabowo Mengatakan Hati-Hati Pergerakan Partai Solidaritas Indonesia (PSI)",
-   "url": "https://turnbackhoax.id/articles/37697-salah-prabowo-mengatakan-hati-hati-pergerakan-partai-solidaritas-indonesia-psi",
-   "terbit": null
-  },
-  {
-   "judul": "[SALAH] \"Orang Papua Membakar Semua Toko Orang Pendatang\"",
-   "url": "https://turnbackhoax.id/articles/37696-salah-orang-papua-membakar-semua-toko-orang-pendatang",
-   "terbit": null
-  }
- ]
+ "hoaks_terbaru": []
 }
