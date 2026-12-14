@@ -1,9 +1,9 @@
 {
- "diperbarui_utc": "2026-12-14T04:58:02Z",
+ "diperbarui_utc": "2026-12-14T05:01:57Z",
  "jendela_hari": 30,
  "hari_riwayat": 28,
  "arsip_sejak_utc": "2026-10-27T13:00:00Z",
- "kasus_tanpa_polda": 5176,
+ "kasus_tanpa_polda": 5178,
  "polda": [
   {
    "polda": "Polda Jawa Timur",
@@ -68,13 +68,13 @@
    "provinsi": [
     "32"
    ],
-   "kasus": 625,
-   "perlu": 232,
+   "kasus": 624,
+   "perlu": 231,
    "perlu_tanggap": 49,
-   "persen_tanggap": 21.1,
+   "persen_tanggap": 21.2,
    "tanggap": 307,
    "jalur_khusus": 11,
-   "melewati_batas": 137,
+   "melewati_batas": 136,
    "median_jeda_jam": 18.2,
    "n_jeda": 49,
    "topik_teratas": [
@@ -84,7 +84,7 @@
     ],
     [
      "jalanan",
-     171
+     170
     ],
     [
      "narkoba",
@@ -209,6 +209,35 @@
    ]
   },
   {
+   "polda": "Polda Banten",
+   "provinsi": [
+    "36"
+   ],
+   "kasus": 269,
+   "perlu": 85,
+   "perlu_tanggap": 14,
+   "persen_tanggap": 16.5,
+   "tanggap": 112,
+   "jalur_khusus": 3,
+   "melewati_batas": 60,
+   "median_jeda_jam": 9.1,
+   "n_jeda": 14,
+   "topik_teratas": [
+    [
+     "darurat",
+     145
+    ],
+    [
+     "jalanan",
+     37
+    ],
+    [
+     "narkoba",
+     28
+    ]
+   ]
+  },
+  {
    "polda": "Polda Sumatera Selatan",
    "provinsi": [
     "16"
@@ -234,35 +263,6 @@
     [
      "darurat",
      38
-    ]
-   ]
-  },
-  {
-   "polda": "Polda Banten",
-   "provinsi": [
-    "36"
-   ],
-   "kasus": 268,
-   "perlu": 84,
-   "perlu_tanggap": 14,
-   "persen_tanggap": 16.7,
-   "tanggap": 112,
-   "jalur_khusus": 3,
-   "melewati_batas": 60,
-   "median_jeda_jam": 9.1,
-   "n_jeda": 14,
-   "topik_teratas": [
-    [
-     "darurat",
-     145
-    ],
-    [
-     "jalanan",
-     37
-    ],
-    [
-     "narkoba",
-     28
     ]
    ]
   },
@@ -1182,30 +1182,6 @@
    "penanggung_jawab": "Kasat Binmas Polrestabes Medan bersama pemerintah daerah"
   },
   {
-   "kode_kab": "3271",
-   "kabkota": "Kota Bogor",
-   "kode_prov": "32",
-   "provinsi": "Jawa Barat",
-   "polda": "Polda Jawa Barat",
-   "polres": "Polresta Bogor Kota",
-   "topik": "jalanan",
-   "nama": "Kejahatan jalanan",
-   "kejadian": 8,
-   "kasus": 16,
-   "tanggal": [
-    "2026-11-14",
-    "2026-11-17",
-    "2026-11-21",
-    "2026-11-26",
-    "2026-12-01",
-    "2026-12-05",
-    "2026-12-09",
-    "2026-12-12"
-   ],
-   "kejadian_ditanggapi": 6,
-   "penanggung_jawab": "Kasat Binmas Polresta Bogor Kota bersama pemerintah daerah"
-  },
-  {
    "kode_kab": "3171",
    "kabkota": "Kota Jakarta Selatan",
    "kode_prov": "31",
@@ -1365,6 +1341,29 @@
    ],
    "kejadian_ditanggapi": 3,
    "penanggung_jawab": "Kasat Binmas Polrestabes Palembang bersama pemerintah daerah"
+  },
+  {
+   "kode_kab": "3271",
+   "kabkota": "Kota Bogor",
+   "kode_prov": "32",
+   "provinsi": "Jawa Barat",
+   "polda": "Polda Jawa Barat",
+   "polres": "Polresta Bogor Kota",
+   "topik": "jalanan",
+   "nama": "Kejahatan jalanan",
+   "kejadian": 7,
+   "kasus": 15,
+   "tanggal": [
+    "2026-11-17",
+    "2026-11-21",
+    "2026-11-26",
+    "2026-12-01",
+    "2026-12-05",
+    "2026-12-09",
+    "2026-12-12"
+   ],
+   "kejadian_ditanggapi": 6,
+   "penanggung_jawab": "Kasat Binmas Polresta Bogor Kota bersama pemerintah daerah"
   },
   {
    "kode_kab": "3672",

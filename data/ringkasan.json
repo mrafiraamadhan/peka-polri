@@ -1,20 +1,20 @@
 {
- "diperbarui_utc": "2026-12-14T04:58:02Z",
+ "diperbarui_utc": "2026-12-14T05:01:57Z",
  "versi_aturan": "2026-10-31",
  "jalur_khusus_jenis": {
   "anggota": 19,
-  "perkara": 13
+  "perkara": 14
  },
  "anggota_sudah_ditangani": 11,
  "jendela_jam": 72,
  "status": {
   "DARURAT": 1,
-  "JALUR KHUSUS": 32,
-  "TINDAK": 79,
+  "JALUR KHUSUS": 33,
+  "TINDAK": 80,
   "PANTAU": 228,
-  "TERCATAT": 1039
+  "TERCATAT": 1038
  },
- "kasus_aktif": 1379,
+ "kasus_aktif": 1380,
  "topik": {
   "anggota": {
    "nama": "Perilaku anggota",
@@ -22,11 +22,11 @@
   },
   "perempuan_anak": {
    "nama": "Kekerasan terhadap perempuan dan anak",
-   "kasus": 97
+   "kasus": 98
   },
   "narkoba": {
    "nama": "Narkoba",
-   "kasus": 328
+   "kasus": 326
   },
   "penipuan": {
    "nama": "Penipuan dan kejahatan daring",
@@ -34,7 +34,7 @@
   },
   "jalanan": {
    "nama": "Kejahatan jalanan",
-   "kasus": 246
+   "kasus": 247
   },
   "konflik": {
    "nama": "Konflik dan kerumunan",
@@ -50,7 +50,7 @@
   },
   "darurat": {
    "nama": "Bencana dan keadaan darurat",
-   "kasus": 327
+   "kasus": 328
   }
  },
  "provinsi": {
@@ -97,7 +97,7 @@
    "nama": "Banten",
    "polda": "Polda Banten",
    "JALUR KHUSUS": 1,
-   "TINDAK": 3,
+   "TINDAK": 4,
    "PANTAU": 12,
    "TERCATAT": 26
   },
@@ -114,7 +114,7 @@
    "JALUR KHUSUS": 1,
    "TINDAK": 18,
    "PANTAU": 28,
-   "TERCATAT": 74
+   "TERCATAT": 73
   },
   "51": {
    "nama": "Bali",
@@ -317,40 +317,40 @@
  },
  "langkah": {
   "dengar": {
-   "artikel": 864,
+   "artikel": 863,
    "sumber": 3
   },
   "pilah": {
-   "relevan": 55,
-   "sudah_ada": 778,
+   "relevan": 9,
+   "sudah_ada": 849,
    "hoaks": 0,
-   "tidak_relevan": 3,
-   "bukan_kejadian": 27,
-   "luar_negeri": 1,
-   "kasus_baru": 23,
-   "digabung": 32
+   "tidak_relevan": 1,
+   "bukan_kejadian": 4,
+   "luar_negeri": 0,
+   "kasus_baru": 3,
+   "digabung": 6
   },
   "timbang": {
    "DARURAT": 1,
-   "JALUR KHUSUS": 32,
-   "TINDAK": 79,
+   "JALUR KHUSUS": 33,
+   "TINDAK": 80,
    "PANTAU": 228,
-   "TERCATAT": 1039
+   "TERCATAT": 1038
   },
   "teruskan": {
    "polda": 33,
-   "kasus": 340
+   "kasus": 342
   },
   "kabarkan": {
-   "tanggapan_terlihat": 565,
-   "kasus": 1379,
-   "tanggapan_sejak_berita_pertama": 451,
+   "tanggapan_terlihat": 564,
+   "kasus": 1380,
+   "tanggapan_sejak_berita_pertama": 450,
    "median_jeda_jam": 17.9,
    "n_jeda": 114,
    "melewati_batas": 181
   },
   "arsipkan": {
-   "baris": 19828,
+   "baris": 19831,
    "dikoreksi": 77,
    "bulan": 3,
    "hari_riwayat": 28
