@@ -1,20 +1,20 @@
 {
- "diperbarui_utc": "2026-12-14T18:09:39Z",
+ "diperbarui_utc": "2026-12-14T19:01:13Z",
  "versi_aturan": "2026-10-31",
  "jalur_khusus_jenis": {
   "anggota": 32,
-  "perkara": 14
+  "perkara": 13
  },
  "anggota_sudah_ditangani": 16,
  "jendela_jam": 72,
  "status": {
   "DARURAT": 2,
-  "JALUR KHUSUS": 46,
-  "TINDAK": 87,
-  "PANTAU": 292,
+  "JALUR KHUSUS": 45,
+  "TINDAK": 88,
+  "PANTAU": 296,
   "TERCATAT": 1055
  },
- "kasus_aktif": 1482,
+ "kasus_aktif": 1486,
  "topik": {
   "anggota": {
    "nama": "Perilaku anggota",
@@ -22,15 +22,15 @@
   },
   "perempuan_anak": {
    "nama": "Kekerasan terhadap perempuan dan anak",
-   "kasus": 94
+   "kasus": 95
   },
   "narkoba": {
    "nama": "Narkoba",
-   "kasus": 370
+   "kasus": 375
   },
   "penipuan": {
    "nama": "Penipuan dan kejahatan daring",
-   "kasus": 110
+   "kasus": 109
   },
   "jalanan": {
    "nama": "Kejahatan jalanan",
@@ -42,7 +42,7 @@
   },
   "lalulintas": {
    "nama": "Lalu lintas",
-   "kasus": 97
+   "kasus": 98
   },
   "layanan": {
    "nama": "Layanan kepolisian",
@@ -50,7 +50,7 @@
   },
   "darurat": {
    "nama": "Bencana dan keadaan darurat",
-   "kasus": 354
+   "kasus": 352
   }
  },
  "provinsi": {
@@ -121,8 +121,8 @@
    "polda": "Polda Metro Jaya",
    "JALUR KHUSUS": 2,
    "TINDAK": 1,
-   "PANTAU": 4,
-   "TERCATAT": 39
+   "PANTAU": 5,
+   "TERCATAT": 40
   },
   "73": {
    "nama": "Sulawesi Selatan",
@@ -154,7 +154,7 @@
    "JALUR KHUSUS": 2,
    "TINDAK": 1,
    "PANTAU": 2,
-   "TERCATAT": 29
+   "TERCATAT": 28
   },
   "18": {
    "nama": "Lampung",
@@ -162,7 +162,7 @@
    "JALUR KHUSUS": 1,
    "TINDAK": 4,
    "PANTAU": 9,
-   "TERCATAT": 10
+   "TERCATAT": 11
   },
   "35": {
    "nama": "Jawa Timur",
@@ -226,7 +226,7 @@
   "74": {
    "nama": "Sulawesi Tenggara",
    "polda": "Polda Sulawesi Tenggara",
-   "TINDAK": 1,
+   "TINDAK": 2,
    "PANTAU": 3,
    "TERCATAT": 6
   },
@@ -324,40 +324,40 @@
  },
  "langkah": {
   "dengar": {
-   "artikel": 872,
+   "artikel": 674,
    "sumber": 3
   },
   "pilah": {
-   "relevan": 25,
-   "sudah_ada": 840,
+   "relevan": 19,
+   "sudah_ada": 650,
    "hoaks": 0,
-   "tidak_relevan": 0,
-   "bukan_kejadian": 6,
+   "tidak_relevan": 1,
+   "bukan_kejadian": 3,
    "luar_negeri": 1,
-   "kasus_baru": 7,
-   "digabung": 18
+   "kasus_baru": 8,
+   "digabung": 11
   },
   "timbang": {
    "DARURAT": 2,
-   "JALUR KHUSUS": 46,
-   "TINDAK": 87,
-   "PANTAU": 292,
+   "JALUR KHUSUS": 45,
+   "TINDAK": 88,
+   "PANTAU": 296,
    "TERCATAT": 1055
   },
   "teruskan": {
    "polda": 36,
-   "kasus": 427
+   "kasus": 431
   },
   "kabarkan": {
-   "tanggapan_terlihat": 602,
-   "kasus": 1482,
-   "tanggapan_sejak_berita_pertama": 490,
+   "tanggapan_terlihat": 604,
+   "kasus": 1486,
+   "tanggapan_sejak_berita_pertama": 492,
    "median_jeda_jam": 16.5,
    "n_jeda": 112,
-   "melewati_batas": 188
+   "melewati_batas": 189
   },
   "arsipkan": {
-   "baris": 20218,
+   "baris": 20226,
    "dikoreksi": 77,
    "bulan": 3,
    "hari_riwayat": 28
@@ -365,19 +365,11 @@
  },
  "lonjakan_wilayah": [
   {
-   "kode_prov": "64",
-   "prov": "Kalimantan Timur",
-   "topik": "narkoba",
-   "nama": "Narkoba",
-   "hari_ini": 26,
-   "rata": 3.21
-  },
-  {
    "kode_prov": null,
    "prov": "Tanpa lokasi",
    "topik": "narkoba",
    "nama": "Narkoba",
-   "hari_ini": 66,
+   "hari_ini": 69,
    "rata": 29.64
   },
   {
@@ -387,6 +379,14 @@
    "nama": "Lalu lintas",
    "hari_ini": 19,
    "rata": 8.14
+  },
+  {
+   "kode_prov": "64",
+   "prov": "Kalimantan Timur",
+   "topik": "narkoba",
+   "nama": "Narkoba",
+   "hari_ini": 25,
+   "rata": 3.21
   },
   {
    "kode_prov": "32",
@@ -418,7 +418,7 @@
    "topik": "anggota",
    "nama": "Perilaku anggota",
    "hari_ini": 15,
-   "rata": 7.11
+   "rata": 7.18
   },
   {
    "kode_prov": "12",
@@ -429,39 +429,17 @@
    "rata": 0.89
   }
  ],
- "lonjakan_nasional": [],
+ "lonjakan_nasional": [
+  {
+   "topik": "konflik",
+   "nama": "Konflik dan kerumunan",
+   "kemarin": 0,
+   "rata28": 3.6,
+   "rasio": 0.0,
+   "lonjakan": false
+  }
+ ],
  "hari_riwayat": 28,
  "gempa_darurat": [],
- "hoaks_terbaru": [
-  {
-   "judul": "[SALAH] Video “Prabowo Kunjungi Jokowi dan Gibran di Solo”",
-   "url": "https://turnbackhoax.id/articles/37709-salah-video-prabowo-kunjungi-jokowi-dan-gibran-di-solo",
-   "terbit": null
-  },
-  {
-   "judul": "[SALAH] MUI Cabut Label Halal Semua Restoran Cepat Saji Asal Amerika Serikat di Indonesia",
-   "url": "https://turnbackhoax.id/articles/37705-salah-mui-cabut-label-halal-semua-restoran-cepat-saji-asal-amerika-serikat-di-indonesia",
-   "terbit": null
-  },
-  {
-   "judul": "[SALAH] Polisi Temukan Bunker Harta Milik Jokowi",
-   "url": "https://turnbackhoax.id/articles/37704-salah-polisi-temukan-bunker-harta-milik-jokowi",
-   "terbit": null
-  },
-  {
-   "judul": "[PENIPUAN] Pendaftaran Bantuan Hari Raya Natal 2026 dari Bimas Kristen",
-   "url": "https://turnbackhoax.id/articles/37703-penipuan-pendaftaran-bantuan-hari-raya-natal-2026-dari-bimas-kristen",
-   "terbit": null
-  },
-  {
-   "judul": "[SALAH] Cloud Seeding Menghasilkan Hujan Asam Berbahaya",
-   "url": "https://turnbackhoax.id/articles/37700-salah-cloud-seeding-menghasilkan-hujan-asam-berbahaya",
-   "terbit": null
-  },
-  {
-   "judul": "[SALAH] Prabowo Mengatakan Hati-Hati Pergerakan Partai Solidaritas Indonesia (PSI)",
-   "url": "https://turnbackhoax.id/articles/37697-salah-prabowo-mengatakan-hati-hati-pergerakan-partai-solidaritas-indonesia-psi",
-   "terbit": null
-  }
- ]
+ "hoaks_terbaru": []
 }
