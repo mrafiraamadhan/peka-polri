@@ -1,5 +1,5 @@
 {
- "diperbarui_utc": "2026-12-14T14:43:24Z",
+ "diperbarui_utc": "2026-12-14T15:35:18Z",
  "versi_aturan": "2026-10-31",
  "jalur_khusus_jenis": {
   "anggota": 31,
@@ -10,11 +10,11 @@
  "status": {
   "DARURAT": 3,
   "JALUR KHUSUS": 44,
-  "TINDAK": 83,
-  "PANTAU": 288,
-  "TERCATAT": 1034
+  "TINDAK": 85,
+  "PANTAU": 291,
+  "TERCATAT": 1049
  },
- "kasus_aktif": 1452,
+ "kasus_aktif": 1472,
  "topik": {
   "anggota": {
    "nama": "Perilaku anggota",
@@ -22,27 +22,27 @@
   },
   "perempuan_anak": {
    "nama": "Kekerasan terhadap perempuan dan anak",
-   "kasus": 97
+   "kasus": 98
   },
   "narkoba": {
    "nama": "Narkoba",
-   "kasus": 363
+   "kasus": 365
   },
   "penipuan": {
    "nama": "Penipuan dan kejahatan daring",
-   "kasus": 105
+   "kasus": 107
   },
   "jalanan": {
    "nama": "Kejahatan jalanan",
-   "kasus": 247
+   "kasus": 252
   },
   "konflik": {
    "nama": "Konflik dan kerumunan",
-   "kasus": 144
+   "kasus": 149
   },
   "lalulintas": {
    "nama": "Lalu lintas",
-   "kasus": 93
+   "kasus": 95
   },
   "layanan": {
    "nama": "Layanan kepolisian",
@@ -50,7 +50,7 @@
   },
   "darurat": {
    "nama": "Bencana dan keadaan darurat",
-   "kasus": 354
+   "kasus": 357
   }
  },
  "provinsi": {
@@ -60,8 +60,8 @@
    "DARURAT": 1,
    "JALUR KHUSUS": 2,
    "TINDAK": 16,
-   "PANTAU": 12,
-   "TERCATAT": 65
+   "PANTAU": 14,
+   "TERCATAT": 66
   },
   "14": {
    "nama": "Riau",
@@ -71,14 +71,12 @@
    "PANTAU": 5,
    "TERCATAT": 20
   },
-  "33": {
-   "nama": "Jawa Tengah",
-   "polda": "Polda Jawa Tengah",
+  "52": {
+   "nama": "Nusa Tenggara Barat",
+   "polda": "Polda Nusa Tenggara Barat",
    "DARURAT": 1,
-   "JALUR KHUSUS": 2,
-   "TINDAK": 8,
-   "PANTAU": 10,
-   "TERCATAT": 22
+   "PANTAU": 2,
+   "TERCATAT": 11
   },
   "13": {
    "nama": "Sumatera Barat",
@@ -91,9 +89,9 @@
    "nama": "Sumatera Utara",
    "polda": "Polda Sumatera Utara",
    "JALUR KHUSUS": 4,
-   "TINDAK": 7,
-   "PANTAU": 11,
-   "TERCATAT": 37
+   "TINDAK": 8,
+   "PANTAU": 12,
+   "TERCATAT": 40
   },
   "64": {
    "nama": "Kalimantan Timur",
@@ -102,6 +100,14 @@
    "TINDAK": 3,
    "PANTAU": 15,
    "TERCATAT": 48
+  },
+  "33": {
+   "nama": "Jawa Tengah",
+   "polda": "Polda Jawa Tengah",
+   "JALUR KHUSUS": 2,
+   "TINDAK": 8,
+   "PANTAU": 10,
+   "TERCATAT": 25
   },
   "36": {
    "nama": "Banten",
@@ -117,7 +123,7 @@
    "JALUR KHUSUS": 2,
    "TINDAK": 1,
    "PANTAU": 4,
-   "TERCATAT": 39
+   "TERCATAT": 40
   },
   "73": {
    "nama": "Sulawesi Selatan",
@@ -157,14 +163,14 @@
    "JALUR KHUSUS": 1,
    "TINDAK": 3,
    "PANTAU": 10,
-   "TERCATAT": 11
+   "TERCATAT": 10
   },
   "35": {
    "nama": "Jawa Timur",
    "polda": "Polda Jawa Timur",
    "JALUR KHUSUS": 1,
-   "TINDAK": 19,
-   "PANTAU": 30,
+   "TINDAK": 20,
+   "PANTAU": 29,
    "TERCATAT": 74
   },
   "34": {
@@ -180,8 +186,8 @@
    "polda": "Polda Kepulauan Riau",
    "JALUR KHUSUS": 1,
    "TINDAK": 2,
-   "PANTAU": 4,
-   "TERCATAT": 11
+   "PANTAU": 3,
+   "TERCATAT": 12
   },
   "97": {
    "nama": "Papua Pegunungan",
@@ -209,7 +215,7 @@
    "polda": "Polda Bali",
    "TINDAK": 1,
    "PANTAU": 8,
-   "TERCATAT": 18
+   "TERCATAT": 22
   },
   "62": {
    "nama": "Kalimantan Tengah",
@@ -248,7 +254,7 @@
   "94": {
    "nama": "Papua",
    "polda": "Polda Papua",
-   "PANTAU": 29,
+   "PANTAU": 31,
    "TERCATAT": 13
   },
   "61": {
@@ -262,12 +268,6 @@
    "polda": "Polda Kepulauan Bangka Belitung",
    "PANTAU": 3,
    "TERCATAT": 7
-  },
-  "52": {
-   "nama": "Nusa Tenggara Barat",
-   "polda": "Polda Nusa Tenggara Barat",
-   "PANTAU": 2,
-   "TERCATAT": 11
   },
   "65": {
    "nama": "Kalimantan Utara",
@@ -325,39 +325,39 @@
  "langkah": {
   "dengar": {
    "artikel": 869,
-   "sumber": 2
+   "sumber": 3
   },
   "pilah": {
-   "relevan": 59,
-   "sudah_ada": 785,
-   "hoaks": 1,
-   "tidak_relevan": 5,
+   "relevan": 55,
+   "sudah_ada": 787,
+   "hoaks": 0,
+   "tidak_relevan": 6,
    "bukan_kejadian": 18,
-   "luar_negeri": 1,
-   "kasus_baru": 31,
-   "digabung": 28
+   "luar_negeri": 3,
+   "kasus_baru": 29,
+   "digabung": 26
   },
   "timbang": {
    "DARURAT": 3,
    "JALUR KHUSUS": 44,
-   "TINDAK": 83,
-   "PANTAU": 288,
-   "TERCATAT": 1034
+   "TINDAK": 85,
+   "PANTAU": 291,
+   "TERCATAT": 1049
   },
   "teruskan": {
    "polda": 36,
-   "kasus": 418
+   "kasus": 423
   },
   "kabarkan": {
-   "tanggapan_terlihat": 586,
-   "kasus": 1452,
-   "tanggapan_sejak_berita_pertama": 476,
+   "tanggapan_terlihat": 595,
+   "kasus": 1472,
+   "tanggapan_sejak_berita_pertama": 485,
    "median_jeda_jam": 16.5,
    "n_jeda": 110,
-   "melewati_batas": 197
+   "melewati_batas": 195
   },
   "arsipkan": {
-   "baris": 20157,
+   "baris": 20186,
    "dikoreksi": 77,
    "bulan": 3,
    "hari_riwayat": 28
@@ -365,27 +365,19 @@
  },
  "lonjakan_wilayah": [
   {
-   "kode_prov": null,
-   "prov": "Tanpa lokasi",
-   "topik": "narkoba",
-   "nama": "Narkoba",
-   "hari_ini": 59,
-   "rata": 28.43
-  },
-  {
-   "kode_prov": null,
-   "prov": "Tanpa lokasi",
-   "topik": "lalulintas",
-   "nama": "Lalu lintas",
-   "hari_ini": 18,
-   "rata": 8.0
+   "kode_prov": "12",
+   "prov": "Sumatera Utara",
+   "topik": "konflik",
+   "nama": "Konflik dan kerumunan",
+   "hari_ini": 6,
+   "rata": 0.61
   },
   {
    "kode_prov": "32",
    "prov": "Jawa Barat",
    "topik": "lalulintas",
    "nama": "Lalu lintas",
-   "hari_ini": 10,
+   "hari_ini": 12,
    "rata": 2.36
   },
   {
@@ -395,6 +387,22 @@
    "nama": "Narkoba",
    "hari_ini": 25,
    "rata": 2.29
+  },
+  {
+   "kode_prov": null,
+   "prov": "Tanpa lokasi",
+   "topik": "narkoba",
+   "nama": "Narkoba",
+   "hari_ini": 60,
+   "rata": 28.43
+  },
+  {
+   "kode_prov": null,
+   "prov": "Tanpa lokasi",
+   "topik": "lalulintas",
+   "nama": "Lalu lintas",
+   "hari_ini": 17,
+   "rata": 8.0
   },
   {
    "kode_prov": "35",
@@ -408,5 +416,36 @@
  "lonjakan_nasional": [],
  "hari_riwayat": 28,
  "gempa_darurat": [],
- "hoaks_terbaru": []
+ "hoaks_terbaru": [
+  {
+   "judul": "[SALAH] Video “Prabowo Kunjungi Jokowi dan Gibran di Solo”",
+   "url": "https://turnbackhoax.id/articles/37709-salah-video-prabowo-kunjungi-jokowi-dan-gibran-di-solo",
+   "terbit": null
+  },
+  {
+   "judul": "[SALAH] MUI Cabut Label Halal Semua Restoran Cepat Saji Asal Amerika Serikat di Indonesia",
+   "url": "https://turnbackhoax.id/articles/37705-salah-mui-cabut-label-halal-semua-restoran-cepat-saji-asal-amerika-serikat-di-indonesia",
+   "terbit": null
+  },
+  {
+   "judul": "[SALAH] Polisi Temukan Bunker Harta Milik Jokowi",
+   "url": "https://turnbackhoax.id/articles/37704-salah-polisi-temukan-bunker-harta-milik-jokowi",
+   "terbit": null
+  },
+  {
+   "judul": "[PENIPUAN] Pendaftaran Bantuan Hari Raya Natal 2026 dari Bimas Kristen",
+   "url": "https://turnbackhoax.id/articles/37703-penipuan-pendaftaran-bantuan-hari-raya-natal-2026-dari-bimas-kristen",
+   "terbit": null
+  },
+  {
+   "judul": "[SALAH] Cloud Seeding Menghasilkan Hujan Asam Berbahaya",
+   "url": "https://turnbackhoax.id/articles/37700-salah-cloud-seeding-menghasilkan-hujan-asam-berbahaya",
+   "terbit": null
+  },
+  {
+   "judul": "[SALAH] Prabowo Mengatakan Hati-Hati Pergerakan Partai Solidaritas Indonesia (PSI)",
+   "url": "https://turnbackhoax.id/articles/37697-salah-prabowo-mengatakan-hati-hati-pergerakan-partai-solidaritas-indonesia-psi",
+   "terbit": null
+  }
+ ]
 }
