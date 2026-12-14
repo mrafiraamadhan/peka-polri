@@ -1,5 +1,5 @@
 {
- "diperbarui_utc": "2026-12-14T22:28:30Z",
+ "diperbarui_utc": "2026-12-14T22:31:23Z",
  "versi_aturan": "2026-10-31",
  "jalur_khusus_jenis": {
   "anggota": 34,
@@ -10,11 +10,11 @@
  "status": {
   "DARURAT": 1,
   "JALUR KHUSUS": 47,
-  "TINDAK": 88,
-  "PANTAU": 302,
+  "TINDAK": 87,
+  "PANTAU": 304,
   "TERCATAT": 1060
  },
- "kasus_aktif": 1498,
+ "kasus_aktif": 1499,
  "topik": {
   "anggota": {
    "nama": "Perilaku anggota",
@@ -26,7 +26,7 @@
   },
   "narkoba": {
    "nama": "Narkoba",
-   "kasus": 381
+   "kasus": 383
   },
   "penipuan": {
    "nama": "Penipuan dan kejahatan daring",
@@ -42,7 +42,7 @@
   },
   "lalulintas": {
    "nama": "Lalu lintas",
-   "kasus": 100
+   "kasus": 99
   },
   "layanan": {
    "nama": "Layanan kepolisian",
@@ -96,7 +96,7 @@
    "nama": "Jawa Tengah",
    "polda": "Polda Jawa Tengah",
    "JALUR KHUSUS": 2,
-   "TINDAK": 8,
+   "TINDAK": 7,
    "PANTAU": 10,
    "TERCATAT": 23
   },
@@ -161,7 +161,7 @@
    "polda": "Polda Jawa Timur",
    "JALUR KHUSUS": 2,
    "TINDAK": 20,
-   "PANTAU": 28,
+   "PANTAU": 29,
    "TERCATAT": 73
   },
   "34": {
@@ -323,40 +323,40 @@
  },
  "langkah": {
   "dengar": {
-   "artikel": 882,
-   "sumber": 4
+   "artikel": 881,
+   "sumber": 3
   },
   "pilah": {
-   "relevan": 28,
-   "sudah_ada": 847,
+   "relevan": 3,
+   "sudah_ada": 876,
    "hoaks": 0,
-   "tidak_relevan": 3,
-   "bukan_kejadian": 4,
+   "tidak_relevan": 1,
+   "bukan_kejadian": 1,
    "luar_negeri": 0,
-   "kasus_baru": 10,
-   "digabung": 18
+   "kasus_baru": 2,
+   "digabung": 1
   },
   "timbang": {
    "DARURAT": 1,
    "JALUR KHUSUS": 47,
-   "TINDAK": 88,
-   "PANTAU": 302,
+   "TINDAK": 87,
+   "PANTAU": 304,
    "TERCATAT": 1060
   },
   "teruskan": {
    "polda": 36,
-   "kasus": 438
+   "kasus": 439
   },
   "kabarkan": {
    "tanggapan_terlihat": 609,
-   "kasus": 1498,
+   "kasus": 1499,
    "tanggapan_sejak_berita_pertama": 496,
    "median_jeda_jam": 16.5,
    "n_jeda": 113,
-   "melewati_batas": 187
+   "melewati_batas": 186
   },
   "arsipkan": {
-   "baris": 20249,
+   "baris": 20251,
    "dikoreksi": 77,
    "bulan": 3,
    "hari_riwayat": 28
@@ -368,7 +368,7 @@
    "prov": "Tanpa lokasi",
    "topik": "narkoba",
    "nama": "Narkoba",
-   "hari_ini": 74,
+   "hari_ini": 75,
    "rata": 29.82
   },
   {
@@ -438,46 +438,15 @@
  ],
  "lonjakan_nasional": [
   {
-   "topik": "lalulintas",
-   "nama": "Lalu lintas",
+   "topik": "perempuan_anak",
+   "nama": "Kekerasan terhadap perempuan dan anak",
    "kemarin": 0,
-   "rata28": 0.0,
-   "rasio": null,
+   "rata28": 1.4,
+   "rasio": 0.0,
    "lonjakan": false
   }
  ],
  "hari_riwayat": 28,
  "gempa_darurat": [],
- "hoaks_terbaru": [
-  {
-   "judul": "[SALAH] Video “Prabowo Kunjungi Jokowi dan Gibran di Solo”",
-   "url": "https://turnbackhoax.id/articles/37709-salah-video-prabowo-kunjungi-jokowi-dan-gibran-di-solo",
-   "terbit": null
-  },
-  {
-   "judul": "[SALAH] MUI Cabut Label Halal Semua Restoran Cepat Saji Asal Amerika Serikat di Indonesia",
-   "url": "https://turnbackhoax.id/articles/37705-salah-mui-cabut-label-halal-semua-restoran-cepat-saji-asal-amerika-serikat-di-indonesia",
-   "terbit": null
-  },
-  {
-   "judul": "[SALAH] Polisi Temukan Bunker Harta Milik Jokowi",
-   "url": "https://turnbackhoax.id/articles/37704-salah-polisi-temukan-bunker-harta-milik-jokowi",
-   "terbit": null
-  },
-  {
-   "judul": "[PENIPUAN] Pendaftaran Bantuan Hari Raya Natal 2026 dari Bimas Kristen",
-   "url": "https://turnbackhoax.id/articles/37703-penipuan-pendaftaran-bantuan-hari-raya-natal-2026-dari-bimas-kristen",
-   "terbit": null
-  },
-  {
-   "judul": "[SALAH] Cloud Seeding Menghasilkan Hujan Asam Berbahaya",
-   "url": "https://turnbackhoax.id/articles/37700-salah-cloud-seeding-menghasilkan-hujan-asam-berbahaya",
-   "terbit": null
-  },
-  {
-   "judul": "[SALAH] Prabowo Mengatakan Hati-Hati Pergerakan Partai Solidaritas Indonesia (PSI)",
-   "url": "https://turnbackhoax.id/articles/37697-salah-prabowo-mengatakan-hati-hati-pergerakan-partai-solidaritas-indonesia-psi",
-   "terbit": null
-  }
- ]
+ "hoaks_terbaru": []
 }
