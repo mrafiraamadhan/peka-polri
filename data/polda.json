@@ -1,9 +1,9 @@
 {
- "diperbarui_utc": "2026-12-14T20:45:26Z",
+ "diperbarui_utc": "2026-12-14T21:37:04Z",
  "jendela_hari": 30,
  "hari_riwayat": 28,
  "arsip_sejak_utc": "2026-10-27T13:00:00Z",
- "kasus_tanpa_polda": 5298,
+ "kasus_tanpa_polda": 5299,
  "polda": [
   {
    "polda": "Polda Jawa Timur",
@@ -14,7 +14,7 @@
    "perlu": 422,
    "perlu_tanggap": 95,
    "persen_tanggap": 22.5,
-   "tanggap": 464,
+   "tanggap": 465,
    "jalur_khusus": 39,
    "melewati_batas": 233,
    "median_jeda_jam": 13.4,
@@ -242,7 +242,7 @@
    "provinsi": [
     "64"
    ],
-   "kasus": 241,
+   "kasus": 240,
    "perlu": 84,
    "perlu_tanggap": 20,
    "persen_tanggap": 23.8,
@@ -258,7 +258,7 @@
     ],
     [
      "darurat",
-     62
+     61
     ],
     [
      "jalanan",
@@ -677,10 +677,10 @@
    "provinsi": [
     "72"
    ],
-   "kasus": 111,
-   "perlu": 35,
+   "kasus": 112,
+   "perlu": 36,
    "perlu_tanggap": 9,
-   "persen_tanggap": 25.7,
+   "persen_tanggap": 25.0,
    "tanggap": 72,
    "jalur_khusus": 4,
    "melewati_batas": 19,
@@ -692,11 +692,11 @@
      46
     ],
     [
-     "darurat",
-     17
+     "jalanan",
+     18
     ],
     [
-     "jalanan",
+     "darurat",
      17
     ]
    ]
@@ -1792,28 +1792,6 @@
    "penanggung_jawab": "Kasat Binmas Polres Probolinggo bersama pemerintah daerah"
   },
   {
-   "kode_kab": "6471",
-   "kabkota": "Kota Balikpapan",
-   "kode_prov": "64",
-   "provinsi": "Kalimantan Timur",
-   "polda": "Polda Kalimantan Timur",
-   "polres": "Polresta Balikpapan",
-   "topik": "darurat",
-   "nama": "Bencana dan keadaan darurat",
-   "kejadian": 6,
-   "kasus": 12,
-   "tanggal": [
-    "2026-11-15",
-    "2026-11-23",
-    "2026-11-26",
-    "2026-12-02",
-    "2026-12-05",
-    "2026-12-11"
-   ],
-   "kejadian_ditanggapi": 4,
-   "penanggung_jawab": "Kasat Binmas Polresta Balikpapan bersama pemerintah daerah"
-  },
-  {
    "kode_kab": "3275",
    "kabkota": "Kota Bekasi",
    "kode_prov": "32",
@@ -2448,6 +2426,27 @@
    ],
    "kejadian_ditanggapi": 2,
    "penanggung_jawab": "Kasat Binmas Polresta Serang Kota bersama pemerintah daerah"
+  },
+  {
+   "kode_kab": "7471",
+   "kabkota": "Kota Kendari",
+   "kode_prov": "74",
+   "provinsi": "Sulawesi Tenggara",
+   "polda": "Polda Sulawesi Tenggara",
+   "polres": "Polresta Kendari",
+   "topik": "konflik",
+   "nama": "Konflik dan kerumunan",
+   "kejadian": 5,
+   "kasus": 21,
+   "tanggal": [
+    "2026-11-26",
+    "2026-12-01",
+    "2026-12-04",
+    "2026-12-07",
+    "2026-12-11"
+   ],
+   "kejadian_ditanggapi": 5,
+   "penanggung_jawab": "Kasat Binmas Polresta Kendari bersama pemerintah daerah"
   }
  ],
  "aturan_rawan": {
