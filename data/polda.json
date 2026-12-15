@@ -1,9 +1,9 @@
 {
- "diperbarui_utc": "2026-12-15T16:46:23Z",
+ "diperbarui_utc": "2026-12-15T17:37:47Z",
  "jendela_hari": 30,
  "hari_riwayat": 28,
  "arsip_sejak_utc": "2026-10-27T13:00:00Z",
- "kasus_tanpa_polda": 5432,
+ "kasus_tanpa_polda": 5431,
  "polda": [
   {
    "polda": "Polda Jawa Timur",
@@ -68,7 +68,7 @@
    "provinsi": [
     "32"
    ],
-   "kasus": 637,
+   "kasus": 638,
    "perlu": 234,
    "perlu_tanggap": 47,
    "persen_tanggap": 20.1,
@@ -80,7 +80,7 @@
    "topik_teratas": [
     [
      "darurat",
-     184
+     185
     ],
     [
      "jalanan",
@@ -184,11 +184,11 @@
    "provinsi": [
     "64"
    ],
-   "kasus": 290,
+   "kasus": 291,
    "perlu": 108,
    "perlu_tanggap": 23,
    "persen_tanggap": 21.3,
-   "tanggap": 152,
+   "tanggap": 153,
    "jalur_khusus": 15,
    "melewati_batas": 56,
    "median_jeda_jam": 4.4,
@@ -196,7 +196,7 @@
    "topik_teratas": [
     [
      "narkoba",
-     120
+     121
     ],
     [
      "darurat",
@@ -244,13 +244,13 @@
    ],
    "kasus": 289,
    "perlu": 93,
-   "perlu_tanggap": 14,
-   "persen_tanggap": 15.1,
-   "tanggap": 112,
+   "perlu_tanggap": 13,
+   "persen_tanggap": 14.0,
+   "tanggap": 111,
    "jalur_khusus": 4,
    "melewati_batas": 64,
-   "median_jeda_jam": 9.1,
-   "n_jeda": 14,
+   "median_jeda_jam": 6.7,
+   "n_jeda": 13,
    "topik_teratas": [
     [
      "darurat",
@@ -258,7 +258,7 @@
     ],
     [
      "jalanan",
-     41
+     42
     ],
     [
      "narkoba",
@@ -358,11 +358,11 @@
    "provinsi": [
     "51"
    ],
-   "kasus": 215,
+   "kasus": 214,
    "perlu": 82,
    "perlu_tanggap": 8,
    "persen_tanggap": 9.8,
-   "tanggap": 88,
+   "tanggap": 87,
    "jalur_khusus": 1,
    "melewati_batas": 62,
    "median_jeda_jam": 5.8,
@@ -378,7 +378,7 @@
     ],
     [
      "narkoba",
-     42
+     41
     ]
    ]
   },
@@ -567,7 +567,7 @@
    "persen_tanggap": 13.6,
    "tanggap": 78,
    "jalur_khusus": 1,
-   "melewati_batas": 32,
+   "melewati_batas": 33,
    "median_jeda_jam": 28.4,
    "n_jeda": 6,
    "topik_teratas": [
@@ -1182,6 +1182,30 @@
    "penanggung_jawab": "Kasat Binmas Polres Metro Tangerang Kota bersama pemerintah daerah"
   },
   {
+   "kode_kab": "3273",
+   "kabkota": "Kota Bandung",
+   "kode_prov": "32",
+   "provinsi": "Jawa Barat",
+   "polda": "Polda Jawa Barat",
+   "polres": "Polrestabes Bandung",
+   "topik": "darurat",
+   "nama": "Bencana dan keadaan darurat",
+   "kejadian": 8,
+   "kasus": 21,
+   "tanggal": [
+    "2026-11-16",
+    "2026-11-21",
+    "2026-11-25",
+    "2026-11-28",
+    "2026-12-03",
+    "2026-12-08",
+    "2026-12-11",
+    "2026-12-15"
+   ],
+   "kejadian_ditanggapi": 4,
+   "penanggung_jawab": "Kasat Binmas Polrestabes Bandung bersama pemerintah daerah"
+  },
+  {
    "kode_kab": "3578",
    "kabkota": "Kota Surabaya",
    "kode_prov": "35",
@@ -1297,29 +1321,6 @@
    ],
    "kejadian_ditanggapi": 5,
    "penanggung_jawab": "Kasat Binmas Polresta Yogyakarta bersama pemerintah daerah"
-  },
-  {
-   "kode_kab": "3273",
-   "kabkota": "Kota Bandung",
-   "kode_prov": "32",
-   "provinsi": "Jawa Barat",
-   "polda": "Polda Jawa Barat",
-   "polres": "Polrestabes Bandung",
-   "topik": "darurat",
-   "nama": "Bencana dan keadaan darurat",
-   "kejadian": 7,
-   "kasus": 20,
-   "tanggal": [
-    "2026-11-16",
-    "2026-11-21",
-    "2026-11-25",
-    "2026-11-28",
-    "2026-12-03",
-    "2026-12-08",
-    "2026-12-11"
-   ],
-   "kejadian_ditanggapi": 4,
-   "penanggung_jawab": "Kasat Binmas Polrestabes Bandung bersama pemerintah daerah"
   },
   {
    "kode_kab": "1212",
@@ -1573,29 +1574,6 @@
    ],
    "kejadian_ditanggapi": 1,
    "penanggung_jawab": "Kasat Binmas Polres Metro Jakarta Barat bersama pemerintah daerah"
-  },
-  {
-   "kode_kab": "3673",
-   "kabkota": "Kota Serang",
-   "kode_prov": "36",
-   "provinsi": "Banten",
-   "polda": "Polda Banten",
-   "polres": "Polresta Serang Kota",
-   "topik": "konflik",
-   "nama": "Konflik dan kerumunan",
-   "kejadian": 7,
-   "kasus": 8,
-   "tanggal": [
-    "2026-11-16",
-    "2026-11-19",
-    "2026-11-26",
-    "2026-12-02",
-    "2026-12-06",
-    "2026-12-12",
-    "2026-12-15"
-   ],
-   "kejadian_ditanggapi": 2,
-   "penanggung_jawab": "Kasat Binmas Polresta Serang Kota bersama pemerintah daerah"
   },
   {
    "kode_kab": "3673",
@@ -2454,6 +2432,28 @@
    ],
    "kejadian_ditanggapi": 4,
    "penanggung_jawab": "Kasat Binmas Polresta Kupang Kota bersama pemerintah daerah"
+  },
+  {
+   "kode_kab": "3673",
+   "kabkota": "Kota Serang",
+   "kode_prov": "36",
+   "provinsi": "Banten",
+   "polda": "Polda Banten",
+   "polres": "Polresta Serang Kota",
+   "topik": "konflik",
+   "nama": "Konflik dan kerumunan",
+   "kejadian": 6,
+   "kasus": 7,
+   "tanggal": [
+    "2026-11-19",
+    "2026-11-26",
+    "2026-12-02",
+    "2026-12-06",
+    "2026-12-12",
+    "2026-12-15"
+   ],
+   "kejadian_ditanggapi": 1,
+   "penanggung_jawab": "Kasat Binmas Polresta Serang Kota bersama pemerintah daerah"
   }
  ],
  "aturan_rawan": {

@@ -1,5 +1,5 @@
 {
- "diperbarui_utc": "2026-12-15T16:46:23Z",
+ "diperbarui_utc": "2026-12-15T17:37:47Z",
  "versi_aturan": "2026-10-31",
  "jalur_khusus_jenis": {
   "anggota": 56,
@@ -10,11 +10,11 @@
  "status": {
   "DARURAT": 2,
   "JALUR KHUSUS": 75,
-  "TINDAK": 91,
-  "PANTAU": 341,
-  "TERCATAT": 1204
+  "TINDAK": 93,
+  "PANTAU": 337,
+  "TERCATAT": 1200
  },
- "kasus_aktif": 1713,
+ "kasus_aktif": 1707,
  "topik": {
   "anggota": {
    "nama": "Perilaku anggota",
@@ -26,11 +26,11 @@
   },
   "narkoba": {
    "nama": "Narkoba",
-   "kasus": 411
+   "kasus": 408
   },
   "penipuan": {
    "nama": "Penipuan dan kejahatan daring",
-   "kasus": 127
+   "kasus": 128
   },
   "jalanan": {
    "nama": "Kejahatan jalanan",
@@ -42,7 +42,7 @@
   },
   "lalulintas": {
    "nama": "Lalu lintas",
-   "kasus": 114
+   "kasus": 113
   },
   "layanan": {
    "nama": "Layanan kepolisian",
@@ -50,7 +50,7 @@
   },
   "darurat": {
    "nama": "Bencana dan keadaan darurat",
-   "kasus": 393
+   "kasus": 390
   }
  },
  "provinsi": {
@@ -82,17 +82,17 @@
    "nama": "Jawa Barat",
    "polda": "Polda Jawa Barat",
    "JALUR KHUSUS": 2,
-   "TINDAK": 15,
+   "TINDAK": 14,
    "PANTAU": 14,
-   "TERCATAT": 62
+   "TERCATAT": 63
   },
   "64": {
    "nama": "Kalimantan Timur",
    "polda": "Polda Kalimantan Timur",
    "JALUR KHUSUS": 15,
    "TINDAK": 7,
-   "PANTAU": 26,
-   "TERCATAT": 74
+   "PANTAU": 25,
+   "TERCATAT": 75
   },
   "12": {
    "nama": "Sumatera Utara",
@@ -114,8 +114,8 @@
    "nama": "Banten",
    "polda": "Polda Banten",
    "JALUR KHUSUS": 2,
-   "TINDAK": 1,
-   "PANTAU": 12,
+   "TINDAK": 4,
+   "PANTAU": 10,
    "TERCATAT": 37
   },
   "31": {
@@ -153,7 +153,7 @@
    "JALUR KHUSUS": 1,
    "TINDAK": 5,
    "PANTAU": 5,
-   "TERCATAT": 13
+   "TERCATAT": 12
   },
   "34": {
    "nama": "DI Yogyakarta",
@@ -176,7 +176,7 @@
    "polda": "Polda Sulawesi Tengah",
    "JALUR KHUSUS": 2,
    "PANTAU": 4,
-   "TERCATAT": 12
+   "TERCATAT": 11
   },
   "19": {
    "nama": "Kepulauan Bangka Belitung",
@@ -322,40 +322,40 @@
  },
  "langkah": {
   "dengar": {
-   "artikel": 909,
+   "artikel": 908,
    "sumber": 3
   },
   "pilah": {
-   "relevan": 27,
+   "relevan": 23,
    "sudah_ada": 869,
    "hoaks": 0,
-   "tidak_relevan": 2,
-   "bukan_kejadian": 10,
+   "tidak_relevan": 3,
+   "bukan_kejadian": 12,
    "luar_negeri": 1,
-   "kasus_baru": 12,
-   "digabung": 15
+   "kasus_baru": 4,
+   "digabung": 19
   },
   "timbang": {
    "DARURAT": 2,
    "JALUR KHUSUS": 75,
-   "TINDAK": 91,
-   "PANTAU": 341,
-   "TERCATAT": 1204
+   "TINDAK": 93,
+   "PANTAU": 337,
+   "TERCATAT": 1200
   },
   "teruskan": {
    "polda": 36,
-   "kasus": 509
+   "kasus": 507
   },
   "kabarkan": {
-   "tanggapan_terlihat": 693,
-   "kasus": 1713,
+   "tanggapan_terlihat": 694,
+   "kasus": 1707,
    "tanggapan_sejak_berita_pertama": 568,
-   "median_jeda_jam": 15.0,
-   "n_jeda": 125,
-   "melewati_batas": 235
+   "median_jeda_jam": 15.3,
+   "n_jeda": 126,
+   "melewati_batas": 234
   },
   "arsipkan": {
-   "baris": 20791,
+   "baris": 20795,
    "dikoreksi": 77,
    "bulan": 3,
    "hari_riwayat": 28
@@ -367,8 +367,8 @@
    "prov": "Tanpa lokasi",
    "topik": "narkoba",
    "nama": "Narkoba",
-   "hari_ini": 72,
-   "rata": 29.54
+   "hari_ini": 69,
+   "rata": 31.11
   },
   {
    "kode_prov": "64",
@@ -376,15 +376,15 @@
    "topik": "anggota",
    "nama": "Perilaku anggota",
    "hari_ini": 13,
-   "rata": 0.32
+   "rata": 0.79
   },
   {
    "kode_prov": "64",
    "prov": "Kalimantan Timur",
    "topik": "narkoba",
    "nama": "Narkoba",
-   "hari_ini": 22,
-   "rata": 3.5
+   "hari_ini": 23,
+   "rata": 4.25
   },
   {
    "kode_prov": null,
@@ -392,7 +392,7 @@
    "topik": "anggota",
    "nama": "Perilaku anggota",
    "hari_ini": 23,
-   "rata": 7.11
+   "rata": 7.43
   },
   {
    "kode_prov": "51",
@@ -400,7 +400,7 @@
    "topik": "darurat",
    "nama": "Bencana dan keadaan darurat",
    "hari_ini": 5,
-   "rata": 2.32
+   "rata": 2.43
   },
   {
    "kode_prov": "14",
@@ -408,7 +408,7 @@
    "topik": "darurat",
    "nama": "Bencana dan keadaan darurat",
    "hari_ini": 6,
-   "rata": 2.86
+   "rata": 3.0
   }
  ],
  "lonjakan_nasional": [],
