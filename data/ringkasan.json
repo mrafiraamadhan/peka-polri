@@ -1,5 +1,5 @@
 {
- "diperbarui_utc": "2026-12-16T20:38:00Z",
+ "diperbarui_utc": "2026-12-16T21:29:25Z",
  "versi_aturan": "2026-10-31",
  "jalur_khusus_jenis": {
   "anggota": 83,
@@ -11,11 +11,11 @@
  "status": {
   "DARURAT": 2,
   "JALUR KHUSUS": 103,
-  "TINDAK": 91,
-  "PANTAU": 250,
-  "TERCATAT": 1428
+  "TINDAK": 90,
+  "PANTAU": 251,
+  "TERCATAT": 1431
  },
- "kasus_aktif": 1874,
+ "kasus_aktif": 1877,
  "topik": {
   "anggota": {
    "nama": "Perilaku anggota",
@@ -23,7 +23,7 @@
   },
   "perempuan_anak": {
    "nama": "Kekerasan terhadap perempuan dan anak",
-   "kasus": 107
+   "kasus": 106
   },
   "narkoba": {
    "nama": "Narkoba",
@@ -35,7 +35,7 @@
   },
   "jalanan": {
    "nama": "Kejahatan jalanan",
-   "kasus": 361
+   "kasus": 360
   },
   "konflik": {
    "nama": "Konflik dan kerumunan",
@@ -51,7 +51,7 @@
   },
   "darurat": {
    "nama": "Bencana dan keadaan darurat",
-   "kasus": 432
+   "kasus": 437
   }
  },
  "provinsi": {
@@ -68,17 +68,17 @@
    "nama": "Kalimantan Timur",
    "polda": "Polda Kalimantan Timur",
    "JALUR KHUSUS": 17,
-   "TINDAK": 8,
+   "TINDAK": 7,
    "PANTAU": 27,
-   "TERCATAT": 80
+   "TERCATAT": 81
   },
   "35": {
    "nama": "Jawa Timur",
    "polda": "Polda Jawa Timur",
    "JALUR KHUSUS": 6,
    "TINDAK": 17,
-   "PANTAU": 28,
-   "TERCATAT": 77
+   "PANTAU": 29,
+   "TERCATAT": 76
   },
   "33": {
    "nama": "Jawa Tengah",
@@ -116,7 +116,7 @@
    "JALUR KHUSUS": 2,
    "TINDAK": 1,
    "PANTAU": 4,
-   "TERCATAT": 49
+   "TERCATAT": 50
   },
   "91": {
    "nama": "Papua Barat",
@@ -138,7 +138,7 @@
    "JALUR KHUSUS": 1,
    "TINDAK": 6,
    "PANTAU": 9,
-   "TERCATAT": 9
+   "TERCATAT": 10
   },
   "21": {
    "nama": "Kepulauan Riau",
@@ -224,7 +224,7 @@
    "polda": "Polda Kalimantan Utara",
    "TINDAK": 1,
    "PANTAU": 3,
-   "TERCATAT": 9
+   "TERCATAT": 8
   },
   "52": {
    "nama": "Nusa Tenggara Barat",
@@ -329,21 +329,21 @@
    "sumber": 3
   },
   "pilah": {
-   "relevan": 10,
-   "sudah_ada": 897,
+   "relevan": 12,
+   "sudah_ada": 893,
    "hoaks": 0,
    "tidak_relevan": 0,
    "bukan_kejadian": 2,
-   "luar_negeri": 0,
-   "kasus_baru": 7,
-   "digabung": 3
+   "luar_negeri": 2,
+   "kasus_baru": 6,
+   "digabung": 6
   },
   "timbang": {
    "DARURAT": 2,
    "JALUR KHUSUS": 103,
-   "TINDAK": 91,
-   "PANTAU": 250,
-   "TERCATAT": 1428
+   "TINDAK": 90,
+   "PANTAU": 251,
+   "TERCATAT": 1431
   },
   "teruskan": {
    "polda": 37,
@@ -351,28 +351,20 @@
   },
   "kabarkan": {
    "tanggapan_terlihat": 768,
-   "kasus": 1874,
-   "tanggapan_sejak_berita_pertama": 622,
-   "median_jeda_jam": 14.8,
-   "n_jeda": 146,
+   "kasus": 1877,
+   "tanggapan_sejak_berita_pertama": 620,
+   "median_jeda_jam": 15.8,
+   "n_jeda": 148,
    "melewati_batas": 193
   },
   "arsipkan": {
-   "baris": 21329,
+   "baris": 21335,
    "dikoreksi": 77,
    "bulan": 3,
    "hari_riwayat": 28
   }
  },
  "lonjakan_wilayah": [
-  {
-   "kode_prov": "13",
-   "prov": "Sumatera Barat",
-   "topik": "darurat",
-   "nama": "Bencana dan keadaan darurat",
-   "hari_ini": 7,
-   "rata": 2.68
-  },
   {
    "kode_prov": "64",
    "prov": "Kalimantan Timur",
@@ -396,6 +388,14 @@
    "nama": "Kejahatan jalanan",
    "hari_ini": 5,
    "rata": 1.11
+  },
+  {
+   "kode_prov": "13",
+   "prov": "Sumatera Barat",
+   "topik": "darurat",
+   "nama": "Bencana dan keadaan darurat",
+   "hari_ini": 6,
+   "rata": 2.68
   },
   {
    "kode_prov": null,
@@ -422,39 +422,17 @@
    "rata": 3.0
   }
  ],
- "lonjakan_nasional": [],
+ "lonjakan_nasional": [
+  {
+   "topik": "anggota",
+   "nama": "Perilaku anggota",
+   "kemarin": 0,
+   "rata28": 1.9,
+   "rasio": 0.0,
+   "lonjakan": false
+  }
+ ],
  "hari_riwayat": 28,
  "gempa_darurat": [],
- "hoaks_terbaru": [
-  {
-   "judul": "[SALAH] Singapura Menyuap MSCI Demi Jatuhkan IHSG",
-   "url": "https://turnbackhoax.id/articles/37731-salah-singapura-menyuap-msci-demi-jatuhkan-ihsg",
-   "terbit": null
-  },
-  {
-   "judul": "[SALAH] Aksi Demo Memanas di Jakarta",
-   "url": "https://turnbackhoax.id/articles/37730-salah-aksi-demo-memanas-di-jakarta",
-   "terbit": null
-  },
-  {
-   "judul": "[SALAH] Video Ribuan Perantau Tinggalkan Papua Usai Kerusuhan",
-   "url": "https://turnbackhoax.id/articles/37726-salah-video-ribuan-perantau-tinggalkan-papua-usai-kerusuhan",
-   "terbit": null
-  },
-  {
-   "judul": "[BELUM TERBUKTI] Tanaman Tempuyung Dapat Mengobati Gangguan Pendengaran",
-   "url": "https://turnbackhoax.id/articles/37725-belum-terbukti-tanaman-tempuyung-dapat-mengobati-gangguan-pendengaran",
-   "terbit": null
-  },
-  {
-   "judul": "[SALAH] Gubernur Khofifah Larang Pelaku Perundungan Silva Masuk Jawa Timur Seumur Hidup",
-   "url": "https://turnbackhoax.id/articles/37720-salah-gubernur-khofifah-larang-pelaku-perundungan-silva-masuk-jawa-timur-seumur-hidup",
-   "terbit": null
-  },
-  {
-   "judul": "[SALAH] Mendikdasmen: \"Gaji Guru Rp400.000 Tidak Rendah\"",
-   "url": "https://turnbackhoax.id/articles/37719-salah-mendikdasmen-gaji-guru-rp400-000-tidak-rendah",
-   "terbit": null
-  }
- ]
+ "hoaks_terbaru": []
 }
