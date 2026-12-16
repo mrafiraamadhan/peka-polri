@@ -1,5 +1,5 @@
 {
- "diperbarui_utc": "2026-12-15T23:39:45Z",
+ "diperbarui_utc": "2026-12-16T00:31:40Z",
  "versi_aturan": "2026-10-31",
  "jalur_khusus_jenis": {
   "anggota": 61,
@@ -8,13 +8,13 @@
  "anggota_sudah_ditangani": 28,
  "jendela_jam": 72,
  "status": {
-  "DARURAT": 1,
+  "DARURAT": 0,
   "JALUR KHUSUS": 80,
-  "TINDAK": 94,
-  "PANTAU": 339,
-  "TERCATAT": 1211
+  "TINDAK": 96,
+  "PANTAU": 331,
+  "TERCATAT": 1227
  },
- "kasus_aktif": 1725,
+ "kasus_aktif": 1734,
  "topik": {
   "anggota": {
    "nama": "Perilaku anggota",
@@ -22,7 +22,7 @@
   },
   "perempuan_anak": {
    "nama": "Kekerasan terhadap perempuan dan anak",
-   "kasus": 106
+   "kasus": 107
   },
   "narkoba": {
    "nama": "Narkoba",
@@ -30,15 +30,15 @@
   },
   "penipuan": {
    "nama": "Penipuan dan kejahatan daring",
-   "kasus": 133
+   "kasus": 134
   },
   "jalanan": {
    "nama": "Kejahatan jalanan",
-   "kasus": 315
+   "kasus": 317
   },
   "konflik": {
    "nama": "Konflik dan kerumunan",
-   "kasus": 161
+   "kasus": 164
   },
   "lalulintas": {
    "nama": "Lalu lintas",
@@ -50,24 +50,16 @@
   },
   "darurat": {
    "nama": "Bencana dan keadaan darurat",
-   "kasus": 396
+   "kasus": 398
   }
  },
  "provinsi": {
-  "51": {
-   "nama": "Bali",
-   "polda": "Polda Bali",
-   "DARURAT": 1,
-   "TINDAK": 1,
-   "PANTAU": 20,
-   "TERCATAT": 14
-  },
   "64": {
    "nama": "Kalimantan Timur",
    "polda": "Polda Kalimantan Timur",
    "JALUR KHUSUS": 15,
    "TINDAK": 7,
-   "PANTAU": 24,
+   "PANTAU": 25,
    "TERCATAT": 79
   },
   "13": {
@@ -81,7 +73,7 @@
    "nama": "Jawa Barat",
    "polda": "Polda Jawa Barat",
    "JALUR KHUSUS": 3,
-   "TINDAK": 14,
+   "TINDAK": 15,
    "PANTAU": 15,
    "TERCATAT": 63
   },
@@ -91,7 +83,7 @@
    "JALUR KHUSUS": 4,
    "TINDAK": 19,
    "PANTAU": 26,
-   "TERCATAT": 70
+   "TERCATAT": 71
   },
   "12": {
    "nama": "Sumatera Utara",
@@ -106,8 +98,8 @@
    "polda": "Polda Jawa Tengah",
    "JALUR KHUSUS": 3,
    "TINDAK": 7,
-   "PANTAU": 13,
-   "TERCATAT": 29
+   "PANTAU": 14,
+   "TERCATAT": 28
   },
   "36": {
    "nama": "Banten",
@@ -129,7 +121,7 @@
    "nama": "Papua",
    "polda": "Polda Papua",
    "JALUR KHUSUS": 1,
-   "PANTAU": 39,
+   "PANTAU": 41,
    "TERCATAT": 14
   },
   "16": {
@@ -158,7 +150,7 @@
    "nama": "DI Yogyakarta",
    "polda": "Polda DI Yogyakarta",
    "JALUR KHUSUS": 1,
-   "TINDAK": 5,
+   "TINDAK": 6,
    "PANTAU": 6,
    "TERCATAT": 11
   },
@@ -219,12 +211,19 @@
    "PANTAU": 4,
    "TERCATAT": 11
   },
+  "51": {
+   "nama": "Bali",
+   "polda": "Polda Bali",
+   "TINDAK": 1,
+   "PANTAU": 7,
+   "TERCATAT": 28
+  },
   "14": {
    "nama": "Riau",
    "polda": "Polda Riau",
    "TINDAK": 1,
    "PANTAU": 18,
-   "TERCATAT": 12
+   "TERCATAT": 13
   },
   "15": {
    "nama": "Jambi",
@@ -322,39 +321,39 @@
  "langkah": {
   "dengar": {
    "artikel": 908,
-   "sumber": 4
+   "sumber": 3
   },
   "pilah": {
-   "relevan": 33,
-   "sudah_ada": 869,
+   "relevan": 27,
+   "sudah_ada": 868,
    "hoaks": 0,
    "tidak_relevan": 1,
-   "bukan_kejadian": 4,
-   "luar_negeri": 1,
-   "kasus_baru": 17,
-   "digabung": 16
+   "bukan_kejadian": 9,
+   "luar_negeri": 3,
+   "kasus_baru": 13,
+   "digabung": 14
   },
   "timbang": {
-   "DARURAT": 1,
+   "DARURAT": 0,
    "JALUR KHUSUS": 80,
-   "TINDAK": 94,
-   "PANTAU": 339,
-   "TERCATAT": 1211
+   "TINDAK": 96,
+   "PANTAU": 331,
+   "TERCATAT": 1227
   },
   "teruskan": {
    "polda": 36,
-   "kasus": 514
+   "kasus": 507
   },
   "kabarkan": {
    "tanggapan_terlihat": 694,
-   "kasus": 1725,
+   "kasus": 1734,
    "tanggapan_sejak_berita_pertama": 566,
    "median_jeda_jam": 14.3,
    "n_jeda": 128,
-   "melewati_batas": 236
+   "melewati_batas": 230
   },
   "arsipkan": {
-   "baris": 20836,
+   "baris": 20849,
    "dikoreksi": 77,
    "bulan": 3,
    "hari_riwayat": 28
@@ -368,30 +367,6 @@
    "nama": "Narkoba",
    "hari_ini": 66,
    "rata": 31.07
-  },
-  {
-   "kode_prov": "51",
-   "prov": "Bali",
-   "topik": "darurat",
-   "nama": "Bencana dan keadaan darurat",
-   "hari_ini": 5,
-   "rata": 2.43
-  },
-  {
-   "kode_prov": "64",
-   "prov": "Kalimantan Timur",
-   "topik": "anggota",
-   "nama": "Perilaku anggota",
-   "hari_ini": 11,
-   "rata": 0.82
-  },
-  {
-   "kode_prov": "64",
-   "prov": "Kalimantan Timur",
-   "topik": "narkoba",
-   "nama": "Narkoba",
-   "hari_ini": 21,
-   "rata": 4.32
   },
   {
    "kode_prov": null,
@@ -408,50 +383,43 @@
    "nama": "Bencana dan keadaan darurat",
    "hari_ini": 6,
    "rata": 3.0
+  },
+  {
+   "kode_prov": "64",
+   "prov": "Kalimantan Timur",
+   "topik": "anggota",
+   "nama": "Perilaku anggota",
+   "hari_ini": 10,
+   "rata": 0.82
+  },
+  {
+   "kode_prov": "64",
+   "prov": "Kalimantan Timur",
+   "topik": "narkoba",
+   "nama": "Narkoba",
+   "hari_ini": 20,
+   "rata": 4.32
+  },
+  {
+   "kode_prov": "33",
+   "prov": "Jawa Tengah",
+   "topik": "konflik",
+   "nama": "Konflik dan kerumunan",
+   "hari_ini": 5,
+   "rata": 1.57
   }
  ],
  "lonjakan_nasional": [
   {
-   "topik": "layanan",
-   "nama": "Layanan kepolisian",
+   "topik": "lalulintas",
+   "nama": "Lalu lintas",
    "kemarin": 0,
-   "rata28": 0.9,
-   "rasio": 0.0,
+   "rata28": 0.0,
+   "rasio": null,
    "lonjakan": false
   }
  ],
  "hari_riwayat": 28,
  "gempa_darurat": [],
- "hoaks_terbaru": [
-  {
-   "judul": "[SALAH] Gubernur Khofifah Larang Pelaku Perundungan Silva Masuk Jawa Timur Seumur Hidup",
-   "url": "https://turnbackhoax.id/articles/37720-salah-gubernur-khofifah-larang-pelaku-perundungan-silva-masuk-jawa-timur-seumur-hidup",
-   "terbit": null
-  },
-  {
-   "judul": "[SALAH] Mendikdasmen: \"Gaji Guru Rp400.000 Tidak Rendah\"",
-   "url": "https://turnbackhoax.id/articles/37719-salah-mendikdasmen-gaji-guru-rp400-000-tidak-rendah",
-   "terbit": null
-  },
-  {
-   "judul": "[SALAH] Video “Sambutan Kunjungan Dedi Mulyadi ke Papua”",
-   "url": "https://turnbackhoax.id/articles/37716-salah-video-sambutan-kunjungan-dedi-mulyadi-ke-papua",
-   "terbit": null
-  },
-  {
-   "judul": "[SALAH] Surat Pernyataan Pelepasan Wilayah Aceh dari Pemerintah",
-   "url": "https://turnbackhoax.id/articles/37715-salah-surat-pernyataan-pelepasan-wilayah-aceh-dari-pemerintah",
-   "terbit": null
-  },
-  {
-   "judul": "[SALAH] Prabowo Jenguk Jokowi di Rumah Sakit",
-   "url": "https://turnbackhoax.id/articles/37711-salah-prabowo-jenguk-jokowi-di-rumah-sakit",
-   "terbit": null
-  },
-  {
-   "judul": "[SALAH] \"Semua Pendatang Beramai Ramai Tinggalkan Papua\"",
-   "url": "https://turnbackhoax.id/articles/37710-salah-semua-pendatang-beramai-ramai-tinggalkan-papua",
-   "terbit": null
-  }
- ]
+ "hoaks_terbaru": []
 }
