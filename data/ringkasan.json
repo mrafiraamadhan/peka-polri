@@ -1,5 +1,5 @@
 {
- "diperbarui_utc": "2026-12-17T21:26:54Z",
+ "diperbarui_utc": "2026-12-17T22:18:18Z",
  "versi_aturan": "2026-10-31",
  "jalur_khusus_jenis": {
   "anggota": 74,
@@ -11,11 +11,11 @@
  "status": {
   "DARURAT": 1,
   "JALUR KHUSUS": 93,
-  "TINDAK": 91,
-  "PANTAU": 258,
-  "TERCATAT": 1415
+  "TINDAK": 92,
+  "PANTAU": 257,
+  "TERCATAT": 1417
  },
- "kasus_aktif": 1858,
+ "kasus_aktif": 1860,
  "topik": {
   "anggota": {
    "nama": "Perilaku anggota",
@@ -23,23 +23,23 @@
   },
   "perempuan_anak": {
    "nama": "Kekerasan terhadap perempuan dan anak",
-   "kasus": 109
+   "kasus": 108
   },
   "narkoba": {
    "nama": "Narkoba",
-   "kasus": 404
+   "kasus": 405
   },
   "penipuan": {
    "nama": "Penipuan dan kejahatan daring",
-   "kasus": 140
+   "kasus": 141
   },
   "jalanan": {
    "nama": "Kejahatan jalanan",
-   "kasus": 363
+   "kasus": 362
   },
   "konflik": {
    "nama": "Konflik dan kerumunan",
-   "kasus": 165
+   "kasus": 166
   },
   "lalulintas": {
    "nama": "Lalu lintas",
@@ -51,7 +51,7 @@
   },
   "darurat": {
    "nama": "Bencana dan keadaan darurat",
-   "kasus": 459
+   "kasus": 460
   }
  },
  "provinsi": {
@@ -60,7 +60,7 @@
    "polda": "Polda Jawa Timur",
    "DARURAT": 1,
    "JALUR KHUSUS": 4,
-   "TINDAK": 23,
+   "TINDAK": 24,
    "PANTAU": 19,
    "TERCATAT": 90
   },
@@ -69,7 +69,7 @@
    "polda": "Polda Kalimantan Timur",
    "JALUR KHUSUS": 12,
    "TINDAK": 7,
-   "PANTAU": 21,
+   "PANTAU": 20,
    "TERCATAT": 67
   },
   "32": {
@@ -78,7 +78,7 @@
    "JALUR KHUSUS": 2,
    "TINDAK": 11,
    "PANTAU": 14,
-   "TERCATAT": 81
+   "TERCATAT": 83
   },
   "94": {
    "nama": "Papua",
@@ -92,7 +92,7 @@
    "polda": "Polda Sumatera Selatan",
    "JALUR KHUSUS": 3,
    "PANTAU": 6,
-   "TERCATAT": 21
+   "TERCATAT": 22
   },
   "73": {
    "nama": "Sulawesi Selatan",
@@ -120,7 +120,7 @@
    "polda": "Polda Sulawesi Tengah",
    "JALUR KHUSUS": 3,
    "PANTAU": 5,
-   "TERCATAT": 7
+   "TERCATAT": 6
   },
   "19": {
    "nama": "Kepulauan Bangka Belitung",
@@ -209,7 +209,7 @@
    "polda": "Polda Kalimantan Utara",
    "TINDAK": 1,
    "PANTAU": 3,
-   "TERCATAT": 7
+   "TERCATAT": 6
   },
   "97": {
    "nama": "Papua Pegunungan",
@@ -316,25 +316,25 @@
  },
  "langkah": {
   "dengar": {
-   "artikel": 912,
+   "artikel": 911,
    "sumber": 3
   },
   "pilah": {
-   "relevan": 9,
-   "sudah_ada": 899,
+   "relevan": 13,
+   "sudah_ada": 893,
    "hoaks": 0,
-   "tidak_relevan": 1,
-   "bukan_kejadian": 3,
-   "luar_negeri": 0,
-   "kasus_baru": 5,
-   "digabung": 4
+   "tidak_relevan": 2,
+   "bukan_kejadian": 2,
+   "luar_negeri": 1,
+   "kasus_baru": 8,
+   "digabung": 5
   },
   "timbang": {
    "DARURAT": 1,
    "JALUR KHUSUS": 93,
-   "TINDAK": 91,
-   "PANTAU": 258,
-   "TERCATAT": 1415
+   "TINDAK": 92,
+   "PANTAU": 257,
+   "TERCATAT": 1417
   },
   "teruskan": {
    "polda": 36,
@@ -342,14 +342,14 @@
   },
   "kabarkan": {
    "tanggapan_terlihat": 767,
-   "kasus": 1858,
+   "kasus": 1860,
    "tanggapan_sejak_berita_pertama": 619,
    "median_jeda_jam": 14.8,
    "n_jeda": 148,
-   "melewati_batas": 217
+   "melewati_batas": 215
   },
   "arsipkan": {
-   "baris": 21803,
+   "baris": 21811,
    "dikoreksi": 77,
    "bulan": 3,
    "hari_riwayat": 28
