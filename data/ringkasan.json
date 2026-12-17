@@ -1,21 +1,21 @@
 {
- "diperbarui_utc": "2026-12-17T16:58:14Z",
+ "diperbarui_utc": "2026-12-17T17:49:38Z",
  "versi_aturan": "2026-10-31",
  "jalur_khusus_jenis": {
   "anggota": 75,
-  "perkara": 19,
+  "perkara": 18,
   "kekerasan": 1
  },
  "anggota_sudah_ditangani": 42,
  "jendela_jam": 72,
  "status": {
   "DARURAT": 1,
-  "JALUR KHUSUS": 95,
+  "JALUR KHUSUS": 94,
   "TINDAK": 89,
-  "PANTAU": 254,
-  "TERCATAT": 1413
+  "PANTAU": 255,
+  "TERCATAT": 1412
  },
- "kasus_aktif": 1852,
+ "kasus_aktif": 1851,
  "topik": {
   "anggota": {
    "nama": "Perilaku anggota",
@@ -27,19 +27,19 @@
   },
   "narkoba": {
    "nama": "Narkoba",
-   "kasus": 406
+   "kasus": 403
   },
   "penipuan": {
    "nama": "Penipuan dan kejahatan daring",
-   "kasus": 141
+   "kasus": 140
   },
   "jalanan": {
    "nama": "Kejahatan jalanan",
-   "kasus": 364
+   "kasus": 365
   },
   "konflik": {
    "nama": "Konflik dan kerumunan",
-   "kasus": 164
+   "kasus": 165
   },
   "lalulintas": {
    "nama": "Lalu lintas",
@@ -51,7 +51,7 @@
   },
   "darurat": {
    "nama": "Bencana dan keadaan darurat",
-   "kasus": 455
+   "kasus": 456
   }
  },
  "provinsi": {
@@ -59,10 +59,10 @@
    "nama": "Jawa Timur",
    "polda": "Polda Jawa Timur",
    "DARURAT": 1,
-   "JALUR KHUSUS": 5,
+   "JALUR KHUSUS": 4,
    "TINDAK": 20,
    "PANTAU": 17,
-   "TERCATAT": 88
+   "TERCATAT": 89
   },
   "64": {
    "nama": "Kalimantan Timur",
@@ -70,7 +70,7 @@
    "JALUR KHUSUS": 13,
    "TINDAK": 7,
    "PANTAU": 22,
-   "TERCATAT": 68
+   "TERCATAT": 67
   },
   "32": {
    "nama": "Jawa Barat",
@@ -78,7 +78,7 @@
    "JALUR KHUSUS": 2,
    "TINDAK": 12,
    "PANTAU": 14,
-   "TERCATAT": 80
+   "TERCATAT": 81
   },
   "94": {
    "nama": "Papua",
@@ -151,7 +151,7 @@
    "polda": "Polda Bengkulu",
    "JALUR KHUSUS": 1,
    "PANTAU": 1,
-   "TERCATAT": 12
+   "TERCATAT": 13
   },
   "74": {
    "nama": "Sulawesi Tenggara",
@@ -180,8 +180,8 @@
    "nama": "Lampung",
    "polda": "Polda Lampung",
    "TINDAK": 5,
-   "PANTAU": 7,
-   "TERCATAT": 9
+   "PANTAU": 8,
+   "TERCATAT": 8
   },
   "52": {
    "nama": "Nusa Tenggara Barat",
@@ -202,7 +202,7 @@
    "polda": "Polda Bali",
    "TINDAK": 1,
    "PANTAU": 5,
-   "TERCATAT": 26
+   "TERCATAT": 25
   },
   "65": {
    "nama": "Kalimantan Utara",
@@ -263,7 +263,7 @@
    "polda": "Polda Kalimantan Barat",
    "TINDAK": 1,
    "PANTAU": 5,
-   "TERCATAT": 16
+   "TERCATAT": 17
   },
   "13": {
    "nama": "Sumatera Barat",
@@ -316,40 +316,40 @@
  },
  "langkah": {
   "dengar": {
-   "artikel": 911,
+   "artikel": 912,
    "sumber": 3
   },
   "pilah": {
-   "relevan": 28,
-   "sudah_ada": 867,
+   "relevan": 21,
+   "sudah_ada": 880,
    "hoaks": 0,
-   "tidak_relevan": 10,
+   "tidak_relevan": 5,
    "bukan_kejadian": 6,
    "luar_negeri": 0,
-   "kasus_baru": 8,
-   "digabung": 20
+   "kasus_baru": 7,
+   "digabung": 14
   },
   "timbang": {
    "DARURAT": 1,
-   "JALUR KHUSUS": 95,
+   "JALUR KHUSUS": 94,
    "TINDAK": 89,
-   "PANTAU": 254,
-   "TERCATAT": 1413
+   "PANTAU": 255,
+   "TERCATAT": 1412
   },
   "teruskan": {
    "polda": 36,
    "kasus": 439
   },
   "kabarkan": {
-   "tanggapan_terlihat": 766,
-   "kasus": 1852,
-   "tanggapan_sejak_berita_pertama": 617,
+   "tanggapan_terlihat": 767,
+   "kasus": 1851,
+   "tanggapan_sejak_berita_pertama": 618,
    "median_jeda_jam": 15.7,
    "n_jeda": 149,
    "melewati_batas": 213
   },
   "arsipkan": {
-   "baris": 21776,
+   "baris": 21783,
    "dikoreksi": 77,
    "bulan": 3,
    "hari_riwayat": 28
@@ -362,7 +362,7 @@
    "topik": "darurat",
    "nama": "Bencana dan keadaan darurat",
    "hari_ini": 17,
-   "rata": 4.54
+   "rata": 5.11
   },
   {
    "kode_prov": "33",
@@ -370,7 +370,7 @@
    "topik": "jalanan",
    "nama": "Kejahatan jalanan",
    "hari_ini": 6,
-   "rata": 2.57
+   "rata": 2.61
   },
   {
    "kode_prov": "14",
@@ -378,7 +378,7 @@
    "topik": "narkoba",
    "nama": "Narkoba",
    "hari_ini": 6,
-   "rata": 2.89
+   "rata": 2.93
   },
   {
    "kode_prov": "35",
@@ -386,7 +386,15 @@
    "topik": "lalulintas",
    "nama": "Lalu lintas",
    "hari_ini": 8,
-   "rata": 3.32
+   "rata": 3.5
+  },
+  {
+   "kode_prov": "18",
+   "prov": "Lampung",
+   "topik": "konflik",
+   "nama": "Konflik dan kerumunan",
+   "hari_ini": 5,
+   "rata": 0.36
   }
  ],
  "lonjakan_nasional": [],
