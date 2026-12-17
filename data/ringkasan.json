@@ -1,5 +1,5 @@
 {
- "diperbarui_utc": "2026-12-17T19:32:35Z",
+ "diperbarui_utc": "2026-12-17T19:43:26Z",
  "versi_aturan": "2026-10-31",
  "jalur_khusus_jenis": {
   "anggota": 75,
@@ -320,14 +320,14 @@
    "sumber": 3
   },
   "pilah": {
-   "relevan": 9,
-   "sudah_ada": 900,
+   "relevan": 2,
+   "sudah_ada": 910,
    "hoaks": 0,
    "tidak_relevan": 0,
-   "bukan_kejadian": 2,
-   "luar_negeri": 1,
-   "kasus_baru": 5,
-   "digabung": 4
+   "bukan_kejadian": 0,
+   "luar_negeri": 0,
+   "kasus_baru": 0,
+   "digabung": 2
   },
   "timbang": {
    "DARURAT": 1,
@@ -397,39 +397,17 @@
    "rata": 0.39
   }
  ],
- "lonjakan_nasional": [],
+ "lonjakan_nasional": [
+  {
+   "topik": "darurat",
+   "nama": "Bencana dan keadaan darurat",
+   "kemarin": 2,
+   "rata28": 6.2,
+   "rasio": 0.32,
+   "lonjakan": false
+  }
+ ],
  "hari_riwayat": 28,
  "gempa_darurat": [],
- "hoaks_terbaru": [
-  {
-   "judul": "[SALAH] Foto Aktivitas Pertambangan di Taman Nasional Ujung Kulon",
-   "url": "https://turnbackhoax.id/articles/37735-salah-foto-aktivitas-pertambangan-di-taman-nasional-ujung-kulon",
-   "terbit": null
-  },
-  {
-   "judul": "[SALAH] Seskab Teddy Tinggalkan Istana Awal Desember 2026",
-   "url": "https://turnbackhoax.id/articles/37733-salah-seskab-teddy-tinggalkan-istana-awal-desember-2026",
-   "terbit": null
-  },
-  {
-   "judul": "[SALAH] Singapura Menyuap MSCI Demi Jatuhkan IHSG",
-   "url": "https://turnbackhoax.id/articles/37731-salah-singapura-menyuap-msci-demi-jatuhkan-ihsg",
-   "terbit": null
-  },
-  {
-   "judul": "[SALAH] Aksi Demo Memanas di Jakarta",
-   "url": "https://turnbackhoax.id/articles/37730-salah-aksi-demo-memanas-di-jakarta",
-   "terbit": null
-  },
-  {
-   "judul": "[SALAH] Video Ribuan Perantau Tinggalkan Papua Usai Kerusuhan",
-   "url": "https://turnbackhoax.id/articles/37726-salah-video-ribuan-perantau-tinggalkan-papua-usai-kerusuhan",
-   "terbit": null
-  },
-  {
-   "judul": "[BELUM TERBUKTI] Tanaman Tempuyung Dapat Mengobati Gangguan Pendengaran",
-   "url": "https://turnbackhoax.id/articles/37725-belum-terbukti-tanaman-tempuyung-dapat-mengobati-gangguan-pendengaran",
-   "terbit": null
-  }
- ]
+ "hoaks_terbaru": []
 }
