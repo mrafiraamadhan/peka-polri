@@ -1,8 +1,8 @@
 {
- "diperbarui_utc": "2026-12-17T19:43:26Z",
+ "diperbarui_utc": "2026-12-17T20:35:36Z",
  "versi_aturan": "2026-10-31",
  "jalur_khusus_jenis": {
-  "anggota": 75,
+  "anggota": 74,
   "perkara": 18,
   "kekerasan": 1
  },
@@ -10,16 +10,16 @@
  "jendela_jam": 72,
  "status": {
   "DARURAT": 1,
-  "JALUR KHUSUS": 94,
-  "TINDAK": 89,
-  "PANTAU": 256,
-  "TERCATAT": 1416
+  "JALUR KHUSUS": 93,
+  "TINDAK": 90,
+  "PANTAU": 257,
+  "TERCATAT": 1414
  },
- "kasus_aktif": 1856,
+ "kasus_aktif": 1855,
  "topik": {
   "anggota": {
    "nama": "Perilaku anggota",
-   "kasus": 119
+   "kasus": 118
   },
   "perempuan_anak": {
    "nama": "Kekerasan terhadap perempuan dan anak",
@@ -31,11 +31,11 @@
   },
   "penipuan": {
    "nama": "Penipuan dan kejahatan daring",
-   "kasus": 140
+   "kasus": 139
   },
   "jalanan": {
    "nama": "Kejahatan jalanan",
-   "kasus": 365
+   "kasus": 363
   },
   "konflik": {
    "nama": "Konflik dan kerumunan",
@@ -43,7 +43,7 @@
   },
   "lalulintas": {
    "nama": "Lalu lintas",
-   "kasus": 90
+   "kasus": 92
   },
   "layanan": {
    "nama": "Layanan kepolisian",
@@ -51,7 +51,7 @@
   },
   "darurat": {
    "nama": "Bencana dan keadaan darurat",
-   "kasus": 457
+   "kasus": 458
   }
  },
  "provinsi": {
@@ -60,14 +60,14 @@
    "polda": "Polda Jawa Timur",
    "DARURAT": 1,
    "JALUR KHUSUS": 4,
-   "TINDAK": 21,
-   "PANTAU": 18,
+   "TINDAK": 22,
+   "PANTAU": 19,
    "TERCATAT": 90
   },
   "64": {
    "nama": "Kalimantan Timur",
    "polda": "Polda Kalimantan Timur",
-   "JALUR KHUSUS": 13,
+   "JALUR KHUSUS": 12,
    "TINDAK": 7,
    "PANTAU": 21,
    "TERCATAT": 67
@@ -320,36 +320,36 @@
    "sumber": 3
   },
   "pilah": {
-   "relevan": 2,
-   "sudah_ada": 910,
+   "relevan": 7,
+   "sudah_ada": 899,
    "hoaks": 0,
-   "tidak_relevan": 0,
-   "bukan_kejadian": 0,
+   "tidak_relevan": 3,
+   "bukan_kejadian": 3,
    "luar_negeri": 0,
-   "kasus_baru": 0,
-   "digabung": 2
+   "kasus_baru": 3,
+   "digabung": 4
   },
   "timbang": {
    "DARURAT": 1,
-   "JALUR KHUSUS": 94,
-   "TINDAK": 89,
-   "PANTAU": 256,
-   "TERCATAT": 1416
+   "JALUR KHUSUS": 93,
+   "TINDAK": 90,
+   "PANTAU": 257,
+   "TERCATAT": 1414
   },
   "teruskan": {
    "polda": 36,
-   "kasus": 440
+   "kasus": 441
   },
   "kabarkan": {
-   "tanggapan_terlihat": 769,
-   "kasus": 1856,
-   "tanggapan_sejak_berita_pertama": 621,
+   "tanggapan_terlihat": 767,
+   "kasus": 1855,
+   "tanggapan_sejak_berita_pertama": 619,
    "median_jeda_jam": 14.8,
    "n_jeda": 148,
-   "melewati_batas": 214
+   "melewati_batas": 215
   },
   "arsipkan": {
-   "baris": 21795,
+   "baris": 21798,
    "dikoreksi": 77,
    "bulan": 3,
    "hari_riwayat": 28
@@ -385,7 +385,7 @@
    "prov": "Jawa Timur",
    "topik": "lalulintas",
    "nama": "Lalu lintas",
-   "hari_ini": 8,
+   "hari_ini": 10,
    "rata": 3.5
   },
   {
@@ -397,17 +397,39 @@
    "rata": 0.39
   }
  ],
- "lonjakan_nasional": [
-  {
-   "topik": "darurat",
-   "nama": "Bencana dan keadaan darurat",
-   "kemarin": 2,
-   "rata28": 6.2,
-   "rasio": 0.32,
-   "lonjakan": false
-  }
- ],
+ "lonjakan_nasional": [],
  "hari_riwayat": 28,
  "gempa_darurat": [],
- "hoaks_terbaru": []
+ "hoaks_terbaru": [
+  {
+   "judul": "[SALAH] Foto Aktivitas Pertambangan di Taman Nasional Ujung Kulon",
+   "url": "https://turnbackhoax.id/articles/37735-salah-foto-aktivitas-pertambangan-di-taman-nasional-ujung-kulon",
+   "terbit": null
+  },
+  {
+   "judul": "[SALAH] Seskab Teddy Tinggalkan Istana Awal Desember 2026",
+   "url": "https://turnbackhoax.id/articles/37733-salah-seskab-teddy-tinggalkan-istana-awal-desember-2026",
+   "terbit": null
+  },
+  {
+   "judul": "[SALAH] Singapura Menyuap MSCI Demi Jatuhkan IHSG",
+   "url": "https://turnbackhoax.id/articles/37731-salah-singapura-menyuap-msci-demi-jatuhkan-ihsg",
+   "terbit": null
+  },
+  {
+   "judul": "[SALAH] Aksi Demo Memanas di Jakarta",
+   "url": "https://turnbackhoax.id/articles/37730-salah-aksi-demo-memanas-di-jakarta",
+   "terbit": null
+  },
+  {
+   "judul": "[SALAH] Video Ribuan Perantau Tinggalkan Papua Usai Kerusuhan",
+   "url": "https://turnbackhoax.id/articles/37726-salah-video-ribuan-perantau-tinggalkan-papua-usai-kerusuhan",
+   "terbit": null
+  },
+  {
+   "judul": "[BELUM TERBUKTI] Tanaman Tempuyung Dapat Mengobati Gangguan Pendengaran",
+   "url": "https://turnbackhoax.id/articles/37725-belum-terbukti-tanaman-tempuyung-dapat-mengobati-gangguan-pendengaran",
+   "terbit": null
+  }
+ ]
 }
