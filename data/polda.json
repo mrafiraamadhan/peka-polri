@@ -1,9 +1,9 @@
 {
- "diperbarui_utc": "2026-12-18T18:33:24Z",
+ "diperbarui_utc": "2026-12-18T19:24:55Z",
  "jendela_hari": 30,
  "hari_riwayat": 28,
  "arsip_sejak_utc": "2026-10-27T13:00:00Z",
- "kasus_tanpa_polda": 5482,
+ "kasus_tanpa_polda": 5481,
  "polda": [
   {
    "polda": "Polda Jawa Timur",
@@ -16,7 +16,7 @@
    "persen_tanggap": 23.8,
    "tanggap": 473,
    "jalur_khusus": 32,
-   "melewati_batas": 250,
+   "melewati_batas": 251,
    "median_jeda_jam": 14.4,
    "n_jeda": 105,
    "topik_teratas": [
@@ -68,7 +68,7 @@
    "provinsi": [
     "32"
    ],
-   "kasus": 638,
+   "kasus": 637,
    "perlu": 235,
    "perlu_tanggap": 46,
    "persen_tanggap": 19.6,
@@ -80,7 +80,7 @@
    "topik_teratas": [
     [
      "darurat",
-     191
+     190
     ],
     [
      "jalanan",
@@ -103,7 +103,7 @@
    "persen_tanggap": 20.6,
    "tanggap": 294,
    "jalur_khusus": 11,
-   "melewati_batas": 126,
+   "melewati_batas": 127,
    "median_jeda_jam": 19.0,
    "n_jeda": 41,
    "topik_teratas": [
@@ -155,7 +155,7 @@
    "provinsi": [
     "12"
    ],
-   "kasus": 460,
+   "kasus": 461,
    "perlu": 168,
    "perlu_tanggap": 30,
    "persen_tanggap": 17.9,
@@ -175,7 +175,7 @@
     ],
     [
      "darurat",
-     79
+     80
     ]
    ]
   },
@@ -300,11 +300,11 @@
    "provinsi": [
     "18"
    ],
-   "kasus": 211,
+   "kasus": 212,
    "perlu": 85,
    "perlu_tanggap": 9,
    "persen_tanggap": 10.6,
-   "tanggap": 112,
+   "tanggap": 113,
    "jalur_khusus": 12,
    "melewati_batas": 53,
    "median_jeda_jam": 22.0,
@@ -316,7 +316,7 @@
     ],
     [
      "narkoba",
-     44
+     45
     ],
     [
      "darurat",
@@ -412,6 +412,35 @@
    ]
   },
   {
+   "polda": "Polda Bali",
+   "provinsi": [
+    "51"
+   ],
+   "kasus": 201,
+   "perlu": 63,
+   "perlu_tanggap": 6,
+   "persen_tanggap": 9.5,
+   "tanggap": 82,
+   "jalur_khusus": 1,
+   "melewati_batas": 51,
+   "median_jeda_jam": 9.2,
+   "n_jeda": 6,
+   "topik_teratas": [
+    [
+     "darurat",
+     67
+    ],
+    [
+     "jalanan",
+     46
+    ],
+    [
+     "narkoba",
+     44
+    ]
+   ]
+  },
+  {
    "polda": "Polda Kepulauan Riau",
    "provinsi": [
     "21"
@@ -437,35 +466,6 @@
     [
      "perempuan_anak",
      17
-    ]
-   ]
-  },
-  {
-   "polda": "Polda Bali",
-   "provinsi": [
-    "51"
-   ],
-   "kasus": 200,
-   "perlu": 62,
-   "perlu_tanggap": 6,
-   "persen_tanggap": 9.7,
-   "tanggap": 82,
-   "jalur_khusus": 1,
-   "melewati_batas": 51,
-   "median_jeda_jam": 9.2,
-   "n_jeda": 6,
-   "topik_teratas": [
-    [
-     "darurat",
-     67
-    ],
-    [
-     "jalanan",
-     46
-    ],
-    [
-     "narkoba",
-     44
     ]
    ]
   },
@@ -1275,29 +1275,6 @@
    "penanggung_jawab": "Kasat Binmas Polrestabes Surabaya bersama pemerintah daerah"
   },
   {
-   "kode_kab": "3271",
-   "kabkota": "Kota Bogor",
-   "kode_prov": "32",
-   "provinsi": "Jawa Barat",
-   "polda": "Polda Jawa Barat",
-   "polres": "Polresta Bogor Kota",
-   "topik": "darurat",
-   "nama": "Bencana dan keadaan darurat",
-   "kejadian": 7,
-   "kasus": 22,
-   "tanggal": [
-    "2026-11-19",
-    "2026-11-23",
-    "2026-11-28",
-    "2026-12-04",
-    "2026-12-09",
-    "2026-12-13",
-    "2026-12-17"
-   ],
-   "kejadian_ditanggapi": 4,
-   "penanggung_jawab": "Kasat Binmas Polresta Bogor Kota bersama pemerintah daerah"
-  },
-  {
    "kode_kab": "1212",
    "kabkota": "Kabupaten Deli Serdang",
    "kode_prov": "12",
@@ -1661,6 +1638,28 @@
    ],
    "kejadian_ditanggapi": 5,
    "penanggung_jawab": "Kasat Binmas Polres Metro Jakarta Selatan bersama pemerintah daerah"
+  },
+  {
+   "kode_kab": "3271",
+   "kabkota": "Kota Bogor",
+   "kode_prov": "32",
+   "provinsi": "Jawa Barat",
+   "polda": "Polda Jawa Barat",
+   "polres": "Polresta Bogor Kota",
+   "topik": "darurat",
+   "nama": "Bencana dan keadaan darurat",
+   "kejadian": 6,
+   "kasus": 21,
+   "tanggal": [
+    "2026-11-23",
+    "2026-11-28",
+    "2026-12-04",
+    "2026-12-09",
+    "2026-12-13",
+    "2026-12-17"
+   ],
+   "kejadian_ditanggapi": 4,
+   "penanggung_jawab": "Kasat Binmas Polresta Bogor Kota bersama pemerintah daerah"
   },
   {
    "kode_kab": "3275",
@@ -2103,6 +2102,28 @@
    "penanggung_jawab": "Kasat Binmas Polresta Mataram bersama pemerintah daerah"
   },
   {
+   "kode_kab": "1872",
+   "kabkota": "Kota Metro",
+   "kode_prov": "18",
+   "provinsi": "Lampung",
+   "polda": "Polda Lampung",
+   "polres": "Polres Metro",
+   "topik": "narkoba",
+   "nama": "Narkoba",
+   "kejadian": 6,
+   "kasus": 11,
+   "tanggal": [
+    "2026-11-23",
+    "2026-11-26",
+    "2026-12-01",
+    "2026-12-08",
+    "2026-12-14",
+    "2026-12-19"
+   ],
+   "kejadian_ditanggapi": 6,
+   "penanggung_jawab": "Kasat Binmas Polres Metro bersama pemerintah daerah"
+  },
+  {
    "kode_kab": "6271",
    "kabkota": "Kota Palangka Raya",
    "kode_prov": "62",
@@ -2429,27 +2450,6 @@
    ],
    "kejadian_ditanggapi": 3,
    "penanggung_jawab": "Kasat Binmas Polres Bener Meriah bersama pemerintah daerah"
-  },
-  {
-   "kode_kab": "7471",
-   "kabkota": "Kota Kendari",
-   "kode_prov": "74",
-   "provinsi": "Sulawesi Tenggara",
-   "polda": "Polda Sulawesi Tenggara",
-   "polres": "Polresta Kendari",
-   "topik": "konflik",
-   "nama": "Konflik dan kerumunan",
-   "kejadian": 5,
-   "kasus": 21,
-   "tanggal": [
-    "2026-11-26",
-    "2026-12-01",
-    "2026-12-04",
-    "2026-12-07",
-    "2026-12-11"
-   ],
-   "kejadian_ditanggapi": 5,
-   "penanggung_jawab": "Kasat Binmas Polresta Kendari bersama pemerintah daerah"
   }
  ],
  "aturan_rawan": {
