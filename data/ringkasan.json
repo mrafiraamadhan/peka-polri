@@ -1,5 +1,5 @@
 {
- "diperbarui_utc": "2026-12-18T19:24:55Z",
+ "diperbarui_utc": "2026-12-18T20:16:53Z",
  "versi_aturan": "2026-10-31",
  "jalur_khusus_jenis": {
   "anggota": 42,
@@ -12,10 +12,10 @@
   "DARURAT": 2,
   "JALUR KHUSUS": 55,
   "TINDAK": 76,
-  "PANTAU": 223,
-  "TERCATAT": 1320
+  "PANTAU": 224,
+  "TERCATAT": 1323
  },
- "kasus_aktif": 1676,
+ "kasus_aktif": 1680,
  "topik": {
   "anggota": {
    "nama": "Perilaku anggota",
@@ -35,7 +35,7 @@
   },
   "jalanan": {
    "nama": "Kejahatan jalanan",
-   "kasus": 295
+   "kasus": 296
   },
   "konflik": {
    "nama": "Konflik dan kerumunan",
@@ -43,7 +43,7 @@
   },
   "lalulintas": {
    "nama": "Lalu lintas",
-   "kasus": 78
+   "kasus": 80
   },
   "layanan": {
    "nama": "Layanan kepolisian",
@@ -51,7 +51,7 @@
   },
   "darurat": {
    "nama": "Bencana dan keadaan darurat",
-   "kasus": 465
+   "kasus": 466
   }
  },
  "provinsi": {
@@ -68,7 +68,7 @@
    "polda": "Polda Jawa Timur",
    "JALUR KHUSUS": 4,
    "TINDAK": 17,
-   "PANTAU": 21,
+   "PANTAU": 22,
    "TERCATAT": 94
   },
   "94": {
@@ -319,36 +319,36 @@
    "sumber": 2
   },
   "pilah": {
-   "relevan": 9,
-   "sudah_ada": 898,
+   "relevan": 13,
+   "sudah_ada": 894,
    "hoaks": 0,
-   "tidak_relevan": 0,
-   "bukan_kejadian": 3,
-   "luar_negeri": 0,
-   "kasus_baru": 2,
-   "digabung": 7
+   "tidak_relevan": 1,
+   "bukan_kejadian": 1,
+   "luar_negeri": 1,
+   "kasus_baru": 5,
+   "digabung": 8
   },
   "timbang": {
    "DARURAT": 2,
    "JALUR KHUSUS": 55,
    "TINDAK": 76,
-   "PANTAU": 223,
-   "TERCATAT": 1320
+   "PANTAU": 224,
+   "TERCATAT": 1323
   },
   "teruskan": {
    "polda": 36,
-   "kasus": 356
+   "kasus": 357
   },
   "kabarkan": {
-   "tanggapan_terlihat": 698,
-   "kasus": 1676,
-   "tanggapan_sejak_berita_pertama": 578,
+   "tanggapan_terlihat": 699,
+   "kasus": 1680,
+   "tanggapan_sejak_berita_pertama": 579,
    "median_jeda_jam": 17.1,
    "n_jeda": 120,
    "melewati_batas": 187
   },
   "arsipkan": {
-   "baris": 22198,
+   "baris": 22203,
    "dikoreksi": 77,
    "bulan": 3,
    "hari_riwayat": 28
