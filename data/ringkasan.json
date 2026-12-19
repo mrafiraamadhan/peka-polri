@@ -1,5 +1,5 @@
 {
- "diperbarui_utc": "2026-12-19T19:33:40Z",
+ "diperbarui_utc": "2026-12-19T20:14:49Z",
  "versi_aturan": "2026-10-31",
  "jalur_khusus_jenis": {
   "perkara": 11,
@@ -11,10 +11,10 @@
   "DARURAT": 0,
   "JALUR KHUSUS": 26,
   "TINDAK": 64,
-  "PANTAU": 250,
-  "TERCATAT": 1201
+  "PANTAU": 248,
+  "TERCATAT": 1202
  },
- "kasus_aktif": 1541,
+ "kasus_aktif": 1540,
  "topik": {
   "anggota": {
    "nama": "Perilaku anggota",
@@ -50,7 +50,7 @@
   },
   "darurat": {
    "nama": "Bencana dan keadaan darurat",
-   "kasus": 464
+   "kasus": 463
   }
  },
  "provinsi": {
@@ -60,7 +60,7 @@
    "JALUR KHUSUS": 2,
    "TINDAK": 13,
    "PANTAU": 21,
-   "TERCATAT": 90
+   "TERCATAT": 91
   },
   "64": {
    "nama": "Kalimantan Timur",
@@ -89,7 +89,7 @@
    "polda": "Polda Metro Jaya",
    "JALUR KHUSUS": 3,
    "TINDAK": 1,
-   "PANTAU": 58,
+   "PANTAU": 57,
    "TERCATAT": 23
   },
   "81": {
@@ -248,7 +248,7 @@
   "94": {
    "nama": "Papua",
    "polda": "Polda Papua",
-   "PANTAU": 18,
+   "PANTAU": 17,
    "TERCATAT": 8
   },
   "75": {
@@ -307,39 +307,39 @@
  "langkah": {
   "dengar": {
    "artikel": 906,
-   "sumber": 4
+   "sumber": 3
   },
   "pilah": {
-   "relevan": 7,
-   "sudah_ada": 895,
+   "relevan": 2,
+   "sudah_ada": 902,
    "hoaks": 0,
-   "tidak_relevan": 3,
-   "bukan_kejadian": 1,
+   "tidak_relevan": 0,
+   "bukan_kejadian": 2,
    "luar_negeri": 0,
-   "kasus_baru": 4,
-   "digabung": 3
+   "kasus_baru": 1,
+   "digabung": 1
   },
   "timbang": {
    "DARURAT": 0,
    "JALUR KHUSUS": 26,
    "TINDAK": 64,
-   "PANTAU": 250,
-   "TERCATAT": 1201
+   "PANTAU": 248,
+   "TERCATAT": 1202
   },
   "teruskan": {
    "polda": 36,
-   "kasus": 340
+   "kasus": 338
   },
   "kabarkan": {
-   "tanggapan_terlihat": 615,
-   "kasus": 1541,
-   "tanggapan_sejak_berita_pertama": 512,
+   "tanggapan_terlihat": 616,
+   "kasus": 1540,
+   "tanggapan_sejak_berita_pertama": 513,
    "median_jeda_jam": 18.8,
    "n_jeda": 103,
-   "melewati_batas": 188
+   "melewati_batas": 186
   },
   "arsipkan": {
-   "baris": 22611,
+   "baris": 22612,
    "dikoreksi": 77,
    "bulan": 3,
    "hari_riwayat": 28
@@ -371,16 +371,7 @@
    "rata": 1.32
   }
  ],
- "lonjakan_nasional": [
-  {
-   "topik": "jalanan",
-   "nama": "Kejahatan jalanan",
-   "kemarin": 0,
-   "rata28": 0.6,
-   "rasio": 0.0,
-   "lonjakan": false
-  }
- ],
+ "lonjakan_nasional": [],
  "hari_riwayat": 28,
  "gempa_darurat": [],
  "hoaks_terbaru": [
