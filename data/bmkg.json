@@ -1,17 +1,28 @@
 {
- "diperbarui_utc": "2026-12-19T06:14:30Z",
+ "diperbarui_utc": "2026-12-19T07:06:13Z",
  "terbaru": {
   "waktu_utc": "2026-12-19T06:03:03Z",
   "magnitudo": 5.9,
   "kedalaman": "15 km",
-  "wilayah": "201 km BaratDaya SERAMBAGIANTIMUR-MALUKU",
-  "potensi": "Tidak berpotensi tsunami",
-  "dirasakan": "",
+  "wilayah": "Pusat gempa berada di laut 201 km barat daya Seram Bagian Timur",
+  "potensi": "Gempa ini dirasakan untuk diteruskan pada masyarakat",
+  "dirasakan": "II-III Banda",
   "koordinat": "-4.92,130.44",
   "prov": "Maluku",
   "kode_prov": "81"
  },
  "dirasakan": [
+  {
+   "waktu_utc": "2026-12-19T06:03:03Z",
+   "magnitudo": 5.9,
+   "kedalaman": "15 km",
+   "wilayah": "Pusat gempa berada di laut 201 km barat daya Seram Bagian Timur",
+   "potensi": null,
+   "dirasakan": "II-III Banda",
+   "koordinat": "-4.92,130.44",
+   "prov": "Maluku",
+   "kode_prov": "81"
+  },
   {
    "waktu_utc": "2026-12-18T11:39:42Z",
    "magnitudo": 3.1,
@@ -165,17 +176,6 @@
    "koordinat": "-8.89,111.44",
    "prov": "Jawa Timur",
    "kode_prov": "35"
-  },
-  {
-   "waktu_utc": "2026-12-09T12:03:12Z",
-   "magnitudo": 4.6,
-   "kedalaman": "8 km",
-   "wilayah": "Pusat gempa berada di laut 82 km Selatan Tanggamus",
-   "potensi": null,
-   "dirasakan": "II Bandar Lampung, II Pesawaran",
-   "koordinat": "-6.20,104.83",
-   "prov": "Lampung",
-   "kode_prov": "18"
   }
  ],
  "m5": [
