@@ -1,5 +1,5 @@
 {
- "diperbarui_utc": "2026-12-20T13:13:32Z",
+ "diperbarui_utc": "2026-12-20T14:05:09Z",
  "versi_aturan": "2026-10-31",
  "jalur_khusus_jenis": {
   "perkara": 10,
@@ -8,13 +8,13 @@
  "anggota_sudah_ditangani": 34,
  "jendela_jam": 72,
  "status": {
-  "DARURAT": 2,
+  "DARURAT": 4,
   "JALUR KHUSUS": 20,
   "TINDAK": 51,
-  "PANTAU": 232,
-  "TERCATAT": 1201
+  "PANTAU": 231,
+  "TERCATAT": 1195
  },
- "kasus_aktif": 1506,
+ "kasus_aktif": 1501,
  "topik": {
   "anggota": {
    "nama": "Perilaku anggota",
@@ -22,27 +22,27 @@
   },
   "perempuan_anak": {
    "nama": "Kekerasan terhadap perempuan dan anak",
-   "kasus": 116
+   "kasus": 114
   },
   "narkoba": {
    "nama": "Narkoba",
-   "kasus": 353
+   "kasus": 354
   },
   "penipuan": {
    "nama": "Penipuan dan kejahatan daring",
-   "kasus": 111
+   "kasus": 110
   },
   "jalanan": {
    "nama": "Kejahatan jalanan",
-   "kasus": 232
+   "kasus": 226
   },
   "konflik": {
    "nama": "Konflik dan kerumunan",
-   "kasus": 105
+   "kasus": 103
   },
   "lalulintas": {
    "nama": "Lalu lintas",
-   "kasus": 71
+   "kasus": 70
   },
   "layanan": {
    "nama": "Layanan kepolisian",
@@ -50,10 +50,19 @@
   },
   "darurat": {
    "nama": "Bencana dan keadaan darurat",
-   "kasus": 469
+   "kasus": 475
   }
  },
  "provinsi": {
+  "33": {
+   "nama": "Jawa Tengah",
+   "polda": "Polda Jawa Tengah",
+   "DARURAT": 1,
+   "JALUR KHUSUS": 1,
+   "TINDAK": 2,
+   "PANTAU": 10,
+   "TERCATAT": 35
+  },
   "64": {
    "nama": "Kalimantan Timur",
    "polda": "Polda Kalimantan Timur",
@@ -61,16 +70,16 @@
    "JALUR KHUSUS": 1,
    "TINDAK": 1,
    "PANTAU": 4,
-   "TERCATAT": 23
+   "TERCATAT": 22
   },
   "32": {
    "nama": "Jawa Barat",
    "polda": "Polda Jawa Barat",
-   "DARURAT": 1,
+   "DARURAT": 2,
    "JALUR KHUSUS": 2,
-   "TINDAK": 5,
-   "PANTAU": 8,
-   "TERCATAT": 79
+   "TINDAK": 4,
+   "PANTAU": 9,
+   "TERCATAT": 78
   },
   "35": {
    "nama": "Jawa Timur",
@@ -78,7 +87,7 @@
    "JALUR KHUSUS": 5,
    "TINDAK": 11,
    "PANTAU": 19,
-   "TERCATAT": 102
+   "TERCATAT": 100
   },
   "12": {
    "nama": "Sumatera Utara",
@@ -95,14 +104,6 @@
    "TINDAK": 4,
    "PANTAU": 6,
    "TERCATAT": 20
-  },
-  "33": {
-   "nama": "Jawa Tengah",
-   "polda": "Polda Jawa Tengah",
-   "JALUR KHUSUS": 1,
-   "TINDAK": 2,
-   "PANTAU": 11,
-   "TERCATAT": 38
   },
   "53": {
    "nama": "Nusa Tenggara Timur",
@@ -123,8 +124,8 @@
   "51": {
    "nama": "Bali",
    "polda": "Polda Bali",
-   "TINDAK": 3,
-   "PANTAU": 9,
+   "TINDAK": 4,
+   "PANTAU": 8,
    "TERCATAT": 16
   },
   "62": {
@@ -139,21 +140,21 @@
    "polda": "Polda Banten",
    "TINDAK": 2,
    "PANTAU": 5,
-   "TERCATAT": 27
+   "TERCATAT": 28
   },
   "18": {
    "nama": "Lampung",
    "polda": "Polda Lampung",
    "TINDAK": 4,
    "PANTAU": 11,
-   "TERCATAT": 15
+   "TERCATAT": 16
   },
   "61": {
    "nama": "Kalimantan Barat",
    "polda": "Polda Kalimantan Barat",
    "TINDAK": 1,
    "PANTAU": 5,
-   "TERCATAT": 10
+   "TERCATAT": 9
   },
   "11": {
    "nama": "Aceh",
@@ -193,20 +194,20 @@
    "polda": "Polda Kalimantan Selatan",
    "TINDAK": 1,
    "PANTAU": 2,
-   "TERCATAT": 12
+   "TERCATAT": 13
   },
   "16": {
    "nama": "Sumatera Selatan",
    "polda": "Polda Sumatera Selatan",
    "TINDAK": 1,
-   "PANTAU": 4,
-   "TERCATAT": 19
+   "PANTAU": 3,
+   "TERCATAT": 17
   },
   "31": {
    "nama": "DKI Jakarta",
    "polda": "Polda Metro Jaya",
    "TINDAK": 2,
-   "PANTAU": 70,
+   "PANTAU": 71,
    "TERCATAT": 33
   },
   "19": {
@@ -305,40 +306,40 @@
  },
  "langkah": {
   "dengar": {
-   "artikel": 876,
-   "sumber": 2
+   "artikel": 874,
+   "sumber": 3
   },
   "pilah": {
-   "relevan": 57,
-   "sudah_ada": 794,
+   "relevan": 34,
+   "sudah_ada": 822,
    "hoaks": 1,
-   "tidak_relevan": 5,
-   "bukan_kejadian": 18,
-   "luar_negeri": 1,
-   "kasus_baru": 22,
-   "digabung": 35
+   "tidak_relevan": 1,
+   "bukan_kejadian": 16,
+   "luar_negeri": 0,
+   "kasus_baru": 14,
+   "digabung": 20
   },
   "timbang": {
-   "DARURAT": 2,
+   "DARURAT": 4,
    "JALUR KHUSUS": 20,
    "TINDAK": 51,
-   "PANTAU": 232,
-   "TERCATAT": 1201
+   "PANTAU": 231,
+   "TERCATAT": 1195
   },
   "teruskan": {
    "polda": 35,
-   "kasus": 305
+   "kasus": 306
   },
   "kabarkan": {
-   "tanggapan_terlihat": 622,
-   "kasus": 1506,
-   "tanggapan_sejak_berita_pertama": 526,
-   "median_jeda_jam": 17.0,
-   "n_jeda": 96,
-   "melewati_batas": 176
+   "tanggapan_terlihat": 616,
+   "kasus": 1501,
+   "tanggapan_sejak_berita_pertama": 518,
+   "median_jeda_jam": 15.9,
+   "n_jeda": 98,
+   "melewati_batas": 180
   },
   "arsipkan": {
-   "baris": 22958,
+   "baris": 22972,
    "dikoreksi": 77,
    "bulan": 3,
    "hari_riwayat": 28
@@ -365,5 +366,36 @@
  "lonjakan_nasional": [],
  "hari_riwayat": 28,
  "gempa_darurat": [],
- "hoaks_terbaru": []
+ "hoaks_terbaru": [
+  {
+   "judul": "[PENIPUAN] Rekrutmen Tenaga Pendamping Masyarakat Program Bedah Rumah",
+   "url": "https://turnbackhoax.id/articles/37752-penipuan-rekrutmen-tenaga-pendamping-masyarakat-program-bedah-rumah",
+   "terbit": null
+  },
+  {
+   "judul": "[SALAH] Purbaya Diangkat Menjadi Sekjen PSI",
+   "url": "https://turnbackhoax.id/articles/37749-salah-purbaya-diangkat-menjadi-sekjen-psi",
+   "terbit": null
+  },
+  {
+   "judul": "[SALAH] Foto Anies Baswedan Penuhi Panggilan Polda Metro Jaya karena Terseret Kasus Penyadapan Prabowo",
+   "url": "https://turnbackhoax.id/articles/37748-salah-foto-anies-baswedan-penuhi-panggilan-polda-metro-jaya-karena-terseret-kasus-penyadapan-prabowo",
+   "terbit": null
+  },
+  {
+   "judul": "[SALAH] Menkeu Suahasil Usulkan Pajak Mobil Listrik Mulai 2029",
+   "url": "https://turnbackhoax.id/articles/37741-salah-menkeu-suahasil-usulkan-pajak-mobil-listrik-mulai-2029",
+   "terbit": null
+  },
+  {
+   "judul": "[SALAH] Video “Guru Pamit Tinggalkan Papua pada Desember 2026”",
+   "url": "https://turnbackhoax.id/articles/37740-salah-video-guru-pamit-tinggalkan-papua-pada-desember-2026",
+   "terbit": null
+  },
+  {
+   "judul": "[SALAH] Foto Aktivitas Pertambangan di Taman Nasional Ujung Kulon",
+   "url": "https://turnbackhoax.id/articles/37735-salah-foto-aktivitas-pertambangan-di-taman-nasional-ujung-kulon",
+   "terbit": null
+  }
+ ]
 }
