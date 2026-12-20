@@ -1,20 +1,20 @@
 {
- "diperbarui_utc": "2026-12-20T19:18:28Z",
+ "diperbarui_utc": "2026-12-20T20:09:48Z",
  "jendela_hari": 30,
  "hari_riwayat": 28,
  "arsip_sejak_utc": "2026-10-27T13:00:00Z",
- "kasus_tanpa_polda": 5469,
+ "kasus_tanpa_polda": 5474,
  "polda": [
   {
    "polda": "Polda Jawa Timur",
    "provinsi": [
     "35"
    ],
-   "kasus": 923,
+   "kasus": 924,
    "perlu": 438,
    "perlu_tanggap": 104,
    "persen_tanggap": 23.7,
-   "tanggap": 465,
+   "tanggap": 466,
    "jalur_khusus": 35,
    "melewati_batas": 260,
    "median_jeda_jam": 15.5,
@@ -30,7 +30,7 @@
     ],
     [
      "narkoba",
-     111
+     112
     ]
    ]
   },
@@ -68,19 +68,19 @@
    "provinsi": [
     "31"
    ],
-   "kasus": 681,
-   "perlu": 275,
+   "kasus": 683,
+   "perlu": 276,
    "perlu_tanggap": 45,
-   "persen_tanggap": 16.4,
-   "tanggap": 310,
+   "persen_tanggap": 16.3,
+   "tanggap": 311,
    "jalur_khusus": 12,
-   "melewati_batas": 176,
+   "melewati_batas": 175,
    "median_jeda_jam": 17.1,
    "n_jeda": 45,
    "topik_teratas": [
     [
      "darurat",
-     254
+     255
     ],
     [
      "jalanan",
@@ -97,7 +97,7 @@
    "provinsi": [
     "32"
    ],
-   "kasus": 646,
+   "kasus": 647,
    "perlu": 239,
    "perlu_tanggap": 47,
    "persen_tanggap": 19.7,
@@ -109,7 +109,7 @@
    "topik_teratas": [
     [
      "darurat",
-     199
+     200
     ],
     [
      "jalanan",
@@ -155,11 +155,11 @@
    "provinsi": [
     "12"
    ],
-   "kasus": 466,
+   "kasus": 465,
    "perlu": 175,
    "perlu_tanggap": 31,
    "persen_tanggap": 17.7,
-   "tanggap": 249,
+   "tanggap": 248,
    "jalur_khusus": 22,
    "melewati_batas": 107,
    "median_jeda_jam": 23.5,
@@ -171,7 +171,7 @@
     ],
     [
      "jalanan",
-     102
+     101
     ],
     [
      "darurat",
@@ -184,19 +184,19 @@
    "provinsi": [
     "64"
    ],
-   "kasus": 315,
-   "perlu": 119,
+   "kasus": 316,
+   "perlu": 118,
    "perlu_tanggap": 32,
-   "persen_tanggap": 26.9,
-   "tanggap": 177,
+   "persen_tanggap": 27.1,
+   "tanggap": 178,
    "jalur_khusus": 17,
-   "melewati_batas": 75,
+   "melewati_batas": 74,
    "median_jeda_jam": 9.3,
    "n_jeda": 32,
    "topik_teratas": [
     [
      "narkoba",
-     147
+     148
     ],
     [
      "darurat",
@@ -300,11 +300,11 @@
    "provinsi": [
     "11"
    ],
-   "kasus": 324,
+   "kasus": 325,
    "perlu": 83,
    "perlu_tanggap": 18,
    "persen_tanggap": 21.7,
-   "tanggap": 120,
+   "tanggap": 121,
    "jalur_khusus": 18,
    "melewati_batas": 52,
    "median_jeda_jam": 6.0,
@@ -445,7 +445,7 @@
    "provinsi": [
     "21"
    ],
-   "kasus": 150,
+   "kasus": 151,
    "perlu": 67,
    "perlu_tanggap": 13,
    "persen_tanggap": 19.4,
@@ -1715,6 +1715,29 @@
    "penanggung_jawab": "Kasat Binmas Polresta Samarinda bersama pemerintah daerah"
   },
   {
+   "kode_kab": "3174",
+   "kabkota": "Kota Jakarta Barat",
+   "kode_prov": "31",
+   "provinsi": "DKI Jakarta",
+   "polda": "Polda Metro Jaya",
+   "polres": "Polres Metro Jakarta Barat",
+   "topik": "darurat",
+   "nama": "Bencana dan keadaan darurat",
+   "kejadian": 7,
+   "kasus": 10,
+   "tanggal": [
+    "2026-11-21",
+    "2026-11-25",
+    "2026-11-30",
+    "2026-12-05",
+    "2026-12-08",
+    "2026-12-15",
+    "2026-12-20"
+   ],
+   "kejadian_ditanggapi": 1,
+   "penanggung_jawab": "Kasat Binmas Polres Metro Jakarta Barat bersama pemerintah daerah"
+  },
+  {
    "kode_kab": "3604",
    "kabkota": "Kabupaten Serang",
    "kode_prov": "36",
@@ -2263,28 +2286,6 @@
    ],
    "kejadian_ditanggapi": 0,
    "penanggung_jawab": "Kasat Binmas Polres Karawang bersama pemerintah daerah"
-  },
-  {
-   "kode_kab": "3174",
-   "kabkota": "Kota Jakarta Barat",
-   "kode_prov": "31",
-   "provinsi": "DKI Jakarta",
-   "polda": "Polda Metro Jaya",
-   "polres": "Polres Metro Jakarta Barat",
-   "topik": "darurat",
-   "nama": "Bencana dan keadaan darurat",
-   "kejadian": 6,
-   "kasus": 9,
-   "tanggal": [
-    "2026-11-21",
-    "2026-11-25",
-    "2026-11-30",
-    "2026-12-05",
-    "2026-12-08",
-    "2026-12-15"
-   ],
-   "kejadian_ditanggapi": 1,
-   "penanggung_jawab": "Kasat Binmas Polres Metro Jakarta Barat bersama pemerintah daerah"
   },
   {
    "kode_kab": "3173",
