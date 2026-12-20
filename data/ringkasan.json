@@ -1,44 +1,44 @@
 {
- "diperbarui_utc": "2026-12-20T05:19:34Z",
+ "diperbarui_utc": "2026-12-20T06:11:03Z",
  "versi_aturan": "2026-10-31",
  "jalur_khusus_jenis": {
   "perkara": 12,
-  "anggota": 13
+  "anggota": 14
  },
  "anggota_sudah_ditangani": 36,
  "jendela_jam": 72,
  "status": {
   "DARURAT": 0,
-  "JALUR KHUSUS": 25,
-  "TINDAK": 57,
-  "PANTAU": 242,
-  "TERCATAT": 1180
+  "JALUR KHUSUS": 26,
+  "TINDAK": 60,
+  "PANTAU": 231,
+  "TERCATAT": 1191
  },
- "kasus_aktif": 1504,
+ "kasus_aktif": 1508,
  "topik": {
   "anggota": {
    "nama": "Perilaku anggota",
-   "kasus": 52
+   "kasus": 53
   },
   "perempuan_anak": {
    "nama": "Kekerasan terhadap perempuan dan anak",
-   "kasus": 116
+   "kasus": 114
   },
   "narkoba": {
    "nama": "Narkoba",
-   "kasus": 354
+   "kasus": 352
   },
   "penipuan": {
    "nama": "Penipuan dan kejahatan daring",
-   "kasus": 107
+   "kasus": 108
   },
   "jalanan": {
    "nama": "Kejahatan jalanan",
-   "kasus": 246
+   "kasus": 248
   },
   "konflik": {
    "nama": "Konflik dan kerumunan",
-   "kasus": 106
+   "kasus": 108
   },
   "lalulintas": {
    "nama": "Lalu lintas",
@@ -50,7 +50,7 @@
   },
   "darurat": {
    "nama": "Bencana dan keadaan darurat",
-   "kasus": 448
+   "kasus": 450
   }
  },
  "provinsi": {
@@ -58,8 +58,8 @@
    "nama": "Jawa Timur",
    "polda": "Polda Jawa Timur",
    "JALUR KHUSUS": 3,
-   "TINDAK": 13,
-   "PANTAU": 17,
+   "TINDAK": 14,
+   "PANTAU": 18,
    "TERCATAT": 95
   },
   "64": {
@@ -67,8 +67,8 @@
    "polda": "Polda Kalimantan Timur",
    "JALUR KHUSUS": 2,
    "TINDAK": 1,
-   "PANTAU": 5,
-   "TERCATAT": 28
+   "PANTAU": 6,
+   "TERCATAT": 27
   },
   "82": {
    "nama": "Maluku Utara",
@@ -81,8 +81,8 @@
    "polda": "Polda Sumatera Utara",
    "JALUR KHUSUS": 4,
    "TINDAK": 4,
-   "PANTAU": 27,
-   "TERCATAT": 27
+   "PANTAU": 13,
+   "TERCATAT": 41
   },
   "81": {
    "nama": "Maluku",
@@ -96,14 +96,14 @@
    "polda": "Polda Metro Jaya",
    "JALUR KHUSUS": 1,
    "TINDAK": 3,
-   "PANTAU": 61,
-   "TERCATAT": 25
+   "PANTAU": 62,
+   "TERCATAT": 26
   },
   "32": {
    "nama": "Jawa Barat",
    "polda": "Polda Jawa Barat",
    "JALUR KHUSUS": 2,
-   "TINDAK": 9,
+   "TINDAK": 8,
    "PANTAU": 9,
    "TERCATAT": 72
   },
@@ -129,7 +129,7 @@
    "JALUR KHUSUS": 1,
    "TINDAK": 2,
    "PANTAU": 4,
-   "TERCATAT": 18
+   "TERCATAT": 17
   },
   "52": {
    "nama": "Nusa Tenggara Barat",
@@ -148,7 +148,7 @@
   "36": {
    "nama": "Banten",
    "polda": "Polda Banten",
-   "TINDAK": 2,
+   "TINDAK": 3,
    "PANTAU": 6,
    "TERCATAT": 31
   },
@@ -156,14 +156,14 @@
    "nama": "Jawa Tengah",
    "polda": "Polda Jawa Tengah",
    "TINDAK": 1,
-   "PANTAU": 10,
+   "PANTAU": 11,
    "TERCATAT": 38
   },
   "18": {
    "nama": "Lampung",
    "polda": "Polda Lampung",
    "TINDAK": 4,
-   "PANTAU": 11,
+   "PANTAU": 12,
    "TERCATAT": 15
   },
   "61": {
@@ -180,40 +180,40 @@
    "PANTAU": 6,
    "TERCATAT": 8
   },
+  "34": {
+   "nama": "DI Yogyakarta",
+   "polda": "Polda DI Yogyakarta",
+   "TINDAK": 1,
+   "PANTAU": 5,
+   "TERCATAT": 10
+  },
   "14": {
    "nama": "Riau",
    "polda": "Polda Riau",
    "TINDAK": 1,
    "PANTAU": 1,
-   "TERCATAT": 20
-  },
-  "19": {
-   "nama": "Kepulauan Bangka Belitung",
-   "polda": "Polda Kepulauan Bangka Belitung",
-   "TINDAK": 1,
-   "PANTAU": 4,
-   "TERCATAT": 10
+   "TERCATAT": 19
   },
   "13": {
    "nama": "Sumatera Barat",
    "polda": "Polda Sumatera Barat",
-   "TINDAK": 1,
+   "TINDAK": 2,
    "PANTAU": 1,
    "TERCATAT": 41
+  },
+  "19": {
+   "nama": "Kepulauan Bangka Belitung",
+   "polda": "Polda Kepulauan Bangka Belitung",
+   "TINDAK": 2,
+   "PANTAU": 4,
+   "TERCATAT": 10
   },
   "63": {
    "nama": "Kalimantan Selatan",
    "polda": "Polda Kalimantan Selatan",
    "TINDAK": 1,
    "PANTAU": 3,
-   "TERCATAT": 13
-  },
-  "34": {
-   "nama": "DI Yogyakarta",
-   "polda": "Polda DI Yogyakarta",
-   "TINDAK": 1,
-   "PANTAU": 5,
-   "TERCATAT": 9
+   "TERCATAT": 12
   },
   "16": {
    "nama": "Sumatera Selatan",
@@ -226,7 +226,7 @@
    "nama": "Papua Pegunungan",
    "polda": "Polda yang membawahi Papua Pegunungan",
    "TINDAK": 1,
-   "TERCATAT": 3
+   "TERCATAT": 2
   },
   "72": {
    "nama": "Sulawesi Tengah",
@@ -237,7 +237,7 @@
   "94": {
    "nama": "Papua",
    "polda": "Polda Papua",
-   "PANTAU": 19,
+   "PANTAU": 18,
    "TERCATAT": 7
   },
   "75": {
@@ -261,8 +261,8 @@
   "11": {
    "nama": "Aceh",
    "polda": "Polda Aceh",
-   "PANTAU": 4,
-   "TERCATAT": 16
+   "PANTAU": 3,
+   "TERCATAT": 17
   },
   "65": {
    "nama": "Kalimantan Utara",
@@ -280,7 +280,7 @@
    "nama": "Sulawesi Barat",
    "polda": "Polda Sulawesi Barat",
    "PANTAU": 2,
-   "TERCATAT": 10
+   "TERCATAT": 9
   },
   "92": {
    "nama": "Papua Barat Daya",
@@ -308,39 +308,39 @@
  "langkah": {
   "dengar": {
    "artikel": 903,
-   "sumber": 3
+   "sumber": 2
   },
   "pilah": {
-   "relevan": 50,
-   "sudah_ada": 826,
-   "hoaks": 0,
-   "tidak_relevan": 6,
-   "bukan_kejadian": 20,
+   "relevan": 43,
+   "sudah_ada": 841,
+   "hoaks": 1,
+   "tidak_relevan": 4,
+   "bukan_kejadian": 13,
    "luar_negeri": 1,
-   "kasus_baru": 29,
-   "digabung": 21
+   "kasus_baru": 23,
+   "digabung": 20
   },
   "timbang": {
    "DARURAT": 0,
-   "JALUR KHUSUS": 25,
-   "TINDAK": 57,
-   "PANTAU": 242,
-   "TERCATAT": 1180
+   "JALUR KHUSUS": 26,
+   "TINDAK": 60,
+   "PANTAU": 231,
+   "TERCATAT": 1191
   },
   "teruskan": {
    "polda": 36,
-   "kasus": 324
+   "kasus": 317
   },
   "kabarkan": {
-   "tanggapan_terlihat": 614,
-   "kasus": 1504,
+   "tanggapan_terlihat": 616,
+   "kasus": 1508,
    "tanggapan_sejak_berita_pertama": 519,
-   "median_jeda_jam": 18.8,
-   "n_jeda": 95,
-   "melewati_batas": 173
+   "median_jeda_jam": 18.0,
+   "n_jeda": 97,
+   "melewati_batas": 167
   },
   "arsipkan": {
-   "baris": 22764,
+   "baris": 22787,
    "dikoreksi": 77,
    "bulan": 3,
    "hari_riwayat": 28
@@ -352,59 +352,12 @@
    "prov": "DKI Jakarta",
    "topik": "darurat",
    "nama": "Bencana dan keadaan darurat",
-   "hari_ini": 24,
+   "hari_ini": 26,
    "rata": 5.54
-  },
-  {
-   "kode_prov": "12",
-   "prov": "Sumatera Utara",
-   "topik": "darurat",
-   "nama": "Bencana dan keadaan darurat",
-   "hari_ini": 7,
-   "rata": 3.0
-  },
-  {
-   "kode_prov": "31",
-   "prov": "DKI Jakarta",
-   "topik": "jalanan",
-   "nama": "Kejahatan jalanan",
-   "hari_ini": 7,
-   "rata": 3.0
   }
  ],
  "lonjakan_nasional": [],
  "hari_riwayat": 28,
  "gempa_darurat": [],
- "hoaks_terbaru": [
-  {
-   "judul": "[SALAH] Menkeu Suahasil Usulkan Pajak Mobil Listrik Mulai 2029",
-   "url": "https://turnbackhoax.id/articles/37741-salah-menkeu-suahasil-usulkan-pajak-mobil-listrik-mulai-2029",
-   "terbit": null
-  },
-  {
-   "judul": "[SALAH] Video “Guru Pamit Tinggalkan Papua pada Desember 2026”",
-   "url": "https://turnbackhoax.id/articles/37740-salah-video-guru-pamit-tinggalkan-papua-pada-desember-2026",
-   "terbit": null
-  },
-  {
-   "judul": "[SALAH] Foto Aktivitas Pertambangan di Taman Nasional Ujung Kulon",
-   "url": "https://turnbackhoax.id/articles/37735-salah-foto-aktivitas-pertambangan-di-taman-nasional-ujung-kulon",
-   "terbit": null
-  },
-  {
-   "judul": "[SALAH] Seskab Teddy Tinggalkan Istana Awal Desember 2026",
-   "url": "https://turnbackhoax.id/articles/37733-salah-seskab-teddy-tinggalkan-istana-awal-desember-2026",
-   "terbit": null
-  },
-  {
-   "judul": "[SALAH] Singapura Menyuap MSCI Demi Jatuhkan IHSG",
-   "url": "https://turnbackhoax.id/articles/37731-salah-singapura-menyuap-msci-demi-jatuhkan-ihsg",
-   "terbit": null
-  },
-  {
-   "judul": "[SALAH] Aksi Demo Memanas di Jakarta",
-   "url": "https://turnbackhoax.id/articles/37730-salah-aksi-demo-memanas-di-jakarta",
-   "terbit": null
-  }
- ]
+ "hoaks_terbaru": []
 }
