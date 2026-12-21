@@ -1,5 +1,5 @@
 {
- "diperbarui_utc": "2026-12-21T22:01:19Z",
+ "diperbarui_utc": "2026-12-21T22:37:00Z",
  "versi_aturan": "2026-10-31",
  "jalur_khusus_jenis": {
   "perkara": 8,
@@ -11,10 +11,10 @@
   "DARURAT": 1,
   "JALUR KHUSUS": 35,
   "TINDAK": 57,
-  "PANTAU": 182,
-  "TERCATAT": 1526
+  "PANTAU": 184,
+  "TERCATAT": 1528
  },
- "kasus_aktif": 1801,
+ "kasus_aktif": 1805,
  "topik": {
   "anggota": {
    "nama": "Perilaku anggota",
@@ -22,7 +22,7 @@
   },
   "perempuan_anak": {
    "nama": "Kekerasan terhadap perempuan dan anak",
-   "kasus": 151
+   "kasus": 152
   },
   "narkoba": {
    "nama": "Narkoba",
@@ -30,15 +30,15 @@
   },
   "penipuan": {
    "nama": "Penipuan dan kejahatan daring",
-   "kasus": 160
+   "kasus": 161
   },
   "jalanan": {
    "nama": "Kejahatan jalanan",
-   "kasus": 320
+   "kasus": 322
   },
   "konflik": {
    "nama": "Konflik dan kerumunan",
-   "kasus": 116
+   "kasus": 117
   },
   "lalulintas": {
    "nama": "Lalu lintas",
@@ -50,7 +50,7 @@
   },
   "darurat": {
    "nama": "Bencana dan keadaan darurat",
-   "kasus": 529
+   "kasus": 528
   }
  },
  "provinsi": {
@@ -68,8 +68,8 @@
    "polda": "Polda Jawa Timur",
    "JALUR KHUSUS": 4,
    "TINDAK": 6,
-   "PANTAU": 13,
-   "TERCATAT": 96
+   "PANTAU": 14,
+   "TERCATAT": 98
   },
   "12": {
    "nama": "Sumatera Utara",
@@ -107,7 +107,7 @@
    "polda": "Polda Sulawesi Selatan",
    "JALUR KHUSUS": 2,
    "TINDAK": 2,
-   "PANTAU": 4,
+   "PANTAU": 5,
    "TERCATAT": 13
   },
   "76": {
@@ -138,7 +138,7 @@
    "JALUR KHUSUS": 1,
    "TINDAK": 1,
    "PANTAU": 4,
-   "TERCATAT": 23
+   "TERCATAT": 22
   },
   "51": {
    "nama": "Bali",
@@ -193,7 +193,7 @@
    "polda": "Polda Riau",
    "TINDAK": 1,
    "PANTAU": 3,
-   "TERCATAT": 30
+   "TERCATAT": 31
   },
   "97": {
    "nama": "Papua Pegunungan",
@@ -207,7 +207,7 @@
    "polda": "Polda Metro Jaya",
    "TINDAK": 5,
    "PANTAU": 16,
-   "TERCATAT": 128
+   "TERCATAT": 129
   },
   "19": {
    "nama": "Kepulauan Bangka Belitung",
@@ -246,7 +246,7 @@
    "nama": "Papua",
    "polda": "Polda Papua",
    "PANTAU": 16,
-   "TERCATAT": 8
+   "TERCATAT": 7
   },
   "92": {
    "nama": "Papua Barat Daya",
@@ -310,40 +310,40 @@
  },
  "langkah": {
   "dengar": {
-   "artikel": 903,
-   "sumber": 4
+   "artikel": 902,
+   "sumber": 3
   },
   "pilah": {
-   "relevan": 9,
-   "sudah_ada": 889,
+   "relevan": 13,
+   "sudah_ada": 883,
    "hoaks": 0,
    "tidak_relevan": 0,
-   "bukan_kejadian": 2,
-   "luar_negeri": 3,
-   "kasus_baru": 4,
-   "digabung": 5
+   "bukan_kejadian": 5,
+   "luar_negeri": 1,
+   "kasus_baru": 7,
+   "digabung": 6
   },
   "timbang": {
    "DARURAT": 1,
    "JALUR KHUSUS": 35,
    "TINDAK": 57,
-   "PANTAU": 182,
-   "TERCATAT": 1526
+   "PANTAU": 184,
+   "TERCATAT": 1528
   },
   "teruskan": {
    "polda": 36,
-   "kasus": 275
+   "kasus": 277
   },
   "kabarkan": {
-   "tanggapan_terlihat": 838,
-   "kasus": 1801,
-   "tanggapan_sejak_berita_pertama": 734,
-   "median_jeda_jam": 18.2,
-   "n_jeda": 104,
+   "tanggapan_terlihat": 841,
+   "kasus": 1805,
+   "tanggapan_sejak_berita_pertama": 736,
+   "median_jeda_jam": 18.0,
+   "n_jeda": 105,
    "melewati_batas": 136
   },
   "arsipkan": {
-   "baris": 23760,
+   "baris": 23767,
    "dikoreksi": 77,
    "bulan": 3,
    "hari_riwayat": 28
@@ -393,54 +393,23 @@
  ],
  "lonjakan_nasional": [
   {
-   "topik": "layanan",
-   "nama": "Layanan kepolisian",
-   "kemarin": 2,
-   "rata28": 0.8,
-   "rasio": 2.67,
+   "topik": "narkoba",
+   "nama": "Narkoba",
+   "kemarin": 1,
+   "rata28": 2.6,
+   "rasio": 0.38,
    "lonjakan": false
   },
   {
-   "topik": "lalulintas",
-   "nama": "Lalu lintas",
+   "topik": "perempuan_anak",
+   "nama": "Kekerasan terhadap perempuan dan anak",
    "kemarin": 0,
-   "rata28": 0.0,
-   "rasio": null,
+   "rata28": 1.1,
+   "rasio": 0.0,
    "lonjakan": false
   }
  ],
  "hari_riwayat": 28,
  "gempa_darurat": [],
- "hoaks_terbaru": [
-  {
-   "judul": "[SALAH] Video Prabowo Takziah ke Rumah Korban Bullying di Malang",
-   "url": "https://turnbackhoax.id/articles/37770-salah-video-prabowo-takziah-ke-rumah-korban-bullying-di-malang",
-   "terbit": null
-  },
-  {
-   "judul": "[SALAH] Video Jokowi Menampar Presiden Prabowo",
-   "url": "https://turnbackhoax.id/articles/37762-salah-video-jokowi-menampar-presiden-prabowo",
-   "terbit": null
-  },
-  {
-   "judul": "[PENIPUAN] Video Gubernur Jawa Timur Khofifah Berbagi Hadiah di Facebook",
-   "url": "https://turnbackhoax.id/articles/37761-penipuan-video-gubernur-jawa-timur-khofifah-berbagi-hadiah-di-facebook",
-   "terbit": null
-  },
-  {
-   "judul": "[PENIPUAN] Rekrutmen Tenaga Pendamping Masyarakat Program Bedah Rumah",
-   "url": "https://turnbackhoax.id/articles/37752-penipuan-rekrutmen-tenaga-pendamping-masyarakat-program-bedah-rumah",
-   "terbit": null
-  },
-  {
-   "judul": "[SALAH] Purbaya Diangkat Menjadi Sekjen PSI",
-   "url": "https://turnbackhoax.id/articles/37749-salah-purbaya-diangkat-menjadi-sekjen-psi",
-   "terbit": null
-  },
-  {
-   "judul": "[SALAH] Foto Anies Baswedan Penuhi Panggilan Polda Metro Jaya karena Terseret Kasus Penyadapan Prabowo",
-   "url": "https://turnbackhoax.id/articles/37748-salah-foto-anies-baswedan-penuhi-panggilan-polda-metro-jaya-karena-terseret-kasus-penyadapan-prabowo",
-   "terbit": null
-  }
- ]
+ "hoaks_terbaru": []
 }
