@@ -1,5 +1,5 @@
 {
- "diperbarui_utc": "2026-12-21T20:17:51Z",
+ "diperbarui_utc": "2026-12-21T21:09:38Z",
  "versi_aturan": "2026-10-31",
  "jalur_khusus_jenis": {
   "perkara": 8,
@@ -34,7 +34,7 @@
   },
   "jalanan": {
    "nama": "Kejahatan jalanan",
-   "kasus": 322
+   "kasus": 321
   },
   "konflik": {
    "nama": "Konflik dan kerumunan",
@@ -50,7 +50,7 @@
   },
   "darurat": {
    "nama": "Bencana dan keadaan darurat",
-   "kasus": 526
+   "kasus": 527
   }
  },
  "provinsi": {
@@ -92,7 +92,7 @@
    "JALUR KHUSUS": 3,
    "TINDAK": 10,
    "PANTAU": 12,
-   "TERCATAT": 105
+   "TERCATAT": 104
   },
   "53": {
    "nama": "Nusa Tenggara Timur",
@@ -311,17 +311,17 @@
  "langkah": {
   "dengar": {
    "artikel": 903,
-   "sumber": 2
+   "sumber": 4
   },
   "pilah": {
-   "relevan": 13,
-   "sudah_ada": 884,
+   "relevan": 4,
+   "sudah_ada": 891,
    "hoaks": 0,
-   "tidak_relevan": 0,
-   "bukan_kejadian": 6,
+   "tidak_relevan": 1,
+   "bukan_kejadian": 7,
    "luar_negeri": 0,
-   "kasus_baru": 7,
-   "digabung": 6
+   "kasus_baru": 1,
+   "digabung": 3
   },
   "timbang": {
    "DARURAT": 1,
@@ -335,15 +335,15 @@
    "kasus": 275
   },
   "kabarkan": {
-   "tanggapan_terlihat": 838,
+   "tanggapan_terlihat": 839,
    "kasus": 1799,
    "tanggapan_sejak_berita_pertama": 735,
-   "median_jeda_jam": 18.4,
-   "n_jeda": 103,
+   "median_jeda_jam": 18.2,
+   "n_jeda": 104,
    "melewati_batas": 136
   },
   "arsipkan": {
-   "baris": 23755,
+   "baris": 23756,
    "dikoreksi": 77,
    "bulan": 3,
    "hari_riwayat": 28
@@ -391,8 +391,48 @@
    "rata": 2.68
   }
  ],
- "lonjakan_nasional": [],
+ "lonjakan_nasional": [
+  {
+   "topik": "konflik",
+   "nama": "Konflik dan kerumunan",
+   "kemarin": 2,
+   "rata28": 3.3,
+   "rasio": 0.6,
+   "lonjakan": false
+  }
+ ],
  "hari_riwayat": 28,
  "gempa_darurat": [],
- "hoaks_terbaru": []
+ "hoaks_terbaru": [
+  {
+   "judul": "[SALAH] Video Prabowo Takziah ke Rumah Korban Bullying di Malang",
+   "url": "https://turnbackhoax.id/articles/37770-salah-video-prabowo-takziah-ke-rumah-korban-bullying-di-malang",
+   "terbit": null
+  },
+  {
+   "judul": "[SALAH] Video Jokowi Menampar Presiden Prabowo",
+   "url": "https://turnbackhoax.id/articles/37762-salah-video-jokowi-menampar-presiden-prabowo",
+   "terbit": null
+  },
+  {
+   "judul": "[PENIPUAN] Video Gubernur Jawa Timur Khofifah Berbagi Hadiah di Facebook",
+   "url": "https://turnbackhoax.id/articles/37761-penipuan-video-gubernur-jawa-timur-khofifah-berbagi-hadiah-di-facebook",
+   "terbit": null
+  },
+  {
+   "judul": "[PENIPUAN] Rekrutmen Tenaga Pendamping Masyarakat Program Bedah Rumah",
+   "url": "https://turnbackhoax.id/articles/37752-penipuan-rekrutmen-tenaga-pendamping-masyarakat-program-bedah-rumah",
+   "terbit": null
+  },
+  {
+   "judul": "[SALAH] Purbaya Diangkat Menjadi Sekjen PSI",
+   "url": "https://turnbackhoax.id/articles/37749-salah-purbaya-diangkat-menjadi-sekjen-psi",
+   "terbit": null
+  },
+  {
+   "judul": "[SALAH] Foto Anies Baswedan Penuhi Panggilan Polda Metro Jaya karena Terseret Kasus Penyadapan Prabowo",
+   "url": "https://turnbackhoax.id/articles/37748-salah-foto-anies-baswedan-penuhi-panggilan-polda-metro-jaya-karena-terseret-kasus-penyadapan-prabowo",
+   "terbit": null
+  }
+ ]
 }
