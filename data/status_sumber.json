@@ -1,40 +1,40 @@
 {
- "diperbarui_utc": "2026-12-21T13:18:43Z",
+ "diperbarui_utc": "2026-12-21T14:17:28Z",
  "sumber": {
   "Berita daring (Google News RSS)": {
-   "dicek_utc": "2026-12-21T13:25:36Z",
-   "ok": false,
-   "n": 6,
-   "pesan": "Google anggota: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22oknum+polisi%22+OR+%22oknum+anggota%22+OR+propam+OR+%22laporan+ditolak%22+OR+%22salah+tangkap%22+",
+   "dicek_utc": "2026-12-21T14:17:57Z",
+   "ok": true,
+   "n": 903,
+   "pesan": "10 dari 10 kueri berhasil",
    "berkas": "kasus_terkini.json"
   },
   "Daftar hoaks TurnBackHoax (MAFINDO)": {
-   "dicek_utc": "2026-12-21T13:26:00Z",
-   "ok": false,
-   "n": 0,
-   "pesan": "403 Client Error: Forbidden for url: https://turnbackhoax.id/feed/",
+   "dicek_utc": "2026-12-21T14:17:59Z",
+   "ok": true,
+   "n": 10,
+   "pesan": "10 klaim terbaru",
    "berkas": "ringkasan.json"
   },
   "Gempa BMKG": {
-   "dicek_utc": "2026-12-21T13:26:01Z",
+   "dicek_utc": "2026-12-21T14:18:00Z",
    "ok": true,
    "n": 3,
    "pesan": "3 dari 3 berkas",
    "berkas": "bmkg.json"
   },
   "Volume berita GDELT (90 hari)": {
-   "dicek_utc": "2026-12-21T13:26:54Z",
-   "ok": true,
+   "dicek_utc": "2026-12-21T14:18:23Z",
+   "ok": false,
    "n": 9,
-   "pesan": "1 dari 6 topik diperbarui; topik lain memakai deret terakhir (GDELT membatasi permintaan (429))",
+   "pesan": "0 dari 6 topik diperbarui; topik lain memakai deret terakhir (GDELT membatasi permintaan (429))",
    "berkas": "gdelt_tren.json"
   }
  },
  "log": [
-  "13:18:43 PEKA mulai 2026-12-21T13:18:43Z ",
-  "13:25:36 dengar berita: 6 artikel dari 10 kueri (Google ok 0, Bing 10)",
-  "13:26:54 dengar GDELT: 1/6 topik diperbarui | berhenti: GDELT membatasi permintaan (429)",
-  "13:26:54 pilah: {'masuk': 6, 'gabung': 5, 'kasus_baru': 1, 'relevan': 6}",
-  "13:26:55 papan Polda: 38 Polda berkasus | titik rawan: 517"
+  "14:17:28 PEKA mulai 2026-12-21T14:17:28Z ",
+  "14:17:57 dengar berita: 903 artikel dari 10 kueri (Google ok 10, Bing 0)",
+  "14:18:23 dengar GDELT: 0/6 topik diperbarui | berhenti: GDELT membatasi permintaan (429)",
+  "14:18:23 pilah: {'masuk': 903, 'sudah_ada': 745, 'bukan_kejadian': 34, 'luar_negeri': 2, 'tidak_relevan': 1, 'kasus_baru': 57, 'gabung': 64, 'relevan': 121}",
+  "14:18:24 papan Polda: 38 Polda berkasus | titik rawan: 516"
  ]
 }
