@@ -1,5 +1,5 @@
 {
- "diperbarui_utc": "2026-12-21T22:37:00Z",
+ "diperbarui_utc": "2026-12-21T23:29:19Z",
  "versi_aturan": "2026-10-31",
  "jalur_khusus_jenis": {
   "perkara": 8,
@@ -8,13 +8,13 @@
  "anggota_sudah_ditangani": 28,
  "jendela_jam": 72,
  "status": {
-  "DARURAT": 1,
+  "DARURAT": 0,
   "JALUR KHUSUS": 35,
   "TINDAK": 57,
-  "PANTAU": 184,
-  "TERCATAT": 1528
+  "PANTAU": 186,
+  "TERCATAT": 1529
  },
- "kasus_aktif": 1805,
+ "kasus_aktif": 1807,
  "topik": {
   "anggota": {
    "nama": "Perilaku anggota",
@@ -34,7 +34,7 @@
   },
   "jalanan": {
    "nama": "Kejahatan jalanan",
-   "kasus": 322
+   "kasus": 327
   },
   "konflik": {
    "nama": "Konflik dan kerumunan",
@@ -42,7 +42,7 @@
   },
   "lalulintas": {
    "nama": "Lalu lintas",
-   "kasus": 74
+   "kasus": 72
   },
   "layanan": {
    "nama": "Layanan kepolisian",
@@ -50,26 +50,17 @@
   },
   "darurat": {
    "nama": "Bencana dan keadaan darurat",
-   "kasus": 528
+   "kasus": 527
   }
  },
  "provinsi": {
-  "33": {
-   "nama": "Jawa Tengah",
-   "polda": "Polda Jawa Tengah",
-   "DARURAT": 1,
-   "JALUR KHUSUS": 2,
-   "TINDAK": 8,
-   "PANTAU": 6,
-   "TERCATAT": 57
-  },
   "35": {
    "nama": "Jawa Timur",
    "polda": "Polda Jawa Timur",
    "JALUR KHUSUS": 4,
    "TINDAK": 6,
    "PANTAU": 14,
-   "TERCATAT": 98
+   "TERCATAT": 96
   },
   "12": {
    "nama": "Sumatera Utara",
@@ -92,7 +83,15 @@
    "JALUR KHUSUS": 3,
    "TINDAK": 10,
    "PANTAU": 12,
-   "TERCATAT": 104
+   "TERCATAT": 103
+  },
+  "33": {
+   "nama": "Jawa Tengah",
+   "polda": "Polda Jawa Tengah",
+   "JALUR KHUSUS": 2,
+   "TINDAK": 8,
+   "PANTAU": 6,
+   "TERCATAT": 57
   },
   "53": {
    "nama": "Nusa Tenggara Timur",
@@ -122,7 +121,7 @@
    "polda": "Polda Kalimantan Tengah",
    "JALUR KHUSUS": 1,
    "TINDAK": 1,
-   "PANTAU": 3,
+   "PANTAU": 4,
    "TERCATAT": 13
   },
   "17": {
@@ -145,7 +144,7 @@
    "polda": "Polda Bali",
    "TINDAK": 3,
    "PANTAU": 8,
-   "TERCATAT": 21
+   "TERCATAT": 20
   },
   "61": {
    "nama": "Kalimantan Barat",
@@ -158,7 +157,7 @@
    "nama": "Lampung",
    "polda": "Polda Lampung",
    "TINDAK": 2,
-   "PANTAU": 8,
+   "PANTAU": 9,
    "TERCATAT": 27
   },
   "36": {
@@ -193,7 +192,7 @@
    "polda": "Polda Riau",
    "TINDAK": 1,
    "PANTAU": 3,
-   "TERCATAT": 31
+   "TERCATAT": 32
   },
   "97": {
    "nama": "Papua Pegunungan",
@@ -207,7 +206,7 @@
    "polda": "Polda Metro Jaya",
    "TINDAK": 5,
    "PANTAU": 16,
-   "TERCATAT": 129
+   "TERCATAT": 128
   },
   "19": {
    "nama": "Kepulauan Bangka Belitung",
@@ -270,7 +269,7 @@
    "nama": "Kalimantan Timur",
    "polda": "Polda Kalimantan Timur",
    "PANTAU": 4,
-   "TERCATAT": 22
+   "TERCATAT": 23
   },
   "65": {
    "nama": "Kalimantan Utara",
@@ -311,39 +310,39 @@
  "langkah": {
   "dengar": {
    "artikel": 902,
-   "sumber": 3
+   "sumber": 4
   },
   "pilah": {
-   "relevan": 13,
-   "sudah_ada": 883,
+   "relevan": 21,
+   "sudah_ada": 870,
    "hoaks": 0,
-   "tidak_relevan": 0,
-   "bukan_kejadian": 5,
+   "tidak_relevan": 1,
+   "bukan_kejadian": 9,
    "luar_negeri": 1,
-   "kasus_baru": 7,
-   "digabung": 6
+   "kasus_baru": 12,
+   "digabung": 9
   },
   "timbang": {
-   "DARURAT": 1,
+   "DARURAT": 0,
    "JALUR KHUSUS": 35,
    "TINDAK": 57,
-   "PANTAU": 184,
-   "TERCATAT": 1528
+   "PANTAU": 186,
+   "TERCATAT": 1529
   },
   "teruskan": {
    "polda": 36,
-   "kasus": 277
+   "kasus": 278
   },
   "kabarkan": {
-   "tanggapan_terlihat": 841,
-   "kasus": 1805,
-   "tanggapan_sejak_berita_pertama": 736,
-   "median_jeda_jam": 18.0,
-   "n_jeda": 105,
-   "melewati_batas": 136
+   "tanggapan_terlihat": 842,
+   "kasus": 1807,
+   "tanggapan_sejak_berita_pertama": 738,
+   "median_jeda_jam": 17.1,
+   "n_jeda": 104,
+   "melewati_batas": 135
   },
   "arsipkan": {
-   "baris": 23767,
+   "baris": 23779,
    "dikoreksi": 77,
    "bulan": 3,
    "hari_riwayat": 28
@@ -375,6 +374,14 @@
    "rata": 1.32
   },
   {
+   "kode_prov": "18",
+   "prov": "Lampung",
+   "topik": "jalanan",
+   "nama": "Kejahatan jalanan",
+   "hari_ini": 6,
+   "rata": 2.64
+  },
+  {
    "kode_prov": "32",
    "prov": "Jawa Barat",
    "topik": "perempuan_anak",
@@ -393,23 +400,54 @@
  ],
  "lonjakan_nasional": [
   {
-   "topik": "narkoba",
-   "nama": "Narkoba",
-   "kemarin": 1,
+   "topik": "penipuan",
+   "nama": "Penipuan dan kejahatan daring",
+   "kemarin": 2,
    "rata28": 2.6,
-   "rasio": 0.38,
+   "rasio": 0.76,
    "lonjakan": false
   },
   {
-   "topik": "perempuan_anak",
-   "nama": "Kekerasan terhadap perempuan dan anak",
-   "kemarin": 0,
-   "rata28": 1.1,
-   "rasio": 0.0,
+   "topik": "darurat",
+   "nama": "Bencana dan keadaan darurat",
+   "kemarin": 2,
+   "rata28": 6.0,
+   "rasio": 0.33,
    "lonjakan": false
   }
  ],
  "hari_riwayat": 28,
  "gempa_darurat": [],
- "hoaks_terbaru": []
+ "hoaks_terbaru": [
+  {
+   "judul": "[SALAH] Video Prabowo Takziah ke Rumah Korban Bullying di Malang",
+   "url": "https://turnbackhoax.id/articles/37770-salah-video-prabowo-takziah-ke-rumah-korban-bullying-di-malang",
+   "terbit": null
+  },
+  {
+   "judul": "[SALAH] Video Jokowi Menampar Presiden Prabowo",
+   "url": "https://turnbackhoax.id/articles/37762-salah-video-jokowi-menampar-presiden-prabowo",
+   "terbit": null
+  },
+  {
+   "judul": "[PENIPUAN] Video Gubernur Jawa Timur Khofifah Berbagi Hadiah di Facebook",
+   "url": "https://turnbackhoax.id/articles/37761-penipuan-video-gubernur-jawa-timur-khofifah-berbagi-hadiah-di-facebook",
+   "terbit": null
+  },
+  {
+   "judul": "[PENIPUAN] Rekrutmen Tenaga Pendamping Masyarakat Program Bedah Rumah",
+   "url": "https://turnbackhoax.id/articles/37752-penipuan-rekrutmen-tenaga-pendamping-masyarakat-program-bedah-rumah",
+   "terbit": null
+  },
+  {
+   "judul": "[SALAH] Purbaya Diangkat Menjadi Sekjen PSI",
+   "url": "https://turnbackhoax.id/articles/37749-salah-purbaya-diangkat-menjadi-sekjen-psi",
+   "terbit": null
+  },
+  {
+   "judul": "[SALAH] Foto Anies Baswedan Penuhi Panggilan Polda Metro Jaya karena Terseret Kasus Penyadapan Prabowo",
+   "url": "https://turnbackhoax.id/articles/37748-salah-foto-anies-baswedan-penuhi-panggilan-polda-metro-jaya-karena-terseret-kasus-penyadapan-prabowo",
+   "terbit": null
+  }
+ ]
 }
