@@ -1,5 +1,5 @@
 {
- "diperbarui_utc": "2026-12-21T19:26:03Z",
+ "diperbarui_utc": "2026-12-21T20:17:51Z",
  "versi_aturan": "2026-10-31",
  "jalur_khusus_jenis": {
   "perkara": 8,
@@ -10,11 +10,11 @@
  "status": {
   "DARURAT": 1,
   "JALUR KHUSUS": 35,
-  "TINDAK": 56,
-  "PANTAU": 180,
-  "TERCATAT": 1522
+  "TINDAK": 57,
+  "PANTAU": 182,
+  "TERCATAT": 1524
  },
- "kasus_aktif": 1794,
+ "kasus_aktif": 1799,
  "topik": {
   "anggota": {
    "nama": "Perilaku anggota",
@@ -22,7 +22,7 @@
   },
   "perempuan_anak": {
    "nama": "Kekerasan terhadap perempuan dan anak",
-   "kasus": 150
+   "kasus": 151
   },
   "narkoba": {
    "nama": "Narkoba",
@@ -34,15 +34,15 @@
   },
   "jalanan": {
    "nama": "Kejahatan jalanan",
-   "kasus": 323
+   "kasus": 322
   },
   "konflik": {
    "nama": "Konflik dan kerumunan",
-   "kasus": 113
+   "kasus": 115
   },
   "lalulintas": {
    "nama": "Lalu lintas",
-   "kasus": 72
+   "kasus": 73
   },
   "layanan": {
    "nama": "Layanan kepolisian",
@@ -50,7 +50,7 @@
   },
   "darurat": {
    "nama": "Bencana dan keadaan darurat",
-   "kasus": 524
+   "kasus": 526
   }
  },
  "provinsi": {
@@ -59,16 +59,16 @@
    "polda": "Polda Jawa Tengah",
    "DARURAT": 1,
    "JALUR KHUSUS": 2,
-   "TINDAK": 7,
+   "TINDAK": 8,
    "PANTAU": 6,
-   "TERCATAT": 55
+   "TERCATAT": 56
   },
   "35": {
    "nama": "Jawa Timur",
    "polda": "Polda Jawa Timur",
    "JALUR KHUSUS": 4,
    "TINDAK": 6,
-   "PANTAU": 12,
+   "PANTAU": 13,
    "TERCATAT": 96
   },
   "12": {
@@ -77,7 +77,7 @@
    "JALUR KHUSUS": 3,
    "TINDAK": 2,
    "PANTAU": 19,
-   "TERCATAT": 48
+   "TERCATAT": 49
   },
   "74": {
    "nama": "Sulawesi Tenggara",
@@ -100,7 +100,7 @@
    "JALUR KHUSUS": 1,
    "TINDAK": 2,
    "PANTAU": 2,
-   "TERCATAT": 11
+   "TERCATAT": 12
   },
   "73": {
    "nama": "Sulawesi Selatan",
@@ -178,8 +178,8 @@
    "nama": "Sumatera Barat",
    "polda": "Polda Sumatera Barat",
    "TINDAK": 2,
-   "PANTAU": 4,
-   "TERCATAT": 41
+   "PANTAU": 3,
+   "TERCATAT": 42
   },
   "34": {
    "nama": "DI Yogyakarta",
@@ -199,6 +199,7 @@
    "nama": "Papua Pegunungan",
    "polda": "Polda yang membawahi Papua Pegunungan",
    "TINDAK": 1,
+   "PANTAU": 1,
    "TERCATAT": 3
   },
   "31": {
@@ -244,7 +245,7 @@
   "94": {
    "nama": "Papua",
    "polda": "Polda Papua",
-   "PANTAU": 15,
+   "PANTAU": 16,
    "TERCATAT": 8
   },
   "92": {
@@ -309,40 +310,40 @@
  },
  "langkah": {
   "dengar": {
-   "artikel": 902,
-   "sumber": 4
+   "artikel": 903,
+   "sumber": 2
   },
   "pilah": {
-   "relevan": 24,
-   "sudah_ada": 874,
+   "relevan": 13,
+   "sudah_ada": 884,
    "hoaks": 0,
-   "tidak_relevan": 1,
-   "bukan_kejadian": 3,
+   "tidak_relevan": 0,
+   "bukan_kejadian": 6,
    "luar_negeri": 0,
-   "kasus_baru": 14,
-   "digabung": 10
+   "kasus_baru": 7,
+   "digabung": 6
   },
   "timbang": {
    "DARURAT": 1,
    "JALUR KHUSUS": 35,
-   "TINDAK": 56,
-   "PANTAU": 180,
-   "TERCATAT": 1522
+   "TINDAK": 57,
+   "PANTAU": 182,
+   "TERCATAT": 1524
   },
   "teruskan": {
    "polda": 36,
-   "kasus": 272
+   "kasus": 275
   },
   "kabarkan": {
-   "tanggapan_terlihat": 837,
-   "kasus": 1794,
+   "tanggapan_terlihat": 838,
+   "kasus": 1799,
    "tanggapan_sejak_berita_pertama": 735,
-   "median_jeda_jam": 18.6,
-   "n_jeda": 102,
+   "median_jeda_jam": 18.4,
+   "n_jeda": 103,
    "melewati_batas": 136
   },
   "arsipkan": {
-   "baris": 23748,
+   "baris": 23755,
    "dikoreksi": 77,
    "bulan": 3,
    "hari_riwayat": 28
@@ -366,56 +367,32 @@
    "rata": 2.36
   },
   {
+   "kode_prov": "33",
+   "prov": "Jawa Tengah",
+   "topik": "perempuan_anak",
+   "nama": "Kekerasan terhadap perempuan dan anak",
+   "hari_ini": 5,
+   "rata": 1.32
+  },
+  {
    "kode_prov": "32",
    "prov": "Jawa Barat",
    "topik": "perempuan_anak",
    "nama": "Kekerasan terhadap perempuan dan anak",
    "hari_ini": 6,
-   "rata": 1.89
-  }
- ],
- "lonjakan_nasional": [
+   "rata": 1.93
+  },
   {
-   "topik": "anggota",
-   "nama": "Perilaku anggota",
-   "kemarin": 0,
-   "rata28": 1.9,
-   "rasio": 0.0,
-   "lonjakan": false
+   "kode_prov": "33",
+   "prov": "Jawa Tengah",
+   "topik": "jalanan",
+   "nama": "Kejahatan jalanan",
+   "hari_ini": 6,
+   "rata": 2.68
   }
  ],
+ "lonjakan_nasional": [],
  "hari_riwayat": 28,
  "gempa_darurat": [],
- "hoaks_terbaru": [
-  {
-   "judul": "[SALAH] Video Prabowo Takziah ke Rumah Korban Bullying di Malang",
-   "url": "https://turnbackhoax.id/articles/37770-salah-video-prabowo-takziah-ke-rumah-korban-bullying-di-malang",
-   "terbit": null
-  },
-  {
-   "judul": "[SALAH] Video Jokowi Menampar Presiden Prabowo",
-   "url": "https://turnbackhoax.id/articles/37762-salah-video-jokowi-menampar-presiden-prabowo",
-   "terbit": null
-  },
-  {
-   "judul": "[PENIPUAN] Video Gubernur Jawa Timur Khofifah Berbagi Hadiah di Facebook",
-   "url": "https://turnbackhoax.id/articles/37761-penipuan-video-gubernur-jawa-timur-khofifah-berbagi-hadiah-di-facebook",
-   "terbit": null
-  },
-  {
-   "judul": "[PENIPUAN] Rekrutmen Tenaga Pendamping Masyarakat Program Bedah Rumah",
-   "url": "https://turnbackhoax.id/articles/37752-penipuan-rekrutmen-tenaga-pendamping-masyarakat-program-bedah-rumah",
-   "terbit": null
-  },
-  {
-   "judul": "[SALAH] Purbaya Diangkat Menjadi Sekjen PSI",
-   "url": "https://turnbackhoax.id/articles/37749-salah-purbaya-diangkat-menjadi-sekjen-psi",
-   "terbit": null
-  },
-  {
-   "judul": "[SALAH] Foto Anies Baswedan Penuhi Panggilan Polda Metro Jaya karena Terseret Kasus Penyadapan Prabowo",
-   "url": "https://turnbackhoax.id/articles/37748-salah-foto-anies-baswedan-penuhi-panggilan-polda-metro-jaya-karena-terseret-kasus-penyadapan-prabowo",
-   "terbit": null
-  }
- ]
+ "hoaks_terbaru": []
 }
