@@ -1,9 +1,9 @@
 {
- "diperbarui_utc": "2026-12-22T21:51:39Z",
+ "diperbarui_utc": "2026-12-22T22:42:57Z",
  "jendela_hari": 30,
  "hari_riwayat": 28,
  "arsip_sejak_utc": "2026-10-27T13:00:00Z",
- "kasus_tanpa_polda": 5654,
+ "kasus_tanpa_polda": 5653,
  "polda": [
   {
    "polda": "Polda Jawa Timur",
@@ -16,7 +16,7 @@
    "persen_tanggap": 23.3,
    "tanggap": 489,
    "jalur_khusus": 38,
-   "melewati_batas": 264,
+   "melewati_batas": 265,
    "median_jeda_jam": 15.5,
    "n_jeda": 104,
    "topik_teratas": [
@@ -68,7 +68,7 @@
    "provinsi": [
     "32"
    ],
-   "kasus": 677,
+   "kasus": 676,
    "perlu": 241,
    "perlu_tanggap": 48,
    "persen_tanggap": 19.9,
@@ -80,7 +80,7 @@
    "topik_teratas": [
     [
      "darurat",
-     208
+     207
     ],
     [
      "jalanan",
@@ -97,11 +97,11 @@
    "provinsi": [
     "31"
    ],
-   "kasus": 730,
+   "kasus": 732,
    "perlu": 234,
    "perlu_tanggap": 46,
    "persen_tanggap": 19.7,
-   "tanggap": 348,
+   "tanggap": 349,
    "jalur_khusus": 14,
    "melewati_batas": 154,
    "median_jeda_jam": 22.0,
@@ -109,11 +109,11 @@
    "topik_teratas": [
     [
      "darurat",
-     262
+     263
     ],
     [
      "jalanan",
-     180
+     181
     ],
     [
      "narkoba",
@@ -127,12 +127,12 @@
     "33"
    ],
    "kasus": 473,
-   "perlu": 199,
+   "perlu": 200,
    "perlu_tanggap": 34,
-   "persen_tanggap": 17.1,
+   "persen_tanggap": 17.0,
    "tanggap": 189,
    "jalur_khusus": 11,
-   "melewati_batas": 128,
+   "melewati_batas": 129,
    "median_jeda_jam": 18.1,
    "n_jeda": 34,
    "topik_teratas": [
@@ -188,7 +188,7 @@
    "perlu": 119,
    "perlu_tanggap": 31,
    "persen_tanggap": 26.1,
-   "tanggap": 176,
+   "tanggap": 177,
    "jalur_khusus": 17,
    "melewati_batas": 74,
    "median_jeda_jam": 10.5,
@@ -200,11 +200,11 @@
     ],
     [
      "darurat",
-     59
+     58
     ],
     [
      "jalanan",
-     34
+     35
     ]
    ]
   },
@@ -416,10 +416,10 @@
    "provinsi": [
     "13"
    ],
-   "kasus": 221,
-   "perlu": 68,
+   "kasus": 222,
+   "perlu": 69,
    "perlu_tanggap": 9,
-   "persen_tanggap": 13.2,
+   "persen_tanggap": 13.0,
    "tanggap": 100,
    "jalur_khusus": 4,
    "melewati_batas": 45,
@@ -428,7 +428,7 @@
    "topik_teratas": [
     [
      "darurat",
-     116
+     117
     ],
     [
      "narkoba",
@@ -445,12 +445,12 @@
    "provinsi": [
     "14"
    ],
-   "kasus": 275,
+   "kasus": 274,
    "perlu": 66,
    "perlu_tanggap": 9,
    "persen_tanggap": 13.6,
-   "tanggap": 151,
-   "jalur_khusus": 7,
+   "tanggap": 150,
+   "jalur_khusus": 6,
    "melewati_batas": 52,
    "median_jeda_jam": 8.2,
    "n_jeda": 9,
@@ -1345,29 +1345,6 @@
    "penanggung_jawab": "Kasat Binmas Polresta Bogor Kota bersama pemerintah daerah"
   },
   {
-   "kode_kab": "3273",
-   "kabkota": "Kota Bandung",
-   "kode_prov": "32",
-   "provinsi": "Jawa Barat",
-   "polda": "Polda Jawa Barat",
-   "polres": "Polrestabes Bandung",
-   "topik": "darurat",
-   "nama": "Bencana dan keadaan darurat",
-   "kejadian": 7,
-   "kasus": 24,
-   "tanggal": [
-    "2026-11-23",
-    "2026-11-26",
-    "2026-12-03",
-    "2026-12-08",
-    "2026-12-11",
-    "2026-12-15",
-    "2026-12-19"
-   ],
-   "kejadian_ditanggapi": 3,
-   "penanggung_jawab": "Kasat Binmas Polrestabes Bandung bersama pemerintah daerah"
-  },
-  {
    "kode_kab": "2171",
    "kabkota": "Kota Batam",
    "kode_prov": "21",
@@ -1389,6 +1366,29 @@
    ],
    "kejadian_ditanggapi": 7,
    "penanggung_jawab": "Kasat Binmas Polresta Barelang bersama pemerintah daerah"
+  },
+  {
+   "kode_kab": "3273",
+   "kabkota": "Kota Bandung",
+   "kode_prov": "32",
+   "provinsi": "Jawa Barat",
+   "polda": "Polda Jawa Barat",
+   "polres": "Polrestabes Bandung",
+   "topik": "darurat",
+   "nama": "Bencana dan keadaan darurat",
+   "kejadian": 7,
+   "kasus": 23,
+   "tanggal": [
+    "2026-11-23",
+    "2026-11-27",
+    "2026-12-03",
+    "2026-12-08",
+    "2026-12-11",
+    "2026-12-15",
+    "2026-12-19"
+   ],
+   "kejadian_ditanggapi": 3,
+   "penanggung_jawab": "Kasat Binmas Polrestabes Bandung bersama pemerintah daerah"
   },
   {
    "kode_kab": "1212",
@@ -1550,6 +1550,29 @@
    ],
    "kejadian_ditanggapi": 3,
    "penanggung_jawab": "Kasat Binmas Polres Metro Bekasi Kota bersama pemerintah daerah"
+  },
+  {
+   "kode_kab": "3174",
+   "kabkota": "Kota Jakarta Barat",
+   "kode_prov": "31",
+   "provinsi": "DKI Jakarta",
+   "polda": "Polda Metro Jaya",
+   "polres": "Polres Metro Jakarta Barat",
+   "topik": "jalanan",
+   "nama": "Kejahatan jalanan",
+   "kejadian": 7,
+   "kasus": 16,
+   "tanggal": [
+    "2026-11-23",
+    "2026-11-26",
+    "2026-12-05",
+    "2026-12-11",
+    "2026-12-14",
+    "2026-12-19",
+    "2026-12-23"
+   ],
+   "kejadian_ditanggapi": 7,
+   "penanggung_jawab": "Kasat Binmas Polres Metro Jakarta Barat bersama pemerintah daerah"
   },
   {
    "kode_kab": "3673",
@@ -1981,28 +2004,6 @@
    "penanggung_jawab": "Kasat Binmas Polres Simalungun bersama pemerintah daerah"
   },
   {
-   "kode_kab": "3174",
-   "kabkota": "Kota Jakarta Barat",
-   "kode_prov": "31",
-   "provinsi": "DKI Jakarta",
-   "polda": "Polda Metro Jaya",
-   "polres": "Polres Metro Jakarta Barat",
-   "topik": "jalanan",
-   "nama": "Kejahatan jalanan",
-   "kejadian": 6,
-   "kasus": 15,
-   "tanggal": [
-    "2026-11-23",
-    "2026-11-26",
-    "2026-12-05",
-    "2026-12-11",
-    "2026-12-14",
-    "2026-12-19"
-   ],
-   "kejadian_ditanggapi": 6,
-   "penanggung_jawab": "Kasat Binmas Polres Metro Jakarta Barat bersama pemerintah daerah"
-  },
-  {
    "kode_kab": "3674",
    "kabkota": "Kota Tangerang Selatan",
    "kode_prov": "36",
@@ -2091,28 +2092,6 @@
    "penanggung_jawab": "Kasat Binmas Polres Cianjur bersama pemerintah daerah"
   },
   {
-   "kode_kab": "6471",
-   "kabkota": "Kota Balikpapan",
-   "kode_prov": "64",
-   "provinsi": "Kalimantan Timur",
-   "polda": "Polda Kalimantan Timur",
-   "polres": "Polresta Balikpapan",
-   "topik": "darurat",
-   "nama": "Bencana dan keadaan darurat",
-   "kejadian": 6,
-   "kasus": 13,
-   "tanggal": [
-    "2026-11-23",
-    "2026-11-26",
-    "2026-12-02",
-    "2026-12-05",
-    "2026-12-11",
-    "2026-12-15"
-   ],
-   "kejadian_ditanggapi": 4,
-   "penanggung_jawab": "Kasat Binmas Polresta Balikpapan bersama pemerintah daerah"
-  },
-  {
    "kode_kab": "6571",
    "kabkota": "Kota Tarakan",
    "kode_prov": "65",
@@ -2199,6 +2178,28 @@
    ],
    "kejadian_ditanggapi": 1,
    "penanggung_jawab": "Kasat Binmas Polres Probolinggo bersama pemerintah daerah"
+  },
+  {
+   "kode_kab": "6471",
+   "kabkota": "Kota Balikpapan",
+   "kode_prov": "64",
+   "provinsi": "Kalimantan Timur",
+   "polda": "Polda Kalimantan Timur",
+   "polres": "Polresta Balikpapan",
+   "topik": "darurat",
+   "nama": "Bencana dan keadaan darurat",
+   "kejadian": 6,
+   "kasus": 12,
+   "tanggal": [
+    "2026-11-25",
+    "2026-11-29",
+    "2026-12-02",
+    "2026-12-05",
+    "2026-12-11",
+    "2026-12-15"
+   ],
+   "kejadian_ditanggapi": 5,
+   "penanggung_jawab": "Kasat Binmas Polresta Balikpapan bersama pemerintah daerah"
   },
   {
    "kode_kab": "1571",
