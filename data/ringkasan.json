@@ -1,24 +1,24 @@
 {
- "diperbarui_utc": "2026-12-22T16:44:33Z",
+ "diperbarui_utc": "2026-12-22T17:36:11Z",
  "versi_aturan": "2026-10-31",
  "jalur_khusus_jenis": {
-  "anggota": 31,
-  "perkara": 10
+  "anggota": 32,
+  "perkara": 11
  },
  "anggota_sudah_ditangani": 28,
  "jendela_jam": 72,
  "status": {
   "DARURAT": 2,
-  "JALUR KHUSUS": 41,
+  "JALUR KHUSUS": 43,
   "TINDAK": 57,
-  "PANTAU": 202,
-  "TERCATAT": 1501
+  "PANTAU": 200,
+  "TERCATAT": 1502
  },
- "kasus_aktif": 1803,
+ "kasus_aktif": 1804,
  "topik": {
   "anggota": {
    "nama": "Perilaku anggota",
-   "kasus": 62
+   "kasus": 63
   },
   "perempuan_anak": {
    "nama": "Kekerasan terhadap perempuan dan anak",
@@ -26,19 +26,19 @@
   },
   "narkoba": {
    "nama": "Narkoba",
-   "kasus": 386
+   "kasus": 388
   },
   "penipuan": {
    "nama": "Penipuan dan kejahatan daring",
-   "kasus": 171
+   "kasus": 172
   },
   "jalanan": {
    "nama": "Kejahatan jalanan",
-   "kasus": 356
+   "kasus": 353
   },
   "konflik": {
    "nama": "Konflik dan kerumunan",
-   "kasus": 117
+   "kasus": 116
   },
   "lalulintas": {
    "nama": "Lalu lintas",
@@ -50,7 +50,7 @@
   },
   "darurat": {
    "nama": "Bencana dan keadaan darurat",
-   "kasus": 494
+   "kasus": 495
   }
  },
  "provinsi": {
@@ -68,15 +68,15 @@
    "polda": "Polda Jawa Timur",
    "JALUR KHUSUS": 5,
    "TINDAK": 6,
-   "PANTAU": 15,
-   "TERCATAT": 86
+   "PANTAU": 14,
+   "TERCATAT": 87
   },
   "12": {
    "nama": "Sumatera Utara",
    "polda": "Polda Sumatera Utara",
    "JALUR KHUSUS": 3,
    "TINDAK": 1,
-   "PANTAU": 20,
+   "PANTAU": 21,
    "TERCATAT": 43
   },
   "74": {
@@ -91,14 +91,14 @@
    "polda": "Polda Sulawesi Barat",
    "JALUR KHUSUS": 1,
    "PANTAU": 2,
-   "TERCATAT": 7
+   "TERCATAT": 8
   },
   "33": {
    "nama": "Jawa Tengah",
    "polda": "Polda Jawa Tengah",
    "JALUR KHUSUS": 1,
    "TINDAK": 7,
-   "PANTAU": 6,
+   "PANTAU": 7,
    "TERCATAT": 66
   },
   "82": {
@@ -129,7 +129,7 @@
    "JALUR KHUSUS": 1,
    "TINDAK": 1,
    "PANTAU": 5,
-   "TERCATAT": 27
+   "TERCATAT": 28
   },
   "53": {
    "nama": "Nusa Tenggara Timur",
@@ -139,11 +139,19 @@
    "PANTAU": 2,
    "TERCATAT": 12
   },
+  "36": {
+   "nama": "Banten",
+   "polda": "Polda Banten",
+   "JALUR KHUSUS": 1,
+   "TINDAK": 4,
+   "PANTAU": 10,
+   "TERCATAT": 50
+  },
   "51": {
    "nama": "Bali",
    "polda": "Polda Bali",
    "TINDAK": 4,
-   "PANTAU": 7,
+   "PANTAU": 6,
    "TERCATAT": 20
   },
   "18": {
@@ -152,13 +160,6 @@
    "TINDAK": 2,
    "PANTAU": 8,
    "TERCATAT": 26
-  },
-  "36": {
-   "nama": "Banten",
-   "polda": "Polda Banten",
-   "TINDAK": 4,
-   "PANTAU": 11,
-   "TERCATAT": 51
   },
   "75": {
    "nama": "Gorontalo",
@@ -170,7 +171,7 @@
    "nama": "Sumatera Barat",
    "polda": "Polda Sumatera Barat",
    "TINDAK": 2,
-   "PANTAU": 21,
+   "PANTAU": 22,
    "TERCATAT": 26
   },
   "34": {
@@ -191,7 +192,7 @@
    "nama": "DKI Jakarta",
    "polda": "Polda Metro Jaya",
    "TINDAK": 4,
-   "PANTAU": 16,
+   "PANTAU": 15,
    "TERCATAT": 115
   },
   "19": {
@@ -206,7 +207,7 @@
    "polda": "Polda Kepulauan Riau",
    "TINDAK": 2,
    "PANTAU": 3,
-   "TERCATAT": 17
+   "TERCATAT": 16
   },
   "96": {
    "nama": "Papua Tengah",
@@ -233,6 +234,12 @@
    "PANTAU": 13,
    "TERCATAT": 6
   },
+  "16": {
+   "nama": "Sumatera Selatan",
+   "polda": "Polda Sumatera Selatan",
+   "PANTAU": 7,
+   "TERCATAT": 16
+  },
   "71": {
    "nama": "Sulawesi Utara",
    "polda": "Polda Sulawesi Utara",
@@ -244,12 +251,6 @@
    "polda": "Polda yang membawahi Papua Barat Daya",
    "PANTAU": 2,
    "TERCATAT": 2
-  },
-  "16": {
-   "nama": "Sumatera Selatan",
-   "polda": "Polda Sumatera Selatan",
-   "PANTAU": 7,
-   "TERCATAT": 16
   },
   "14": {
    "nama": "Riau",
@@ -263,12 +264,6 @@
    "PANTAU": 2,
    "TERCATAT": 20
   },
-  "81": {
-   "nama": "Maluku",
-   "polda": "Polda Maluku",
-   "PANTAU": 3,
-   "TERCATAT": 2
-  },
   "15": {
    "nama": "Jambi",
    "polda": "Polda Jambi",
@@ -280,6 +275,12 @@
    "polda": "Polda Sulawesi Selatan",
    "PANTAU": 6,
    "TERCATAT": 10
+  },
+  "81": {
+   "nama": "Maluku",
+   "polda": "Polda Maluku",
+   "PANTAU": 2,
+   "TERCATAT": 2
   },
   "63": {
    "nama": "Kalimantan Selatan",
@@ -314,40 +315,40 @@
  },
  "langkah": {
   "dengar": {
-   "artikel": 907,
-   "sumber": 3
+   "artikel": 906,
+   "sumber": 2
   },
   "pilah": {
-   "relevan": 29,
-   "sudah_ada": 866,
+   "relevan": 20,
+   "sudah_ada": 868,
    "hoaks": 0,
    "tidak_relevan": 0,
-   "bukan_kejadian": 11,
+   "bukan_kejadian": 17,
    "luar_negeri": 1,
-   "kasus_baru": 14,
-   "digabung": 15
+   "kasus_baru": 13,
+   "digabung": 7
   },
   "timbang": {
    "DARURAT": 2,
-   "JALUR KHUSUS": 41,
+   "JALUR KHUSUS": 43,
    "TINDAK": 57,
-   "PANTAU": 202,
-   "TERCATAT": 1501
+   "PANTAU": 200,
+   "TERCATAT": 1502
   },
   "teruskan": {
    "polda": 38,
    "kasus": 302
   },
   "kabarkan": {
-   "tanggapan_terlihat": 865,
-   "kasus": 1803,
-   "tanggapan_sejak_berita_pertama": 760,
+   "tanggapan_terlihat": 870,
+   "kasus": 1804,
+   "tanggapan_sejak_berita_pertama": 765,
    "median_jeda_jam": 18.4,
    "n_jeda": 105,
-   "melewati_batas": 157
+   "melewati_batas": 152
   },
   "arsipkan": {
-   "baris": 24194,
+   "baris": 24207,
    "dikoreksi": 77,
    "bulan": 3,
    "hari_riwayat": 28
@@ -360,7 +361,7 @@
    "topik": "narkoba",
    "nama": "Narkoba",
    "hari_ini": 5,
-   "rata": 1.14
+   "rata": 1.32
   },
   {
    "kode_prov": "33",
@@ -368,15 +369,15 @@
    "topik": "narkoba",
    "nama": "Narkoba",
    "hari_ini": 5,
-   "rata": 1.79
+   "rata": 1.86
   },
   {
    "kode_prov": "13",
    "prov": "Sumatera Barat",
    "topik": "darurat",
    "nama": "Bencana dan keadaan darurat",
-   "hari_ini": 9,
-   "rata": 3.64
+   "hari_ini": 10,
+   "rata": 3.79
   },
   {
    "kode_prov": "62",
@@ -384,42 +385,11 @@
    "topik": "narkoba",
    "nama": "Narkoba",
    "hari_ini": 5,
-   "rata": 1.64
+   "rata": 1.75
   }
  ],
  "lonjakan_nasional": [],
  "hari_riwayat": 28,
  "gempa_darurat": [],
- "hoaks_terbaru": [
-  {
-   "judul": "[SALAH] Wapres Amran Pimpin Pasukan TNI-Polri Amankan Papua, Disambut Jutaan Warga",
-   "url": "https://turnbackhoax.id/articles/37784-salah-wapres-amran-pimpin-pasukan-tni-polri-amankan-papua-disambut-jutaan-warga",
-   "terbit": null
-  },
-  {
-   "judul": "[SALAH] Pelaku Bullying di Malang Anak Tersangka Kasus Penyadapan Prabowo",
-   "url": "https://turnbackhoax.id/articles/37781-salah-pelaku-bullying-di-malang-anak-tersangka-kasus-penyadapan-prabowo",
-   "terbit": null
-  },
-  {
-   "judul": "[SALAH] Video \"Gunung Semeru meletus beberapa kali hari ini\"",
-   "url": "https://turnbackhoax.id/articles/37779-salah-video-gunung-semeru-meletus-beberapa-kali-hari-ini",
-   "terbit": null
-  },
-  {
-   "judul": "[SALAH] Video \"Serangan rudal terbesar dalam sejarah Israel\"",
-   "url": "https://turnbackhoax.id/articles/37778-salah-video-serangan-rudal-terbesar-dalam-sejarah-israel",
-   "terbit": null
-  },
-  {
-   "judul": "[SALAH] Jokowi Gibran Kunjungi Papua Usai Kerusuhan",
-   "url": "https://turnbackhoax.id/articles/37777-salah-jokowi-gibran-kunjungi-papua-usai-kerusuhan",
-   "terbit": null
-  },
-  {
-   "judul": "[SALAH] Video Prabowo Takziah ke Rumah Korban Bullying di Malang",
-   "url": "https://turnbackhoax.id/articles/37770-salah-video-prabowo-takziah-ke-rumah-korban-bullying-di-malang",
-   "terbit": null
-  }
- ]
+ "hoaks_terbaru": []
 }
