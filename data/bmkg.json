@@ -1,17 +1,28 @@
 {
- "diperbarui_utc": "2026-12-22T09:03:25Z",
+ "diperbarui_utc": "2026-12-22T09:54:52Z",
  "terbaru": {
-  "waktu_utc": "2026-12-22T02:21:26Z",
-  "magnitudo": 3.7,
-  "kedalaman": "4 km",
-  "wilayah": "Pusat gempa berada di darat 64 km Timur Laut Luwu utara",
+  "waktu_utc": "2026-12-22T09:11:55Z",
+  "magnitudo": 4.2,
+  "kedalaman": "20 km",
+  "wilayah": "Pusat gempa berada di laut 75 km arah Barat Daya Kab. Pangandaran",
   "potensi": "Gempa ini dirasakan untuk diteruskan pada masyarakat",
-  "dirasakan": "II - III Poso",
-  "koordinat": "-2.08,120.68",
-  "prov": "Sulawesi Selatan",
-  "kode_prov": "73"
+  "dirasakan": "III Pamarican, III Batu Hiu, II-III Cimerak, II - III Cijulang, II Pangandaran, II Cibereum, II Ciwidey, II Cikadu, II Caringin, II Cikajang, II Cianjur, II Tarogong Selatan, II Mekar Wangi, II Pameungpeuk",
+  "koordinat": "-8.04,107.90",
+  "prov": "Jawa Barat",
+  "kode_prov": "32"
  },
  "dirasakan": [
+  {
+   "waktu_utc": "2026-12-22T09:11:55Z",
+   "magnitudo": 4.2,
+   "kedalaman": "20 km",
+   "wilayah": "Pusat gempa berada di laut 75 km arah Barat Daya Kab. Pangandaran",
+   "potensi": null,
+   "dirasakan": "III Pamarican, III Batu Hiu, II-III Cimerak, II - III Cijulang, II Pangandaran, II Cibereum, II Ciwidey, II Cikadu, II Caringin, II Cikajang, II Cianjur, II Tarogong Selatan, II Mekar Wangi, II Pameungpeuk",
+   "koordinat": "-8.04,107.90",
+   "prov": "Jawa Barat",
+   "kode_prov": "32"
+  },
   {
    "waktu_utc": "2026-12-22T02:21:26Z",
    "magnitudo": 3.7,
@@ -165,20 +176,20 @@
    "koordinat": "-8.54,116.04",
    "prov": "Nusa Tenggara Barat",
    "kode_prov": "52"
-  },
-  {
-   "waktu_utc": "2026-12-10T08:17:47Z",
-   "magnitudo": 3.3,
-   "kedalaman": "5 km",
-   "wilayah": "Pusat gempa berada di darat 16 km utara Tanggamus",
-   "potensi": null,
-   "dirasakan": "II Tanggamus",
-   "koordinat": "-5.34,104.63",
-   "prov": "Lampung",
-   "kode_prov": "18"
   }
  ],
  "m5": [
+  {
+   "waktu_utc": "2026-12-22T09:30:16Z",
+   "magnitudo": 5.1,
+   "kedalaman": "18 km",
+   "wilayah": "87 km BaratDaya TANGGAMUS-LAMPUNG",
+   "potensi": "Tidak berpotensi tsunami",
+   "dirasakan": null,
+   "koordinat": "-6.18,104.31",
+   "prov": "Lampung",
+   "kode_prov": "18"
+  },
   {
    "waktu_utc": "2026-12-19T06:03:03Z",
    "magnitudo": 5.9,
@@ -332,17 +343,6 @@
    "koordinat": "3.05,126.91",
    "prov": "Sulawesi Utara",
    "kode_prov": "71"
-  },
-  {
-   "waktu_utc": "2026-12-02T13:17:44Z",
-   "magnitudo": 5.5,
-   "kedalaman": "55 km",
-   "wilayah": "49 km BaratDaya PARIAMAN-SUMBAR",
-   "potensi": "Tidak berpotensi tsunami",
-   "dirasakan": null,
-   "koordinat": "-0.76,99.71",
-   "prov": "Sumatera Barat",
-   "kode_prov": "13"
   }
  ]
 }
