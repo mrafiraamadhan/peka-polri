@@ -1,5 +1,5 @@
 {
- "diperbarui_utc": "2026-12-22T17:36:11Z",
+ "diperbarui_utc": "2026-12-22T18:27:56Z",
  "versi_aturan": "2026-10-31",
  "jalur_khusus_jenis": {
   "anggota": 32,
@@ -12,9 +12,9 @@
   "JALUR KHUSUS": 43,
   "TINDAK": 57,
   "PANTAU": 200,
-  "TERCATAT": 1502
+  "TERCATAT": 1504
  },
- "kasus_aktif": 1804,
+ "kasus_aktif": 1806,
  "topik": {
   "anggota": {
    "nama": "Perilaku anggota",
@@ -26,19 +26,19 @@
   },
   "narkoba": {
    "nama": "Narkoba",
-   "kasus": 388
+   "kasus": 390
   },
   "penipuan": {
    "nama": "Penipuan dan kejahatan daring",
-   "kasus": 172
+   "kasus": 173
   },
   "jalanan": {
    "nama": "Kejahatan jalanan",
-   "kasus": 353
+   "kasus": 351
   },
   "konflik": {
    "nama": "Konflik dan kerumunan",
-   "kasus": 116
+   "kasus": 117
   },
   "lalulintas": {
    "nama": "Lalu lintas",
@@ -316,24 +316,24 @@
  "langkah": {
   "dengar": {
    "artikel": 906,
-   "sumber": 2
+   "sumber": 3
   },
   "pilah": {
-   "relevan": 20,
-   "sudah_ada": 868,
+   "relevan": 12,
+   "sudah_ada": 887,
    "hoaks": 0,
-   "tidak_relevan": 0,
-   "bukan_kejadian": 17,
-   "luar_negeri": 1,
-   "kasus_baru": 13,
-   "digabung": 7
+   "tidak_relevan": 1,
+   "bukan_kejadian": 6,
+   "luar_negeri": 0,
+   "kasus_baru": 7,
+   "digabung": 5
   },
   "timbang": {
    "DARURAT": 2,
    "JALUR KHUSUS": 43,
    "TINDAK": 57,
    "PANTAU": 200,
-   "TERCATAT": 1502
+   "TERCATAT": 1504
   },
   "teruskan": {
    "polda": 38,
@@ -341,14 +341,14 @@
   },
   "kabarkan": {
    "tanggapan_terlihat": 870,
-   "kasus": 1804,
+   "kasus": 1806,
    "tanggapan_sejak_berita_pertama": 765,
    "median_jeda_jam": 18.4,
    "n_jeda": 105,
    "melewati_batas": 152
   },
   "arsipkan": {
-   "baris": 24207,
+   "baris": 24214,
    "dikoreksi": 77,
    "bulan": 3,
    "hari_riwayat": 28
@@ -377,7 +377,7 @@
    "topik": "darurat",
    "nama": "Bencana dan keadaan darurat",
    "hari_ini": 10,
-   "rata": 3.79
+   "rata": 3.82
   },
   {
    "kode_prov": "62",
@@ -391,5 +391,36 @@
  "lonjakan_nasional": [],
  "hari_riwayat": 28,
  "gempa_darurat": [],
- "hoaks_terbaru": []
+ "hoaks_terbaru": [
+  {
+   "judul": "[SALAH] Wapres Amran Pimpin Pasukan TNI-Polri Amankan Papua, Disambut Jutaan Warga",
+   "url": "https://turnbackhoax.id/articles/37784-salah-wapres-amran-pimpin-pasukan-tni-polri-amankan-papua-disambut-jutaan-warga",
+   "terbit": null
+  },
+  {
+   "judul": "[SALAH] Pelaku Bullying di Malang Anak Tersangka Kasus Penyadapan Prabowo",
+   "url": "https://turnbackhoax.id/articles/37781-salah-pelaku-bullying-di-malang-anak-tersangka-kasus-penyadapan-prabowo",
+   "terbit": null
+  },
+  {
+   "judul": "[SALAH] Video \"Gunung Semeru meletus beberapa kali hari ini\"",
+   "url": "https://turnbackhoax.id/articles/37779-salah-video-gunung-semeru-meletus-beberapa-kali-hari-ini",
+   "terbit": null
+  },
+  {
+   "judul": "[SALAH] Video \"Serangan rudal terbesar dalam sejarah Israel\"",
+   "url": "https://turnbackhoax.id/articles/37778-salah-video-serangan-rudal-terbesar-dalam-sejarah-israel",
+   "terbit": null
+  },
+  {
+   "judul": "[SALAH] Jokowi Gibran Kunjungi Papua Usai Kerusuhan",
+   "url": "https://turnbackhoax.id/articles/37777-salah-jokowi-gibran-kunjungi-papua-usai-kerusuhan",
+   "terbit": null
+  },
+  {
+   "judul": "[SALAH] Video Prabowo Takziah ke Rumah Korban Bullying di Malang",
+   "url": "https://turnbackhoax.id/articles/37770-salah-video-prabowo-takziah-ke-rumah-korban-bullying-di-malang",
+   "terbit": null
+  }
+ ]
 }
