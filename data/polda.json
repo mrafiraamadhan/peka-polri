@@ -1,9 +1,9 @@
 {
- "diperbarui_utc": "2026-12-22T23:34:23Z",
+ "diperbarui_utc": "2026-12-22T23:51:35Z",
  "jendela_hari": 30,
  "hari_riwayat": 28,
  "arsip_sejak_utc": "2026-10-27T13:00:00Z",
- "kasus_tanpa_polda": 5658,
+ "kasus_tanpa_polda": 5659,
  "polda": [
   {
    "polda": "Polda Jawa Timur",
@@ -68,7 +68,7 @@
    "provinsi": [
     "32"
    ],
-   "kasus": 676,
+   "kasus": 675,
    "perlu": 241,
    "perlu_tanggap": 48,
    "persen_tanggap": 19.9,
@@ -80,7 +80,7 @@
    "topik_teratas": [
     [
      "darurat",
-     207
+     206
     ],
     [
      "jalanan",
@@ -132,7 +132,7 @@
    "persen_tanggap": 17.0,
    "tanggap": 189,
    "jalur_khusus": 11,
-   "melewati_batas": 129,
+   "melewati_batas": 130,
    "median_jeda_jam": 18.1,
    "n_jeda": 34,
    "topik_teratas": [
@@ -387,11 +387,11 @@
    "provinsi": [
     "51"
    ],
-   "kasus": 201,
+   "kasus": 200,
    "perlu": 71,
    "perlu_tanggap": 7,
    "persen_tanggap": 9.9,
-   "tanggap": 75,
+   "tanggap": 74,
    "jalur_khusus": 1,
    "melewati_batas": 60,
    "median_jeda_jam": 20.3,
@@ -407,7 +407,7 @@
     ],
     [
      "jalanan",
-     36
+     35
     ]
    ]
   },
@@ -677,11 +677,11 @@
    "provinsi": [
     "62"
    ],
-   "kasus": 149,
+   "kasus": 150,
    "perlu": 39,
    "perlu_tanggap": 2,
    "persen_tanggap": 5.1,
-   "tanggap": 81,
+   "tanggap": 82,
    "jalur_khusus": 2,
    "melewati_batas": 29,
    "median_jeda_jam": 28.0,
@@ -693,7 +693,7 @@
     ],
     [
      "darurat",
-     41
+     42
     ],
     [
      "jalanan",
@@ -706,11 +706,11 @@
    "provinsi": [
     "72"
    ],
-   "kasus": 121,
+   "kasus": 122,
    "perlu": 39,
    "perlu_tanggap": 9,
    "persen_tanggap": 23.1,
-   "tanggap": 78,
+   "tanggap": 79,
    "jalur_khusus": 6,
    "melewati_batas": 25,
    "median_jeda_jam": 31.3,
@@ -718,7 +718,7 @@
    "topik_teratas": [
     [
      "narkoba",
-     50
+     51
     ],
     [
      "jalanan",
@@ -905,6 +905,35 @@
    ]
   },
   {
+   "polda": "Polda Maluku Utara",
+   "provinsi": [
+    "82"
+   ],
+   "kasus": 38,
+   "perlu": 14,
+   "perlu_tanggap": 2,
+   "persen_tanggap": 14.3,
+   "tanggap": 14,
+   "jalur_khusus": 4,
+   "melewati_batas": 6,
+   "median_jeda_jam": 47.7,
+   "n_jeda": 2,
+   "topik_teratas": [
+    [
+     "darurat",
+     12
+    ],
+    [
+     "narkoba",
+     9
+    ],
+    [
+     "perempuan_anak",
+     6
+    ]
+   ]
+  },
+  {
    "polda": "Polda Papua Barat",
    "provinsi": [
     "91"
@@ -959,35 +988,6 @@
     [
      "darurat",
      4
-    ]
-   ]
-  },
-  {
-   "polda": "Polda Maluku Utara",
-   "provinsi": [
-    "82"
-   ],
-   "kasus": 37,
-   "perlu": 13,
-   "perlu_tanggap": 2,
-   "persen_tanggap": 15.4,
-   "tanggap": 14,
-   "jalur_khusus": 4,
-   "melewati_batas": 6,
-   "median_jeda_jam": 47.7,
-   "n_jeda": 2,
-   "topik_teratas": [
-    [
-     "darurat",
-     12
-    ],
-    [
-     "narkoba",
-     9
-    ],
-    [
-     "anggota",
-     6
     ]
    ]
   },
@@ -2070,28 +2070,6 @@
    "penanggung_jawab": "Kasat Binmas Polresta Sidoarjo bersama pemerintah daerah"
   },
   {
-   "kode_kab": "3203",
-   "kabkota": "Kabupaten Cianjur",
-   "kode_prov": "32",
-   "provinsi": "Jawa Barat",
-   "polda": "Polda Jawa Barat",
-   "polres": "Polres Cianjur",
-   "topik": "darurat",
-   "nama": "Bencana dan keadaan darurat",
-   "kejadian": 6,
-   "kasus": 13,
-   "tanggal": [
-    "2026-11-23",
-    "2026-11-26",
-    "2026-12-01",
-    "2026-12-10",
-    "2026-12-14",
-    "2026-12-20"
-   ],
-   "kejadian_ditanggapi": 3,
-   "penanggung_jawab": "Kasat Binmas Polres Cianjur bersama pemerintah daerah"
-  },
-  {
    "kode_kab": "6571",
    "kabkota": "Kota Tarakan",
    "kode_prov": "65",
@@ -2464,6 +2442,28 @@
    ],
    "kejadian_ditanggapi": 5,
    "penanggung_jawab": "Kasat Binmas Polresta Kupang Kota bersama pemerintah daerah"
+  },
+  {
+   "kode_kab": "1275",
+   "kabkota": "Kota Medan",
+   "kode_prov": "12",
+   "provinsi": "Sumatera Utara",
+   "polda": "Polda Sumatera Utara",
+   "polres": "Polrestabes Medan",
+   "topik": "perempuan_anak",
+   "nama": "Kekerasan terhadap perempuan dan anak",
+   "kejadian": 6,
+   "kasus": 9,
+   "tanggal": [
+    "2026-11-27",
+    "2026-12-02",
+    "2026-12-05",
+    "2026-12-09",
+    "2026-12-13",
+    "2026-12-21"
+   ],
+   "kejadian_ditanggapi": 3,
+   "penanggung_jawab": "Kasat Binmas Polrestabes Medan bersama pemerintah daerah"
   }
  ],
  "aturan_rawan": {
