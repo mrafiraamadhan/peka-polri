@@ -1,5 +1,5 @@
 {
- "diperbarui_utc": "2026-12-22T03:52:53Z",
+ "diperbarui_utc": "2026-12-22T03:54:27Z",
  "versi_aturan": "2026-10-31",
  "jalur_khusus_jenis": {
   "perkara": 9,
@@ -11,10 +11,10 @@
   "DARURAT": 0,
   "JALUR KHUSUS": 37,
   "TINDAK": 59,
-  "PANTAU": 183,
-  "TERCATAT": 1527
+  "PANTAU": 184,
+  "TERCATAT": 1529
  },
- "kasus_aktif": 1806,
+ "kasus_aktif": 1809,
  "topik": {
   "anggota": {
    "nama": "Perilaku anggota",
@@ -26,15 +26,15 @@
   },
   "narkoba": {
    "nama": "Narkoba",
-   "kasus": 391
+   "kasus": 392
   },
   "penipuan": {
    "nama": "Penipuan dan kejahatan daring",
-   "kasus": 162
+   "kasus": 163
   },
   "jalanan": {
    "nama": "Kejahatan jalanan",
-   "kasus": 329
+   "kasus": 330
   },
   "konflik": {
    "nama": "Konflik dan kerumunan",
@@ -158,7 +158,7 @@
    "polda": "Polda Banten",
    "TINDAK": 4,
    "PANTAU": 9,
-   "TERCATAT": 50
+   "TERCATAT": 51
   },
   "75": {
    "nama": "Gorontalo",
@@ -198,7 +198,7 @@
    "nama": "DKI Jakarta",
    "polda": "Polda Metro Jaya",
    "TINDAK": 5,
-   "PANTAU": 17,
+   "PANTAU": 18,
    "TERCATAT": 128
   },
   "19": {
@@ -313,40 +313,40 @@
  },
  "langkah": {
   "dengar": {
-   "artikel": 903,
-   "sumber": 2
+   "artikel": 904,
+   "sumber": 3
   },
   "pilah": {
-   "relevan": 73,
-   "sudah_ada": 781,
+   "relevan": 7,
+   "sudah_ada": 893,
    "hoaks": 0,
-   "tidak_relevan": 6,
-   "bukan_kejadian": 42,
+   "tidak_relevan": 1,
+   "bukan_kejadian": 2,
    "luar_negeri": 1,
-   "kasus_baru": 39,
-   "digabung": 34
+   "kasus_baru": 3,
+   "digabung": 4
   },
   "timbang": {
    "DARURAT": 0,
    "JALUR KHUSUS": 37,
    "TINDAK": 59,
-   "PANTAU": 183,
-   "TERCATAT": 1527
+   "PANTAU": 184,
+   "TERCATAT": 1529
   },
   "teruskan": {
    "polda": 37,
-   "kasus": 279
+   "kasus": 280
   },
   "kabarkan": {
-   "tanggapan_terlihat": 854,
-   "kasus": 1806,
-   "tanggapan_sejak_berita_pertama": 750,
+   "tanggapan_terlihat": 856,
+   "kasus": 1809,
+   "tanggapan_sejak_berita_pertama": 752,
    "median_jeda_jam": 17.0,
    "n_jeda": 104,
-   "melewati_batas": 133
+   "melewati_batas": 135
   },
   "arsipkan": {
-   "baris": 23861,
+   "baris": 23864,
    "dikoreksi": 77,
    "bulan": 3,
    "hari_riwayat": 28
@@ -397,5 +397,36 @@
  "lonjakan_nasional": [],
  "hari_riwayat": 28,
  "gempa_darurat": [],
- "hoaks_terbaru": []
+ "hoaks_terbaru": [
+  {
+   "judul": "[SALAH] Video Prabowo Takziah ke Rumah Korban Bullying di Malang",
+   "url": "https://turnbackhoax.id/articles/37770-salah-video-prabowo-takziah-ke-rumah-korban-bullying-di-malang",
+   "terbit": null
+  },
+  {
+   "judul": "[SALAH] Video Jokowi Menampar Presiden Prabowo",
+   "url": "https://turnbackhoax.id/articles/37762-salah-video-jokowi-menampar-presiden-prabowo",
+   "terbit": null
+  },
+  {
+   "judul": "[PENIPUAN] Video Gubernur Jawa Timur Khofifah Berbagi Hadiah di Facebook",
+   "url": "https://turnbackhoax.id/articles/37761-penipuan-video-gubernur-jawa-timur-khofifah-berbagi-hadiah-di-facebook",
+   "terbit": null
+  },
+  {
+   "judul": "[PENIPUAN] Rekrutmen Tenaga Pendamping Masyarakat Program Bedah Rumah",
+   "url": "https://turnbackhoax.id/articles/37752-penipuan-rekrutmen-tenaga-pendamping-masyarakat-program-bedah-rumah",
+   "terbit": null
+  },
+  {
+   "judul": "[SALAH] Purbaya Diangkat Menjadi Sekjen PSI",
+   "url": "https://turnbackhoax.id/articles/37749-salah-purbaya-diangkat-menjadi-sekjen-psi",
+   "terbit": null
+  },
+  {
+   "judul": "[SALAH] Foto Anies Baswedan Penuhi Panggilan Polda Metro Jaya karena Terseret Kasus Penyadapan Prabowo",
+   "url": "https://turnbackhoax.id/articles/37748-salah-foto-anies-baswedan-penuhi-panggilan-polda-metro-jaya-karena-terseret-kasus-penyadapan-prabowo",
+   "terbit": null
+  }
+ ]
 }
