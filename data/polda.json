@@ -1,9 +1,9 @@
 {
- "diperbarui_utc": "2026-12-23T18:51:59Z",
+ "diperbarui_utc": "2026-12-23T19:43:38Z",
  "jendela_hari": 30,
  "hari_riwayat": 28,
  "arsip_sejak_utc": "2026-10-27T13:00:00Z",
- "kasus_tanpa_polda": 5631,
+ "kasus_tanpa_polda": 5632,
  "polda": [
   {
    "polda": "Polda Jawa Timur",
@@ -126,8 +126,8 @@
    "provinsi": [
     "33"
    ],
-   "kasus": 469,
-   "perlu": 196,
+   "kasus": 470,
+   "perlu": 197,
    "perlu_tanggap": 33,
    "persen_tanggap": 16.8,
    "tanggap": 186,
@@ -142,7 +142,7 @@
     ],
     [
      "jalanan",
-     84
+     85
     ],
     [
      "narkoba",
@@ -383,6 +383,35 @@
    ]
   },
   {
+   "polda": "Polda Kepulauan Riau",
+   "provinsi": [
+    "21"
+   ],
+   "kasus": 164,
+   "perlu": 71,
+   "perlu_tanggap": 12,
+   "persen_tanggap": 16.9,
+   "tanggap": 94,
+   "jalur_khusus": 7,
+   "melewati_batas": 45,
+   "median_jeda_jam": 11.3,
+   "n_jeda": 12,
+   "topik_teratas": [
+    [
+     "narkoba",
+     47
+    ],
+    [
+     "jalanan",
+     47
+    ],
+    [
+     "perempuan_anak",
+     21
+    ]
+   ]
+  },
+  {
    "polda": "Polda Riau",
    "provinsi": [
     "14"
@@ -437,35 +466,6 @@
     [
      "jalanan",
      36
-    ]
-   ]
-  },
-  {
-   "polda": "Polda Kepulauan Riau",
-   "provinsi": [
-    "21"
-   ],
-   "kasus": 163,
-   "perlu": 70,
-   "perlu_tanggap": 12,
-   "persen_tanggap": 17.1,
-   "tanggap": 94,
-   "jalur_khusus": 7,
-   "melewati_batas": 45,
-   "median_jeda_jam": 11.3,
-   "n_jeda": 12,
-   "topik_teratas": [
-    [
-     "narkoba",
-     47
-    ],
-    [
-     "jalanan",
-     46
-    ],
-    [
-     "perempuan_anak",
-     21
     ]
    ]
   },
@@ -619,11 +619,11 @@
    "provinsi": [
     "15"
    ],
-   "kasus": 130,
+   "kasus": 131,
    "perlu": 41,
    "perlu_tanggap": 4,
    "persen_tanggap": 9.8,
-   "tanggap": 74,
+   "tanggap": 75,
    "jalur_khusus": 4,
    "melewati_batas": 29,
    "median_jeda_jam": 6.4,
@@ -1238,7 +1238,7 @@
    "topik": "jalanan",
    "nama": "Kejahatan jalanan",
    "kejadian": 7,
-   "kasus": 28,
+   "kasus": 29,
    "tanggal": [
     "2026-11-30",
     "2026-12-03",
@@ -1911,6 +1911,28 @@
    "penanggung_jawab": "Kasat Binmas Polres Jombang bersama pemerintah daerah"
   },
   {
+   "kode_kab": "3374",
+   "kabkota": "Kota Semarang",
+   "kode_prov": "33",
+   "provinsi": "Jawa Tengah",
+   "polda": "Polda Jawa Tengah",
+   "polres": "Polrestabes Semarang",
+   "topik": "jalanan",
+   "nama": "Kejahatan jalanan",
+   "kejadian": 6,
+   "kasus": 16,
+   "tanggal": [
+    "2026-11-25",
+    "2026-11-29",
+    "2026-12-07",
+    "2026-12-15",
+    "2026-12-19",
+    "2026-12-23"
+   ],
+   "kejadian_ditanggapi": 3,
+   "penanggung_jawab": "Kasat Binmas Polrestabes Semarang bersama pemerintah daerah"
+  },
+  {
    "kode_kab": "1209",
    "kabkota": "Kabupaten Simalungun",
    "kode_prov": "12",
@@ -1975,28 +1997,6 @@
    ],
    "kejadian_ditanggapi": 6,
    "penanggung_jawab": "Kasat Binmas Polres Metro Jakarta Barat bersama pemerintah daerah"
-  },
-  {
-   "kode_kab": "3374",
-   "kabkota": "Kota Semarang",
-   "kode_prov": "33",
-   "provinsi": "Jawa Tengah",
-   "polda": "Polda Jawa Tengah",
-   "polres": "Polrestabes Semarang",
-   "topik": "jalanan",
-   "nama": "Kejahatan jalanan",
-   "kejadian": 6,
-   "kasus": 15,
-   "tanggal": [
-    "2026-11-25",
-    "2026-11-29",
-    "2026-12-07",
-    "2026-12-15",
-    "2026-12-19",
-    "2026-12-23"
-   ],
-   "kejadian_ditanggapi": 3,
-   "penanggung_jawab": "Kasat Binmas Polrestabes Semarang bersama pemerintah daerah"
   },
   {
    "kode_kab": "3673",
