@@ -1,5 +1,5 @@
 {
- "diperbarui_utc": "2026-12-23T19:56:58Z",
+ "diperbarui_utc": "2026-12-23T20:48:12Z",
  "versi_aturan": "2026-10-31",
  "jalur_khusus_jenis": {
   "anggota": 36,
@@ -11,10 +11,10 @@
   "DARURAT": 0,
   "JALUR KHUSUS": 50,
   "TINDAK": 55,
-  "PANTAU": 188,
-  "TERCATAT": 1405
+  "PANTAU": 189,
+  "TERCATAT": 1403
  },
- "kasus_aktif": 1698,
+ "kasus_aktif": 1697,
  "topik": {
   "anggota": {
    "nama": "Perilaku anggota",
@@ -34,11 +34,11 @@
   },
   "jalanan": {
    "nama": "Kejahatan jalanan",
-   "kasus": 344
+   "kasus": 343
   },
   "konflik": {
    "nama": "Konflik dan kerumunan",
-   "kasus": 118
+   "kasus": 119
   },
   "lalulintas": {
    "nama": "Lalu lintas",
@@ -50,7 +50,7 @@
   },
   "darurat": {
    "nama": "Bencana dan keadaan darurat",
-   "kasus": 465
+   "kasus": 464
   }
  },
  "provinsi": {
@@ -145,7 +145,7 @@
    "JALUR KHUSUS": 1,
    "TINDAK": 3,
    "PANTAU": 8,
-   "TERCATAT": 40
+   "TERCATAT": 41
   },
   "81": {
    "nama": "Maluku",
@@ -157,7 +157,7 @@
    "nama": "Sulawesi Selatan",
    "polda": "Polda Sulawesi Selatan",
    "JALUR KHUSUS": 1,
-   "PANTAU": 6,
+   "PANTAU": 7,
    "TERCATAT": 7
   },
   "13": {
@@ -186,7 +186,7 @@
    "polda": "Polda Riau",
    "TINDAK": 1,
    "PANTAU": 4,
-   "TERCATAT": 31
+   "TERCATAT": 30
   },
   "97": {
    "nama": "Papua Pegunungan",
@@ -239,7 +239,7 @@
    "polda": "Polda Kalimantan Timur",
    "TINDAK": 2,
    "PANTAU": 2,
-   "TERCATAT": 10
+   "TERCATAT": 9
   },
   "94": {
    "nama": "Papua",
@@ -319,36 +319,36 @@
    "sumber": 3
   },
   "pilah": {
-   "relevan": 1,
-   "sudah_ada": 906,
+   "relevan": 4,
+   "sudah_ada": 900,
    "hoaks": 0,
-   "tidak_relevan": 1,
-   "bukan_kejadian": 0,
+   "tidak_relevan": 0,
+   "bukan_kejadian": 4,
    "luar_negeri": 0,
-   "kasus_baru": 0,
-   "digabung": 1
+   "kasus_baru": 2,
+   "digabung": 2
   },
   "timbang": {
    "DARURAT": 0,
    "JALUR KHUSUS": 50,
    "TINDAK": 55,
-   "PANTAU": 188,
-   "TERCATAT": 1405
+   "PANTAU": 189,
+   "TERCATAT": 1403
   },
   "teruskan": {
    "polda": 38,
-   "kasus": 293
+   "kasus": 294
   },
   "kabarkan": {
-   "tanggapan_terlihat": 755,
-   "kasus": 1698,
+   "tanggapan_terlihat": 754,
+   "kasus": 1697,
    "tanggapan_sejak_berita_pertama": 654,
-   "median_jeda_jam": 15.2,
-   "n_jeda": 101,
-   "melewati_batas": 146
+   "median_jeda_jam": 15.6,
+   "n_jeda": 100,
+   "melewati_batas": 147
   },
   "arsipkan": {
-   "baris": 24661,
+   "baris": 24663,
    "dikoreksi": 77,
    "bulan": 3,
    "hari_riwayat": 28
@@ -362,14 +362,6 @@
    "nama": "Kejahatan jalanan",
    "hari_ini": 6,
    "rata": 2.86
-  },
-  {
-   "kode_prov": "14",
-   "prov": "Riau",
-   "topik": "jalanan",
-   "nama": "Kejahatan jalanan",
-   "hari_ini": 7,
-   "rata": 1.46
   },
   {
    "kode_prov": "32",
@@ -386,6 +378,14 @@
    "nama": "Penipuan dan kejahatan daring",
    "hari_ini": 8,
    "rata": 1.71
+  },
+  {
+   "kode_prov": "14",
+   "prov": "Riau",
+   "topik": "jalanan",
+   "nama": "Kejahatan jalanan",
+   "hari_ini": 6,
+   "rata": 1.46
   },
   {
    "kode_prov": "61",
