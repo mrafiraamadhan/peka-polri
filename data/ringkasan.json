@@ -1,5 +1,5 @@
 {
- "diperbarui_utc": "2026-12-23T22:30:59Z",
+ "diperbarui_utc": "2026-12-23T23:22:55Z",
  "versi_aturan": "2026-10-31",
  "jalur_khusus_jenis": {
   "anggota": 35,
@@ -11,10 +11,10 @@
   "DARURAT": 0,
   "JALUR KHUSUS": 49,
   "TINDAK": 54,
-  "PANTAU": 192,
-  "TERCATAT": 1403
+  "PANTAU": 193,
+  "TERCATAT": 1397
  },
- "kasus_aktif": 1698,
+ "kasus_aktif": 1693,
  "topik": {
   "anggota": {
    "nama": "Perilaku anggota",
@@ -22,11 +22,11 @@
   },
   "perempuan_anak": {
    "nama": "Kekerasan terhadap perempuan dan anak",
-   "kasus": 117
+   "kasus": 116
   },
   "narkoba": {
    "nama": "Narkoba",
-   "kasus": 355
+   "kasus": 358
   },
   "penipuan": {
    "nama": "Penipuan dan kejahatan daring",
@@ -34,11 +34,11 @@
   },
   "jalanan": {
    "nama": "Kejahatan jalanan",
-   "kasus": 345
+   "kasus": 343
   },
   "konflik": {
    "nama": "Konflik dan kerumunan",
-   "kasus": 118
+   "kasus": 120
   },
   "lalulintas": {
    "nama": "Lalu lintas",
@@ -50,7 +50,7 @@
   },
   "darurat": {
    "nama": "Bencana dan keadaan darurat",
-   "kasus": 468
+   "kasus": 461
   }
  },
  "provinsi": {
@@ -68,7 +68,7 @@
    "JALUR KHUSUS": 5,
    "TINDAK": 7,
    "PANTAU": 22,
-   "TERCATAT": 81
+   "TERCATAT": 79
   },
   "12": {
    "nama": "Sumatera Utara",
@@ -84,7 +84,7 @@
    "JALUR KHUSUS": 2,
    "TINDAK": 1,
    "PANTAU": 2,
-   "TERCATAT": 5
+   "TERCATAT": 6
   },
   "73": {
    "nama": "Sulawesi Selatan",
@@ -114,7 +114,7 @@
    "polda": "Polda Kalimantan Tengah",
    "JALUR KHUSUS": 1,
    "TINDAK": 1,
-   "PANTAU": 4,
+   "PANTAU": 5,
    "TERCATAT": 16
   },
   "17": {
@@ -213,7 +213,7 @@
    "polda": "Polda Kepulauan Riau",
    "TINDAK": 1,
    "PANTAU": 8,
-   "TERCATAT": 14
+   "TERCATAT": 13
   },
   "18": {
    "nama": "Lampung",
@@ -275,7 +275,7 @@
    "nama": "Sulawesi Utara",
    "polda": "Polda Sulawesi Utara",
    "PANTAU": 1,
-   "TERCATAT": 2
+   "TERCATAT": 1
   },
   "63": {
    "nama": "Kalimantan Selatan",
@@ -310,39 +310,39 @@
  "langkah": {
   "dengar": {
    "artikel": 908,
-   "sumber": 2
+   "sumber": 3
   },
   "pilah": {
-   "relevan": 14,
-   "sudah_ada": 890,
+   "relevan": 18,
+   "sudah_ada": 882,
    "hoaks": 0,
-   "tidak_relevan": 0,
-   "bukan_kejadian": 3,
-   "luar_negeri": 1,
-   "kasus_baru": 7,
-   "digabung": 7
+   "tidak_relevan": 5,
+   "bukan_kejadian": 1,
+   "luar_negeri": 2,
+   "kasus_baru": 8,
+   "digabung": 10
   },
   "timbang": {
    "DARURAT": 0,
    "JALUR KHUSUS": 49,
    "TINDAK": 54,
-   "PANTAU": 192,
-   "TERCATAT": 1403
+   "PANTAU": 193,
+   "TERCATAT": 1397
   },
   "teruskan": {
    "polda": 37,
-   "kasus": 295
+   "kasus": 296
   },
   "kabarkan": {
-   "tanggapan_terlihat": 749,
-   "kasus": 1698,
-   "tanggapan_sejak_berita_pertama": 652,
+   "tanggapan_terlihat": 748,
+   "kasus": 1693,
+   "tanggapan_sejak_berita_pertama": 651,
    "median_jeda_jam": 15.9,
    "n_jeda": 97,
-   "melewati_batas": 148
+   "melewati_batas": 150
   },
   "arsipkan": {
-   "baris": 24673,
+   "baris": 24681,
    "dikoreksi": 77,
    "bulan": 3,
    "hari_riwayat": 28
@@ -370,7 +370,7 @@
    "prov": "Jawa Barat",
    "topik": "penipuan",
    "nama": "Penipuan dan kejahatan daring",
-   "hari_ini": 8,
+   "hari_ini": 9,
    "rata": 1.71
   },
   {
@@ -393,5 +393,36 @@
  "lonjakan_nasional": [],
  "hari_riwayat": 28,
  "gempa_darurat": [],
- "hoaks_terbaru": []
+ "hoaks_terbaru": [
+  {
+   "judul": "[BELUM TERBUKTI] Daftar Nama Orang Yang Disadap Mantan Kapolri Listyo",
+   "url": "https://turnbackhoax.id/articles/37797-belum-terbukti-daftar-nama-orang-yang-disadap-mantan-kapolri-listyo",
+   "terbit": null
+  },
+  {
+   "judul": "[SALAH] Prabowo Beri Kode Kapolri untuk Jemput Jokowi",
+   "url": "https://turnbackhoax.id/articles/37794-salah-prabowo-beri-kode-kapolri-untuk-jemput-jokowi",
+   "terbit": null
+  },
+  {
+   "judul": "[PENIPUAN] Tautan Penerimaan Guru Bestari Literasi Indonesia",
+   "url": "https://turnbackhoax.id/articles/37793-penipuan-tautan-penerimaan-guru-bestari-literasi-indonesia",
+   "terbit": null
+  },
+  {
+   "judul": "[SALAH] Video Bahlil Menangis Setelah Dicampakkan dari Kabinet Prabowo",
+   "url": "https://turnbackhoax.id/articles/37792-salah-video-bahlil-menangis-setelah-dicampakkan-dari-kabinet-prabowo",
+   "terbit": null
+  },
+  {
+   "judul": "[SALAH] Bank Dunia Mengeluarkan Pernyataan Resmi Bahwa Prabowo Berbohong di KTT G20",
+   "url": "https://turnbackhoax.id/articles/37788-salah-bank-dunia-mengeluarkan-pernyataan-resmi-bahwa-prabowo-berbohong-di-ktt-g20",
+   "terbit": null
+  },
+  {
+   "judul": "[SALAH] Video Dedi Mulyadi di Papua Naik Kendaraan Tempur",
+   "url": "https://turnbackhoax.id/articles/37787-salah-video-dedi-mulyadi-di-papua-naik-kendaraan-tempur",
+   "terbit": null
+  }
+ ]
 }
