@@ -1,24 +1,24 @@
 {
- "diperbarui_utc": "2026-12-24T19:59:09Z",
+ "diperbarui_utc": "2026-12-24T20:50:18Z",
  "versi_aturan": "2026-10-31",
  "jalur_khusus_jenis": {
   "anggota": 27,
   "perkara": 18
  },
- "anggota_sudah_ditangani": 18,
+ "anggota_sudah_ditangani": 17,
  "jendela_jam": 72,
  "status": {
   "DARURAT": 0,
   "JALUR KHUSUS": 45,
   "TINDAK": 50,
-  "PANTAU": 187,
-  "TERCATAT": 1212
+  "PANTAU": 186,
+  "TERCATAT": 1211
  },
- "kasus_aktif": 1494,
+ "kasus_aktif": 1492,
  "topik": {
   "anggota": {
    "nama": "Perilaku anggota",
-   "kasus": 46
+   "kasus": 45
   },
   "perempuan_anak": {
    "nama": "Kekerasan terhadap perempuan dan anak",
@@ -38,7 +38,7 @@
   },
   "konflik": {
    "nama": "Konflik dan kerumunan",
-   "kasus": 85
+   "kasus": 84
   },
   "lalulintas": {
    "nama": "Lalu lintas",
@@ -67,7 +67,7 @@
    "polda": "Polda Jawa Timur",
    "JALUR KHUSUS": 8,
    "TINDAK": 9,
-   "PANTAU": 20,
+   "PANTAU": 19,
    "TERCATAT": 81
   },
   "36": {
@@ -77,6 +77,13 @@
    "TINDAK": 3,
    "PANTAU": 6,
    "TERCATAT": 32
+  },
+  "21": {
+   "nama": "Kepulauan Riau",
+   "polda": "Polda Kepulauan Riau",
+   "JALUR KHUSUS": 1,
+   "PANTAU": 4,
+   "TERCATAT": 16
   },
   "12": {
    "nama": "Sumatera Utara",
@@ -93,13 +100,6 @@
    "TINDAK": 1,
    "PANTAU": 8,
    "TERCATAT": 11
-  },
-  "21": {
-   "nama": "Kepulauan Riau",
-   "polda": "Polda Kepulauan Riau",
-   "JALUR KHUSUS": 1,
-   "PANTAU": 4,
-   "TERCATAT": 16
   },
   "53": {
    "nama": "Nusa Tenggara Timur",
@@ -160,7 +160,7 @@
    "JALUR KHUSUS": 1,
    "TINDAK": 5,
    "PANTAU": 12,
-   "TERCATAT": 53
+   "TERCATAT": 52
   },
   "16": {
    "nama": "Sumatera Selatan",
@@ -308,37 +308,37 @@
  },
  "langkah": {
   "dengar": {
-   "artikel": 909,
+   "artikel": 908,
    "sumber": 3
   },
   "pilah": {
-   "relevan": 9,
-   "sudah_ada": 897,
+   "relevan": 2,
+   "sudah_ada": 898,
    "hoaks": 0,
-   "tidak_relevan": 0,
-   "bukan_kejadian": 2,
-   "luar_negeri": 1,
-   "kasus_baru": 2,
-   "digabung": 7
+   "tidak_relevan": 2,
+   "bukan_kejadian": 6,
+   "luar_negeri": 0,
+   "kasus_baru": 0,
+   "digabung": 2
   },
   "timbang": {
    "DARURAT": 0,
    "JALUR KHUSUS": 45,
    "TINDAK": 50,
-   "PANTAU": 187,
-   "TERCATAT": 1212
+   "PANTAU": 186,
+   "TERCATAT": 1211
   },
   "teruskan": {
    "polda": 35,
-   "kasus": 282
+   "kasus": 281
   },
   "kabarkan": {
-   "tanggapan_terlihat": 633,
-   "kasus": 1494,
-   "tanggapan_sejak_berita_pertama": 548,
+   "tanggapan_terlihat": 632,
+   "kasus": 1492,
+   "tanggapan_sejak_berita_pertama": 547,
    "median_jeda_jam": 17.1,
    "n_jeda": 85,
-   "melewati_batas": 143
+   "melewati_batas": 142
   },
   "arsipkan": {
    "baris": 25027,
