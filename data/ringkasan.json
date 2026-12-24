@@ -1,28 +1,28 @@
 {
- "diperbarui_utc": "2026-12-24T17:24:36Z",
+ "diperbarui_utc": "2026-12-24T18:16:00Z",
  "versi_aturan": "2026-10-31",
  "jalur_khusus_jenis": {
-  "anggota": 26,
+  "anggota": 27,
   "perkara": 18
  },
  "anggota_sudah_ditangani": 18,
  "jendela_jam": 72,
  "status": {
   "DARURAT": 0,
-  "JALUR KHUSUS": 44,
-  "TINDAK": 50,
-  "PANTAU": 188,
-  "TERCATAT": 1213
+  "JALUR KHUSUS": 45,
+  "TINDAK": 49,
+  "PANTAU": 187,
+  "TERCATAT": 1215
  },
- "kasus_aktif": 1495,
+ "kasus_aktif": 1496,
  "topik": {
   "anggota": {
    "nama": "Perilaku anggota",
-   "kasus": 45
+   "kasus": 46
   },
   "perempuan_anak": {
    "nama": "Kekerasan terhadap perempuan dan anak",
-   "kasus": 92
+   "kasus": 91
   },
   "narkoba": {
    "nama": "Narkoba",
@@ -34,15 +34,15 @@
   },
   "jalanan": {
    "nama": "Kejahatan jalanan",
-   "kasus": 322
+   "kasus": 320
   },
   "konflik": {
    "nama": "Konflik dan kerumunan",
-   "kasus": 85
+   "kasus": 86
   },
   "lalulintas": {
    "nama": "Lalu lintas",
-   "kasus": 69
+   "kasus": 68
   },
   "layanan": {
    "nama": "Layanan kepolisian",
@@ -50,7 +50,7 @@
   },
   "darurat": {
    "nama": "Bencana dan keadaan darurat",
-   "kasus": 399
+   "kasus": 402
   }
  },
  "provinsi": {
@@ -60,7 +60,7 @@
    "JALUR KHUSUS": 4,
    "TINDAK": 9,
    "PANTAU": 14,
-   "TERCATAT": 54
+   "TERCATAT": 53
   },
   "35": {
    "nama": "Jawa Timur",
@@ -68,7 +68,7 @@
    "JALUR KHUSUS": 8,
    "TINDAK": 9,
    "PANTAU": 20,
-   "TERCATAT": 80
+   "TERCATAT": 81
   },
   "36": {
    "nama": "Banten",
@@ -92,7 +92,7 @@
    "JALUR KHUSUS": 4,
    "TINDAK": 1,
    "PANTAU": 8,
-   "TERCATAT": 10
+   "TERCATAT": 11
   },
   "21": {
    "nama": "Kepulauan Riau",
@@ -105,7 +105,7 @@
    "nama": "Nusa Tenggara Timur",
    "polda": "Polda Nusa Tenggara Timur",
    "JALUR KHUSUS": 1,
-   "TINDAK": 2,
+   "TINDAK": 1,
    "PANTAU": 4,
    "TERCATAT": 8
   },
@@ -160,7 +160,14 @@
    "JALUR KHUSUS": 1,
    "TINDAK": 4,
    "PANTAU": 12,
-   "TERCATAT": 54
+   "TERCATAT": 53
+  },
+  "16": {
+   "nama": "Sumatera Selatan",
+   "polda": "Polda Sumatera Selatan",
+   "JALUR KHUSUS": 1,
+   "PANTAU": 6,
+   "TERCATAT": 16
   },
   "14": {
    "nama": "Riau",
@@ -208,7 +215,7 @@
    "nama": "Kalimantan Barat",
    "polda": "Polda Kalimantan Barat",
    "TINDAK": 1,
-   "PANTAU": 6,
+   "PANTAU": 5,
    "TERCATAT": 20
   },
   "64": {
@@ -244,12 +251,6 @@
    "polda": "Polda Papua",
    "PANTAU": 8,
    "TERCATAT": 3
-  },
-  "16": {
-   "nama": "Sumatera Selatan",
-   "polda": "Polda Sumatera Selatan",
-   "PANTAU": 6,
-   "TERCATAT": 16
   },
   "34": {
    "nama": "DI Yogyakarta",
@@ -308,39 +309,39 @@
  "langkah": {
   "dengar": {
    "artikel": 909,
-   "sumber": 3
+   "sumber": 2
   },
   "pilah": {
-   "relevan": 12,
-   "sudah_ada": 889,
+   "relevan": 11,
+   "sudah_ada": 890,
    "hoaks": 0,
-   "tidak_relevan": 3,
-   "bukan_kejadian": 5,
-   "luar_negeri": 0,
-   "kasus_baru": 5,
-   "digabung": 7
+   "tidak_relevan": 1,
+   "bukan_kejadian": 6,
+   "luar_negeri": 1,
+   "kasus_baru": 6,
+   "digabung": 5
   },
   "timbang": {
    "DARURAT": 0,
-   "JALUR KHUSUS": 44,
-   "TINDAK": 50,
-   "PANTAU": 188,
-   "TERCATAT": 1213
+   "JALUR KHUSUS": 45,
+   "TINDAK": 49,
+   "PANTAU": 187,
+   "TERCATAT": 1215
   },
   "teruskan": {
    "polda": 35,
-   "kasus": 282
+   "kasus": 281
   },
   "kabarkan": {
-   "tanggapan_terlihat": 638,
-   "kasus": 1495,
-   "tanggapan_sejak_berita_pertama": 552,
-   "median_jeda_jam": 16.5,
-   "n_jeda": 86,
+   "tanggapan_terlihat": 636,
+   "kasus": 1496,
+   "tanggapan_sejak_berita_pertama": 551,
+   "median_jeda_jam": 17.1,
+   "n_jeda": 85,
    "melewati_batas": 144
   },
   "arsipkan": {
-   "baris": 25016,
+   "baris": 25022,
    "dikoreksi": 77,
    "bulan": 3,
    "hari_riwayat": 28
@@ -383,36 +384,5 @@
  "lonjakan_nasional": [],
  "hari_riwayat": 28,
  "gempa_darurat": [],
- "hoaks_terbaru": [
-  {
-   "judul": "[SALAH] Video “Banjir di Aceh Utara pada Desember 2026”",
-   "url": "https://turnbackhoax.id/articles/37806-salah-video-banjir-di-aceh-utara-pada-desember-2026",
-   "terbit": null
-  },
-  {
-   "judul": "[BELUM TERBUKTI] Daftar Nama Orang Yang Disadap Mantan Kapolri Listyo",
-   "url": "https://turnbackhoax.id/articles/37797-belum-terbukti-daftar-nama-orang-yang-disadap-mantan-kapolri-listyo",
-   "terbit": null
-  },
-  {
-   "judul": "[SALAH] Prabowo Beri Kode Kapolri untuk Jemput Jokowi",
-   "url": "https://turnbackhoax.id/articles/37794-salah-prabowo-beri-kode-kapolri-untuk-jemput-jokowi",
-   "terbit": null
-  },
-  {
-   "judul": "[PENIPUAN] Tautan Penerimaan Guru Bestari Literasi Indonesia",
-   "url": "https://turnbackhoax.id/articles/37793-penipuan-tautan-penerimaan-guru-bestari-literasi-indonesia",
-   "terbit": null
-  },
-  {
-   "judul": "[SALAH] Video Bahlil Menangis Setelah Dicampakkan dari Kabinet Prabowo",
-   "url": "https://turnbackhoax.id/articles/37792-salah-video-bahlil-menangis-setelah-dicampakkan-dari-kabinet-prabowo",
-   "terbit": null
-  },
-  {
-   "judul": "[SALAH] Bank Dunia Mengeluarkan Pernyataan Resmi Bahwa Prabowo Berbohong di KTT G20",
-   "url": "https://turnbackhoax.id/articles/37788-salah-bank-dunia-mengeluarkan-pernyataan-resmi-bahwa-prabowo-berbohong-di-ktt-g20",
-   "terbit": null
-  }
- ]
+ "hoaks_terbaru": []
 }

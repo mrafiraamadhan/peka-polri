@@ -1,29 +1,29 @@
 {
- "diperbarui_utc": "2026-12-24T17:24:36Z",
+ "diperbarui_utc": "2026-12-24T18:16:00Z",
  "sumber": {
   "Berita daring (Google News RSS)": {
-   "dicek_utc": "2026-12-24T17:25:07Z",
+   "dicek_utc": "2026-12-24T18:16:37Z",
    "ok": true,
    "n": 909,
    "pesan": "10 dari 10 kueri berhasil",
    "berkas": "kasus_terkini.json"
   },
   "Daftar hoaks TurnBackHoax (MAFINDO)": {
-   "dicek_utc": "2026-12-24T17:25:09Z",
-   "ok": true,
-   "n": 10,
-   "pesan": "10 klaim terbaru",
+   "dicek_utc": "2026-12-24T18:17:02Z",
+   "ok": false,
+   "n": 0,
+   "pesan": "403 Client Error: Forbidden for url: http://turnbackhoax.id/feed",
    "berkas": "ringkasan.json"
   },
   "Gempa BMKG": {
-   "dicek_utc": "2026-12-24T17:25:10Z",
+   "dicek_utc": "2026-12-24T18:17:02Z",
    "ok": true,
    "n": 3,
    "pesan": "3 dari 3 berkas",
    "berkas": "bmkg.json"
   },
   "Volume berita GDELT (90 hari)": {
-   "dicek_utc": "2026-12-24T17:25:30Z",
+   "dicek_utc": "2026-12-24T18:17:23Z",
    "ok": false,
    "n": 9,
    "pesan": "0 dari 6 topik diperbarui; topik lain memakai deret terakhir (GDELT membatasi permintaan (429))",
@@ -31,10 +31,10 @@
   }
  },
  "log": [
-  "17:24:37 PEKA mulai 2026-12-24T17:24:36Z ",
-  "17:25:07 dengar berita: 909 artikel dari 10 kueri (Google ok 10, Bing 0)",
-  "17:25:30 dengar GDELT: 0/6 topik diperbarui | berhenti: GDELT membatasi permintaan (429)",
-  "17:25:30 pilah: {'masuk': 909, 'sudah_ada': 889, 'tidak_relevan': 3, 'bukan_kejadian': 5, 'gabung': 7, 'kasus_baru': 5, 'relevan': 12}",
-  "17:25:31 papan Polda: 38 Polda berkasus | titik rawan: 527"
+  "18:16:00 PEKA mulai 2026-12-24T18:16:00Z ",
+  "18:16:37 dengar berita: 909 artikel dari 10 kueri (Google ok 10, Bing 0)",
+  "18:17:23 dengar GDELT: 0/6 topik diperbarui | berhenti: GDELT membatasi permintaan (429)",
+  "18:17:23 pilah: {'masuk': 909, 'sudah_ada': 890, 'bukan_kejadian': 6, 'luar_negeri': 1, 'tidak_relevan': 1, 'kasus_baru': 6, 'gabung': 5, 'relevan': 11}",
+  "18:17:23 papan Polda: 38 Polda berkasus | titik rawan: 527"
  ]
 }
