@@ -1,16 +1,16 @@
 {
- "diperbarui_utc": "2026-12-24T23:51:03Z",
+ "diperbarui_utc": "2026-12-25T00:42:27Z",
  "jendela_hari": 30,
  "hari_riwayat": 28,
  "arsip_sejak_utc": "2026-10-27T13:00:00Z",
- "kasus_tanpa_polda": 5569,
+ "kasus_tanpa_polda": 5559,
  "polda": [
   {
    "polda": "Polda Jawa Timur",
    "provinsi": [
     "35"
    ],
-   "kasus": 957,
+   "kasus": 958,
    "perlu": 452,
    "perlu_tanggap": 103,
    "persen_tanggap": 22.8,
@@ -26,7 +26,7 @@
     ],
     [
      "darurat",
-     157
+     158
     ],
     [
      "narkoba",
@@ -68,8 +68,8 @@
    "provinsi": [
     "32"
    ],
-   "kasus": 667,
-   "perlu": 242,
+   "kasus": 666,
+   "perlu": 241,
    "perlu_tanggap": 50,
    "persen_tanggap": 20.7,
    "tanggap": 324,
@@ -97,7 +97,7 @@
    "provinsi": [
     "31"
    ],
-   "kasus": 717,
+   "kasus": 719,
    "perlu": 233,
    "perlu_tanggap": 48,
    "persen_tanggap": 20.6,
@@ -109,7 +109,7 @@
    "topik_teratas": [
     [
      "darurat",
-     254
+     256
     ],
     [
      "jalanan",
@@ -161,7 +161,7 @@
    "persen_tanggap": 16.4,
    "tanggap": 258,
    "jalur_khusus": 23,
-   "melewati_batas": 128,
+   "melewati_batas": 129,
    "median_jeda_jam": 19.7,
    "n_jeda": 31,
    "topik_teratas": [
@@ -561,11 +561,11 @@
    "provinsi": [
     "53"
    ],
-   "kasus": 108,
+   "kasus": 107,
    "perlu": 44,
    "perlu_tanggap": 6,
    "persen_tanggap": 13.6,
-   "tanggap": 54,
+   "tanggap": 53,
    "jalur_khusus": 6,
    "melewati_batas": 27,
    "median_jeda_jam": 8.2,
@@ -573,7 +573,7 @@
    "topik_teratas": [
     [
      "perempuan_anak",
-     32
+     31
     ],
     [
      "jalanan",
@@ -590,10 +590,10 @@
    "provinsi": [
     "15"
    ],
-   "kasus": 134,
-   "perlu": 41,
+   "kasus": 135,
+   "perlu": 42,
    "perlu_tanggap": 4,
-   "persen_tanggap": 9.8,
+   "persen_tanggap": 9.5,
    "tanggap": 79,
    "jalur_khusus": 3,
    "melewati_batas": 30,
@@ -602,7 +602,7 @@
    "topik_teratas": [
     [
      "narkoba",
-     42
+     43
     ],
     [
      "jalanan",
@@ -611,35 +611,6 @@
     [
      "darurat",
      23
-    ]
-   ]
-  },
-  {
-   "polda": "Polda Sulawesi Tengah",
-   "provinsi": [
-    "72"
-   ],
-   "kasus": 129,
-   "perlu": 40,
-   "perlu_tanggap": 9,
-   "persen_tanggap": 22.5,
-   "tanggap": 85,
-   "jalur_khusus": 7,
-   "melewati_batas": 25,
-   "median_jeda_jam": 31.3,
-   "n_jeda": 9,
-   "topik_teratas": [
-    [
-     "narkoba",
-     55
-    ],
-    [
-     "jalanan",
-     21
-    ],
-    [
-     "darurat",
-     14
     ]
    ]
   },
@@ -702,6 +673,35 @@
    ]
   },
   {
+   "polda": "Polda Sulawesi Tengah",
+   "provinsi": [
+    "72"
+   ],
+   "kasus": 128,
+   "perlu": 39,
+   "perlu_tanggap": 8,
+   "persen_tanggap": 20.5,
+   "tanggap": 84,
+   "jalur_khusus": 7,
+   "melewati_batas": 25,
+   "median_jeda_jam": 23.8,
+   "n_jeda": 8,
+   "topik_teratas": [
+    [
+     "narkoba",
+     54
+    ],
+    [
+     "jalanan",
+     21
+    ],
+    [
+     "darurat",
+     14
+    ]
+   ]
+  },
+  {
    "polda": "Polda Kalimantan Tengah",
    "provinsi": [
     "62"
@@ -741,7 +741,7 @@
    "persen_tanggap": 27.3,
    "tanggap": 50,
    "jalur_khusus": 1,
-   "melewati_batas": 16,
+   "melewati_batas": 17,
    "median_jeda_jam": 13.5,
    "n_jeda": 9,
    "topik_teratas": [
@@ -1670,6 +1670,29 @@
    "penanggung_jawab": "Kasat Binmas Polrestabes Medan bersama pemerintah daerah"
   },
   {
+   "kode_kab": "3174",
+   "kabkota": "Kota Jakarta Barat",
+   "kode_prov": "31",
+   "provinsi": "DKI Jakarta",
+   "polda": "Polda Metro Jaya",
+   "polres": "Polres Metro Jakarta Barat",
+   "topik": "darurat",
+   "nama": "Bencana dan keadaan darurat",
+   "kejadian": 7,
+   "kasus": 10,
+   "tanggal": [
+    "2026-11-25",
+    "2026-11-30",
+    "2026-12-05",
+    "2026-12-08",
+    "2026-12-15",
+    "2026-12-20",
+    "2026-12-25"
+   ],
+   "kejadian_ditanggapi": 0,
+   "penanggung_jawab": "Kasat Binmas Polres Metro Jakarta Barat bersama pemerintah daerah"
+  },
+  {
    "kode_kab": "1571",
    "kabkota": "Kota Jambi",
    "kode_prov": "15",
@@ -1957,6 +1980,28 @@
    "penanggung_jawab": "Kasat Binmas Polres Metro Bekasi Kota bersama pemerintah daerah"
   },
   {
+   "kode_kab": "1571",
+   "kabkota": "Kota Jambi",
+   "kode_prov": "15",
+   "provinsi": "Jambi",
+   "polda": "Polda Jambi",
+   "polres": "Polresta Jambi",
+   "topik": "narkoba",
+   "nama": "Narkoba",
+   "kejadian": 6,
+   "kasus": 14,
+   "tanggal": [
+    "2026-11-27",
+    "2026-12-02",
+    "2026-12-06",
+    "2026-12-13",
+    "2026-12-21",
+    "2026-12-24"
+   ],
+   "kejadian_ditanggapi": 5,
+   "penanggung_jawab": "Kasat Binmas Polresta Jambi bersama pemerintah daerah"
+  },
+  {
    "kode_kab": "1209",
    "kabkota": "Kabupaten Simalungun",
    "kode_prov": "12",
@@ -1977,28 +2022,6 @@
    ],
    "kejadian_ditanggapi": 5,
    "penanggung_jawab": "Kasat Binmas Polres Simalungun bersama pemerintah daerah"
-  },
-  {
-   "kode_kab": "1571",
-   "kabkota": "Kota Jambi",
-   "kode_prov": "15",
-   "provinsi": "Jambi",
-   "polda": "Polda Jambi",
-   "polres": "Polresta Jambi",
-   "topik": "narkoba",
-   "nama": "Narkoba",
-   "kejadian": 6,
-   "kasus": 13,
-   "tanggal": [
-    "2026-11-27",
-    "2026-12-02",
-    "2026-12-06",
-    "2026-12-13",
-    "2026-12-21",
-    "2026-12-24"
-   ],
-   "kejadian_ditanggapi": 5,
-   "penanggung_jawab": "Kasat Binmas Polresta Jambi bersama pemerintah daerah"
   },
   {
    "kode_kab": "6472",
@@ -2373,28 +2396,6 @@
    ],
    "kejadian_ditanggapi": 6,
    "penanggung_jawab": "Kasat Binmas Polresta Denpasar bersama pemerintah daerah"
-  },
-  {
-   "kode_kab": "3174",
-   "kabkota": "Kota Jakarta Barat",
-   "kode_prov": "31",
-   "provinsi": "DKI Jakarta",
-   "polda": "Polda Metro Jaya",
-   "polres": "Polres Metro Jakarta Barat",
-   "topik": "darurat",
-   "nama": "Bencana dan keadaan darurat",
-   "kejadian": 6,
-   "kasus": 9,
-   "tanggal": [
-    "2026-11-25",
-    "2026-11-30",
-    "2026-12-05",
-    "2026-12-08",
-    "2026-12-15",
-    "2026-12-20"
-   ],
-   "kejadian_ditanggapi": 0,
-   "penanggung_jawab": "Kasat Binmas Polres Metro Jakarta Barat bersama pemerintah daerah"
   },
   {
    "kode_kab": "5271",
