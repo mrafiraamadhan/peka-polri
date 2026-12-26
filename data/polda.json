@@ -1,5 +1,5 @@
 {
- "diperbarui_utc": "2026-12-26T15:51:41Z",
+ "diperbarui_utc": "2026-12-26T16:20:02Z",
  "jendela_hari": 30,
  "hari_riwayat": 28,
  "arsip_sejak_utc": "2026-10-27T13:00:00Z",
@@ -10,11 +10,11 @@
    "provinsi": [
     "35"
    ],
-   "kasus": 929,
+   "kasus": 928,
    "perlu": 443,
    "perlu_tanggap": 97,
    "persen_tanggap": 21.9,
-   "tanggap": 466,
+   "tanggap": 465,
    "jalur_khusus": 37,
    "melewati_batas": 272,
    "median_jeda_jam": 16.5,
@@ -22,7 +22,7 @@
    "topik_teratas": [
     [
      "jalanan",
-     319
+     318
     ],
     [
      "darurat",
@@ -68,11 +68,11 @@
    "provinsi": [
     "32"
    ],
-   "kasus": 644,
+   "kasus": 643,
    "perlu": 238,
    "perlu_tanggap": 52,
    "persen_tanggap": 21.8,
-   "tanggap": 315,
+   "tanggap": 314,
    "jalur_khusus": 10,
    "melewati_batas": 143,
    "median_jeda_jam": 16.9,
@@ -88,7 +88,7 @@
     ],
     [
      "narkoba",
-     80
+     79
     ]
    ]
   },
@@ -97,10 +97,10 @@
    "provinsi": [
     "31"
    ],
-   "kasus": 709,
-   "perlu": 233,
+   "kasus": 711,
+   "perlu": 235,
    "perlu_tanggap": 48,
-   "persen_tanggap": 20.6,
+   "persen_tanggap": 20.4,
    "tanggap": 345,
    "jalur_khusus": 18,
    "melewati_batas": 149,
@@ -113,7 +113,7 @@
     ],
     [
      "jalanan",
-     178
+     179
     ],
     [
      "narkoba",
@@ -126,10 +126,10 @@
    "provinsi": [
     "33"
    ],
-   "kasus": 465,
-   "perlu": 186,
+   "kasus": 466,
+   "perlu": 187,
    "perlu_tanggap": 37,
-   "persen_tanggap": 19.9,
+   "persen_tanggap": 19.8,
    "tanggap": 193,
    "jalur_khusus": 11,
    "melewati_batas": 117,
@@ -142,7 +142,7 @@
     ],
     [
      "jalanan",
-     89
+     90
     ],
     [
      "narkoba",
@@ -412,6 +412,35 @@
    ]
   },
   {
+   "polda": "Polda Kepulauan Riau",
+   "provinsi": [
+    "21"
+   ],
+   "kasus": 168,
+   "perlu": 66,
+   "perlu_tanggap": 14,
+   "persen_tanggap": 21.2,
+   "tanggap": 103,
+   "jalur_khusus": 8,
+   "melewati_batas": 42,
+   "median_jeda_jam": 19.6,
+   "n_jeda": 14,
+   "topik_teratas": [
+    [
+     "jalanan",
+     51
+    ],
+    [
+     "narkoba",
+     45
+    ],
+    [
+     "perempuan_anak",
+     23
+    ]
+   ]
+  },
+  {
    "polda": "Polda Kalimantan Barat",
    "provinsi": [
     "61"
@@ -437,35 +466,6 @@
     [
      "jalanan",
      30
-    ]
-   ]
-  },
-  {
-   "polda": "Polda Kepulauan Riau",
-   "provinsi": [
-    "21"
-   ],
-   "kasus": 166,
-   "perlu": 64,
-   "perlu_tanggap": 14,
-   "persen_tanggap": 21.9,
-   "tanggap": 103,
-   "jalur_khusus": 8,
-   "melewati_batas": 42,
-   "median_jeda_jam": 19.6,
-   "n_jeda": 14,
-   "topik_teratas": [
-    [
-     "jalanan",
-     51
-    ],
-    [
-     "narkoba",
-     43
-    ],
-    [
-     "perempuan_anak",
-     23
     ]
    ]
   },
@@ -561,11 +561,11 @@
    "provinsi": [
     "15"
    ],
-   "kasus": 135,
+   "kasus": 134,
    "perlu": 42,
    "perlu_tanggap": 6,
    "persen_tanggap": 14.3,
-   "tanggap": 82,
+   "tanggap": 81,
    "jalur_khusus": 3,
    "melewati_batas": 28,
    "median_jeda_jam": 6.4,
@@ -581,7 +581,7 @@
     ],
     [
      "darurat",
-     23
+     22
     ]
    ]
   },
@@ -1529,6 +1529,29 @@
    "penanggung_jawab": "Kasat Binmas Polresta Bogor Kota bersama pemerintah daerah"
   },
   {
+   "kode_kab": "3174",
+   "kabkota": "Kota Jakarta Barat",
+   "kode_prov": "31",
+   "provinsi": "DKI Jakarta",
+   "polda": "Polda Metro Jaya",
+   "polres": "Polres Metro Jakarta Barat",
+   "topik": "jalanan",
+   "nama": "Kejahatan jalanan",
+   "kejadian": 7,
+   "kasus": 14,
+   "tanggal": [
+    "2026-11-27",
+    "2026-12-05",
+    "2026-12-11",
+    "2026-12-14",
+    "2026-12-19",
+    "2026-12-23",
+    "2026-12-26"
+   ],
+   "kejadian_ditanggapi": 7,
+   "penanggung_jawab": "Kasat Binmas Polres Metro Jakarta Barat bersama pemerintah daerah"
+  },
+  {
    "kode_kab": "3672",
    "kabkota": "Kota Cilegon",
    "kode_prov": "36",
@@ -1550,29 +1573,6 @@
    ],
    "kejadian_ditanggapi": 1,
    "penanggung_jawab": "Kasat Binmas Polres Cilegon bersama pemerintah daerah"
-  },
-  {
-   "kode_kab": "3174",
-   "kabkota": "Kota Jakarta Barat",
-   "kode_prov": "31",
-   "provinsi": "DKI Jakarta",
-   "polda": "Polda Metro Jaya",
-   "polres": "Polres Metro Jakarta Barat",
-   "topik": "jalanan",
-   "nama": "Kejahatan jalanan",
-   "kejadian": 7,
-   "kasus": 13,
-   "tanggal": [
-    "2026-11-27",
-    "2026-12-05",
-    "2026-12-11",
-    "2026-12-14",
-    "2026-12-19",
-    "2026-12-23",
-    "2026-12-26"
-   ],
-   "kejadian_ditanggapi": 7,
-   "penanggung_jawab": "Kasat Binmas Polres Metro Jakarta Barat bersama pemerintah daerah"
   },
   {
    "kode_kab": "3513",
@@ -1816,28 +1816,6 @@
    ],
    "kejadian_ditanggapi": 3,
    "penanggung_jawab": "Kasat Binmas Polres Metro Bekasi Kota bersama pemerintah daerah"
-  },
-  {
-   "kode_kab": "3517",
-   "kabkota": "Kabupaten Jombang",
-   "kode_prov": "35",
-   "provinsi": "Jawa Timur",
-   "polda": "Polda Jawa Timur",
-   "polres": "Polres Jombang",
-   "topik": "jalanan",
-   "nama": "Kejahatan jalanan",
-   "kejadian": 6,
-   "kasus": 13,
-   "tanggal": [
-    "2026-11-26",
-    "2026-12-01",
-    "2026-12-04",
-    "2026-12-11",
-    "2026-12-14",
-    "2026-12-23"
-   ],
-   "kejadian_ditanggapi": 4,
-   "penanggung_jawab": "Kasat Binmas Polres Jombang bersama pemerintah daerah"
   },
   {
    "kode_kab": "7371",
@@ -2454,6 +2432,28 @@
    ],
    "kejadian_ditanggapi": 2,
    "penanggung_jawab": "Kasat Binmas Polrestabes Semarang bersama pemerintah daerah"
+  },
+  {
+   "kode_kab": "2172",
+   "kabkota": "Kota Tanjung Pinang",
+   "kode_prov": "21",
+   "provinsi": "Kepulauan Riau",
+   "polda": "Polda Kepulauan Riau",
+   "polres": "Polresta Tanjungpinang",
+   "topik": "narkoba",
+   "nama": "Narkoba",
+   "kejadian": 6,
+   "kasus": 8,
+   "tanggal": [
+    "2026-11-30",
+    "2026-12-08",
+    "2026-12-12",
+    "2026-12-15",
+    "2026-12-22",
+    "2026-12-26"
+   ],
+   "kejadian_ditanggapi": 3,
+   "penanggung_jawab": "Kasat Binmas Polresta Tanjungpinang bersama pemerintah daerah"
   }
  ],
  "aturan_rawan": {
