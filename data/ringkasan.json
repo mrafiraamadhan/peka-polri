@@ -1,5 +1,5 @@
 {
- "diperbarui_utc": "2026-12-26T19:45:07Z",
+ "diperbarui_utc": "2026-12-26T20:36:26Z",
  "versi_aturan": "2026-10-31",
  "jalur_khusus_jenis": {
   "anggota": 17,
@@ -12,9 +12,9 @@
   "JALUR KHUSUS": 27,
   "TINDAK": 53,
   "PANTAU": 176,
-  "TERCATAT": 1004
+  "TERCATAT": 1006
  },
- "kasus_aktif": 1261,
+ "kasus_aktif": 1263,
  "topik": {
   "anggota": {
    "nama": "Perilaku anggota",
@@ -26,11 +26,11 @@
   },
   "narkoba": {
    "nama": "Narkoba",
-   "kasus": 249
+   "kasus": 248
   },
   "penipuan": {
    "nama": "Penipuan dan kejahatan daring",
-   "kasus": 118
+   "kasus": 119
   },
   "jalanan": {
    "nama": "Kejahatan jalanan",
@@ -42,7 +42,7 @@
   },
   "lalulintas": {
    "nama": "Lalu lintas",
-   "kasus": 76
+   "kasus": 77
   },
   "layanan": {
    "nama": "Layanan kepolisian",
@@ -50,7 +50,7 @@
   },
   "darurat": {
    "nama": "Bencana dan keadaan darurat",
-   "kasus": 373
+   "kasus": 374
   }
  },
  "provinsi": {
@@ -115,7 +115,7 @@
    "polda": "Polda Nusa Tenggara Barat",
    "JALUR KHUSUS": 1,
    "PANTAU": 6,
-   "TERCATAT": 2
+   "TERCATAT": 3
   },
   "36": {
    "nama": "Banten",
@@ -123,7 +123,7 @@
    "JALUR KHUSUS": 1,
    "TINDAK": 4,
    "PANTAU": 7,
-   "TERCATAT": 21
+   "TERCATAT": 20
   },
   "16": {
    "nama": "Sumatera Selatan",
@@ -317,21 +317,21 @@
    "sumber": 3
   },
   "pilah": {
-   "relevan": 13,
-   "sudah_ada": 894,
-   "hoaks": 0,
-   "tidak_relevan": 2,
-   "bukan_kejadian": 1,
+   "relevan": 6,
+   "sudah_ada": 900,
+   "hoaks": 1,
+   "tidak_relevan": 0,
+   "bukan_kejadian": 3,
    "luar_negeri": 0,
-   "kasus_baru": 5,
-   "digabung": 8
+   "kasus_baru": 3,
+   "digabung": 3
   },
   "timbang": {
    "DARURAT": 1,
    "JALUR KHUSUS": 27,
    "TINDAK": 53,
    "PANTAU": 176,
-   "TERCATAT": 1004
+   "TERCATAT": 1006
   },
   "teruskan": {
    "polda": 36,
@@ -339,14 +339,14 @@
   },
   "kabarkan": {
    "tanggapan_terlihat": 500,
-   "kasus": 1261,
+   "kasus": 1263,
    "tanggapan_sejak_berita_pertama": 432,
    "median_jeda_jam": 18.8,
    "n_jeda": 68,
    "melewati_batas": 135
   },
   "arsipkan": {
-   "baris": 25695,
+   "baris": 25697,
    "dikoreksi": 77,
    "bulan": 3,
    "hari_riwayat": 28
@@ -360,14 +360,6 @@
    "nama": "Bencana dan keadaan darurat",
    "hari_ini": 6,
    "rata": 1.46
-  },
-  {
-   "kode_prov": "32",
-   "prov": "Jawa Barat",
-   "topik": "konflik",
-   "nama": "Konflik dan kerumunan",
-   "hari_ini": 5,
-   "rata": 1.64
   },
   {
    "kode_prov": "21",
