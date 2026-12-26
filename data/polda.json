@@ -1,9 +1,9 @@
 {
- "diperbarui_utc": "2026-12-26T22:35:08Z",
+ "diperbarui_utc": "2026-12-26T23:26:47Z",
  "jendela_hari": 30,
  "hari_riwayat": 28,
  "arsip_sejak_utc": "2026-10-27T13:00:00Z",
- "kasus_tanpa_polda": 5447,
+ "kasus_tanpa_polda": 5451,
  "polda": [
   {
    "polda": "Polda Jawa Timur",
@@ -16,7 +16,7 @@
    "persen_tanggap": 21.7,
    "tanggap": 466,
    "jalur_khusus": 37,
-   "melewati_batas": 272,
+   "melewati_batas": 273,
    "median_jeda_jam": 16.0,
    "n_jeda": 96,
    "topik_teratas": [
@@ -97,13 +97,13 @@
    "provinsi": [
     "31"
    ],
-   "kasus": 709,
+   "kasus": 708,
    "perlu": 234,
    "perlu_tanggap": 48,
    "persen_tanggap": 20.5,
-   "tanggap": 344,
+   "tanggap": 343,
    "jalur_khusus": 18,
-   "melewati_batas": 150,
+   "melewati_batas": 149,
    "median_jeda_jam": 20.8,
    "n_jeda": 48,
    "topik_teratas": [
@@ -117,7 +117,7 @@
     ],
     [
      "narkoba",
-     92
+     91
     ]
    ]
   },
@@ -130,7 +130,7 @@
    "perlu": 187,
    "perlu_tanggap": 37,
    "persen_tanggap": 19.8,
-   "tanggap": 193,
+   "tanggap": 194,
    "jalur_khusus": 11,
    "melewati_batas": 117,
    "median_jeda_jam": 18.3,
@@ -499,6 +499,35 @@
    ]
   },
   {
+   "polda": "Polda Sulawesi Tenggara",
+   "provinsi": [
+    "74"
+   ],
+   "kasus": 101,
+   "perlu": 52,
+   "perlu_tanggap": 14,
+   "persen_tanggap": 26.9,
+   "tanggap": 57,
+   "jalur_khusus": 3,
+   "melewati_batas": 33,
+   "median_jeda_jam": 8.0,
+   "n_jeda": 14,
+   "topik_teratas": [
+    [
+     "konflik",
+     37
+    ],
+    [
+     "narkoba",
+     29
+    ],
+    [
+     "jalanan",
+     14
+    ]
+   ]
+  },
+  {
    "polda": "Polda Sumatera Barat",
    "provinsi": [
     "13"
@@ -524,35 +553,6 @@
     [
      "jalanan",
      29
-    ]
-   ]
-  },
-  {
-   "polda": "Polda Sulawesi Tenggara",
-   "provinsi": [
-    "74"
-   ],
-   "kasus": 100,
-   "perlu": 51,
-   "perlu_tanggap": 14,
-   "persen_tanggap": 27.5,
-   "tanggap": 57,
-   "jalur_khusus": 3,
-   "melewati_batas": 33,
-   "median_jeda_jam": 8.0,
-   "n_jeda": 14,
-   "topik_teratas": [
-    [
-     "konflik",
-     36
-    ],
-    [
-     "narkoba",
-     29
-    ],
-    [
-     "jalanan",
-     14
     ]
    ]
   },
@@ -905,35 +905,6 @@
    ]
   },
   {
-   "polda": "Polda Maluku Utara",
-   "provinsi": [
-    "82"
-   ],
-   "kasus": 41,
-   "perlu": 15,
-   "perlu_tanggap": 2,
-   "persen_tanggap": 13.3,
-   "tanggap": 15,
-   "jalur_khusus": 4,
-   "melewati_batas": 9,
-   "median_jeda_jam": 47.7,
-   "n_jeda": 2,
-   "topik_teratas": [
-    [
-     "darurat",
-     13
-    ],
-    [
-     "narkoba",
-     8
-    ],
-    [
-     "perempuan_anak",
-     7
-    ]
-   ]
-  },
-  {
    "polda": "Polda Maluku",
    "provinsi": [
     "81"
@@ -988,6 +959,35 @@
     [
      "darurat",
      2
+    ]
+   ]
+  },
+  {
+   "polda": "Polda Maluku Utara",
+   "provinsi": [
+    "82"
+   ],
+   "kasus": 40,
+   "perlu": 14,
+   "perlu_tanggap": 2,
+   "persen_tanggap": 14.3,
+   "tanggap": 15,
+   "jalur_khusus": 4,
+   "melewati_batas": 8,
+   "median_jeda_jam": 47.7,
+   "n_jeda": 2,
+   "topik_teratas": [
+    [
+     "darurat",
+     13
+    ],
+    [
+     "narkoba",
+     8
+    ],
+    [
+     "perempuan_anak",
+     6
     ]
    ]
   },
@@ -1296,6 +1296,29 @@
    ],
    "kejadian_ditanggapi": 6,
    "penanggung_jawab": "Kasat Binmas Polrestabes Medan bersama pemerintah daerah"
+  },
+  {
+   "kode_kab": "7471",
+   "kabkota": "Kota Kendari",
+   "kode_prov": "74",
+   "provinsi": "Sulawesi Tenggara",
+   "polda": "Polda Sulawesi Tenggara",
+   "polres": "Polresta Kendari",
+   "topik": "konflik",
+   "nama": "Konflik dan kerumunan",
+   "kejadian": 7,
+   "kasus": 22,
+   "tanggal": [
+    "2026-11-28",
+    "2026-12-01",
+    "2026-12-04",
+    "2026-12-07",
+    "2026-12-11",
+    "2026-12-22",
+    "2026-12-27"
+   ],
+   "kejadian_ditanggapi": 6,
+   "penanggung_jawab": "Kasat Binmas Polresta Kendari bersama pemerintah daerah"
   },
   {
    "kode_kab": "1275",
@@ -1661,28 +1684,6 @@
    ],
    "kejadian_ditanggapi": 4,
    "penanggung_jawab": "Kasat Binmas Polresta Bogor Kota bersama pemerintah daerah"
-  },
-  {
-   "kode_kab": "7471",
-   "kabkota": "Kota Kendari",
-   "kode_prov": "74",
-   "provinsi": "Sulawesi Tenggara",
-   "polda": "Polda Sulawesi Tenggara",
-   "polres": "Polresta Kendari",
-   "topik": "konflik",
-   "nama": "Konflik dan kerumunan",
-   "kejadian": 6,
-   "kasus": 21,
-   "tanggal": [
-    "2026-11-28",
-    "2026-12-01",
-    "2026-12-04",
-    "2026-12-07",
-    "2026-12-11",
-    "2026-12-22"
-   ],
-   "kejadian_ditanggapi": 6,
-   "penanggung_jawab": "Kasat Binmas Polresta Kendari bersama pemerintah daerah"
   },
   {
    "kode_kab": "3515",
@@ -2231,7 +2232,7 @@
     "2026-12-19",
     "2026-12-24"
    ],
-   "kejadian_ditanggapi": 2,
+   "kejadian_ditanggapi": 3,
    "penanggung_jawab": "Kasat Binmas Polres Pekalongan Kota bersama pemerintah daerah"
   },
   {
