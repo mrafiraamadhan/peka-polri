@@ -1,17 +1,28 @@
 {
- "diperbarui_utc": "2026-12-27T04:08:01Z",
+ "diperbarui_utc": "2026-12-27T04:59:14Z",
  "terbaru": {
   "waktu_utc": "2026-12-27T04:03:09Z",
   "magnitudo": 5.2,
   "kedalaman": "10 km",
-  "wilayah": "17 km TimurLaut BURU-MALUKU",
-  "potensi": "Tidak berpotensi tsunami",
-  "dirasakan": "",
+  "wilayah": "Pusat gempa berada di laut 17 km Timur Laut Buru",
+  "potensi": "Gempa ini dirasakan untuk diteruskan pada masyarakat",
+  "dirasakan": "IV Namlea",
   "koordinat": "-3.12,127.17",
-  "prov": "Maluku",
-  "kode_prov": "81"
+  "prov": null,
+  "kode_prov": null
  },
  "dirasakan": [
+  {
+   "waktu_utc": "2026-12-27T04:03:09Z",
+   "magnitudo": 5.2,
+   "kedalaman": "10 km",
+   "wilayah": "Pusat gempa berada di laut 17 km Timur Laut Buru",
+   "potensi": null,
+   "dirasakan": "IV Namlea",
+   "koordinat": "-3.12,127.17",
+   "prov": null,
+   "kode_prov": null
+  },
   {
    "waktu_utc": "2026-12-25T21:52:21Z",
    "magnitudo": 5.9,
@@ -165,17 +176,6 @@
    "koordinat": "-8.33,120.39",
    "prov": "Nusa Tenggara Timur",
    "kode_prov": "53"
-  },
-  {
-   "waktu_utc": "2026-12-15T11:51:58Z",
-   "magnitudo": 3.0,
-   "kedalaman": "5 km",
-   "wilayah": "Pusat gempa berada di laut 68 km Barat Laut Poso",
-   "potensi": null,
-   "dirasakan": "II-III Parigi",
-   "koordinat": "-0.95,120.34",
-   "prov": null,
-   "kode_prov": null
   }
  ],
  "m5": [
