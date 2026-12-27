@@ -1,24 +1,24 @@
 {
- "diperbarui_utc": "2026-12-27T22:17:02Z",
+ "diperbarui_utc": "2026-12-27T23:08:30Z",
  "versi_aturan": "2026-10-31",
  "jalur_khusus_jenis": {
   "perkara": 3,
-  "anggota": 13
+  "anggota": 12
  },
  "anggota_sudah_ditangani": 11,
  "jendela_jam": 72,
  "status": {
   "DARURAT": 1,
-  "JALUR KHUSUS": 16,
+  "JALUR KHUSUS": 15,
   "TINDAK": 45,
-  "PANTAU": 186,
-  "TERCATAT": 1066
+  "PANTAU": 184,
+  "TERCATAT": 1064
  },
- "kasus_aktif": 1314,
+ "kasus_aktif": 1309,
  "topik": {
   "anggota": {
    "nama": "Perilaku anggota",
-   "kasus": 24
+   "kasus": 23
   },
   "perempuan_anak": {
    "nama": "Kekerasan terhadap perempuan dan anak",
@@ -26,23 +26,23 @@
   },
   "narkoba": {
    "nama": "Narkoba",
-   "kasus": 299
+   "kasus": 296
   },
   "penipuan": {
    "nama": "Penipuan dan kejahatan daring",
-   "kasus": 123
+   "kasus": 124
   },
   "jalanan": {
    "nama": "Kejahatan jalanan",
-   "kasus": 234
+   "kasus": 235
   },
   "konflik": {
    "nama": "Konflik dan kerumunan",
-   "kasus": 79
+   "kasus": 78
   },
   "lalulintas": {
    "nama": "Lalu lintas",
-   "kasus": 85
+   "kasus": 86
   },
   "layanan": {
    "nama": "Layanan kepolisian",
@@ -50,7 +50,7 @@
   },
   "darurat": {
    "nama": "Bencana dan keadaan darurat",
-   "kasus": 396
+   "kasus": 393
   }
  },
  "provinsi": {
@@ -92,7 +92,7 @@
    "JALUR KHUSUS": 2,
    "TINDAK": 1,
    "PANTAU": 14,
-   "TERCATAT": 41
+   "TERCATAT": 40
   },
   "32": {
    "nama": "Jawa Barat",
@@ -121,7 +121,7 @@
    "polda": "Polda Lampung",
    "TINDAK": 3,
    "PANTAU": 3,
-   "TERCATAT": 35
+   "TERCATAT": 34
   },
   "36": {
    "nama": "Banten",
@@ -141,7 +141,7 @@
    "nama": "Aceh",
    "polda": "Polda Aceh",
    "TINDAK": 3,
-   "PANTAU": 6,
+   "PANTAU": 5,
    "TERCATAT": 20
   },
   "31": {
@@ -149,7 +149,7 @@
    "polda": "Polda Metro Jaya",
    "TINDAK": 1,
    "PANTAU": 17,
-   "TERCATAT": 37
+   "TERCATAT": 36
   },
   "92": {
    "nama": "Papua Barat Daya",
@@ -170,14 +170,14 @@
    "polda": "Polda Jawa Timur",
    "TINDAK": 7,
    "PANTAU": 13,
-   "TERCATAT": 59
+   "TERCATAT": 58
   },
   "51": {
    "nama": "Bali",
    "polda": "Polda Bali",
    "TINDAK": 2,
    "PANTAU": 4,
-   "TERCATAT": 13
+   "TERCATAT": 12
   },
   "74": {
    "nama": "Sulawesi Tenggara",
@@ -224,8 +224,8 @@
   "94": {
    "nama": "Papua",
    "polda": "Polda Papua",
-   "PANTAU": 13,
-   "TERCATAT": 8
+   "PANTAU": 12,
+   "TERCATAT": 9
   },
   "71": {
    "nama": "Sulawesi Utara",
@@ -306,40 +306,40 @@
  },
  "langkah": {
   "dengar": {
-   "artikel": 878,
-   "sumber": 3
+   "artikel": 879,
+   "sumber": 2
   },
   "pilah": {
-   "relevan": 14,
-   "sudah_ada": 861,
+   "relevan": 13,
+   "sudah_ada": 865,
    "hoaks": 0,
    "tidak_relevan": 0,
-   "bukan_kejadian": 3,
+   "bukan_kejadian": 1,
    "luar_negeri": 0,
-   "kasus_baru": 6,
-   "digabung": 8
+   "kasus_baru": 4,
+   "digabung": 9
   },
   "timbang": {
    "DARURAT": 1,
-   "JALUR KHUSUS": 16,
+   "JALUR KHUSUS": 15,
    "TINDAK": 45,
-   "PANTAU": 186,
-   "TERCATAT": 1066
+   "PANTAU": 184,
+   "TERCATAT": 1064
   },
   "teruskan": {
    "polda": 35,
-   "kasus": 248
+   "kasus": 245
   },
   "kabarkan": {
-   "tanggapan_terlihat": 529,
-   "kasus": 1314,
-   "tanggapan_sejak_berita_pertama": 451,
-   "median_jeda_jam": 13.8,
-   "n_jeda": 78,
-   "melewati_batas": 126
+   "tanggapan_terlihat": 528,
+   "kasus": 1309,
+   "tanggapan_sejak_berita_pertama": 449,
+   "median_jeda_jam": 13.0,
+   "n_jeda": 79,
+   "melewati_batas": 124
   },
   "arsipkan": {
-   "baris": 26137,
+   "baris": 26141,
    "dikoreksi": 77,
    "bulan": 3,
    "hari_riwayat": 28
@@ -359,7 +359,7 @@
    "prov": "DKI Jakarta",
    "topik": "penipuan",
    "nama": "Penipuan dan kejahatan daring",
-   "hari_ini": 11,
+   "hari_ini": 10,
    "rata": 1.43
   },
   {
@@ -398,36 +398,5 @@
  "lonjakan_nasional": [],
  "hari_riwayat": 28,
  "gempa_darurat": [],
- "hoaks_terbaru": [
-  {
-   "judul": "[SALAH] Ketua Komnas HAM: \"Ikhlaskan Saja Kalau Kena Begal\"",
-   "url": "https://turnbackhoax.id/articles/37822-salah-ketua-komnas-ham-ikhlaskan-saja-kalau-kena-begal",
-   "terbit": null
-  },
-  {
-   "judul": "[SALAH] Video “Banjir di Aceh Utara pada Desember 2026”",
-   "url": "https://turnbackhoax.id/articles/37806-salah-video-banjir-di-aceh-utara-pada-desember-2026",
-   "terbit": null
-  },
-  {
-   "judul": "[BELUM TERBUKTI] Daftar Nama Orang Yang Disadap Mantan Kapolri Listyo",
-   "url": "https://turnbackhoax.id/articles/37797-belum-terbukti-daftar-nama-orang-yang-disadap-mantan-kapolri-listyo",
-   "terbit": null
-  },
-  {
-   "judul": "[SALAH] Prabowo Beri Kode Kapolri untuk Jemput Jokowi",
-   "url": "https://turnbackhoax.id/articles/37794-salah-prabowo-beri-kode-kapolri-untuk-jemput-jokowi",
-   "terbit": null
-  },
-  {
-   "judul": "[PENIPUAN] Tautan Penerimaan Guru Bestari Literasi Indonesia",
-   "url": "https://turnbackhoax.id/articles/37793-penipuan-tautan-penerimaan-guru-bestari-literasi-indonesia",
-   "terbit": null
-  },
-  {
-   "judul": "[SALAH] Video Bahlil Menangis Setelah Dicampakkan dari Kabinet Prabowo",
-   "url": "https://turnbackhoax.id/articles/37792-salah-video-bahlil-menangis-setelah-dicampakkan-dari-kabinet-prabowo",
-   "terbit": null
-  }
- ]
+ "hoaks_terbaru": []
 }
