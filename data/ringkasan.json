@@ -1,24 +1,24 @@
 {
- "diperbarui_utc": "2026-12-27T21:25:20Z",
+ "diperbarui_utc": "2026-12-27T22:17:02Z",
  "versi_aturan": "2026-10-31",
  "jalur_khusus_jenis": {
-  "perkara": 2,
-  "anggota": 14
+  "perkara": 3,
+  "anggota": 13
  },
  "anggota_sudah_ditangani": 11,
  "jendela_jam": 72,
  "status": {
   "DARURAT": 1,
   "JALUR KHUSUS": 16,
-  "TINDAK": 44,
-  "PANTAU": 187,
+  "TINDAK": 45,
+  "PANTAU": 186,
   "TERCATAT": 1066
  },
  "kasus_aktif": 1314,
  "topik": {
   "anggota": {
    "nama": "Perilaku anggota",
-   "kasus": 25
+   "kasus": 24
   },
   "perempuan_anak": {
    "nama": "Kekerasan terhadap perempuan dan anak",
@@ -26,7 +26,7 @@
   },
   "narkoba": {
    "nama": "Narkoba",
-   "kasus": 300
+   "kasus": 299
   },
   "penipuan": {
    "nama": "Penipuan dan kejahatan daring",
@@ -34,15 +34,15 @@
   },
   "jalanan": {
    "nama": "Kejahatan jalanan",
-   "kasus": 235
+   "kasus": 234
   },
   "konflik": {
    "nama": "Konflik dan kerumunan",
-   "kasus": 78
+   "kasus": 79
   },
   "lalulintas": {
    "nama": "Lalu lintas",
-   "kasus": 84
+   "kasus": 85
   },
   "layanan": {
    "nama": "Layanan kepolisian",
@@ -50,7 +50,7 @@
   },
   "darurat": {
    "nama": "Bencana dan keadaan darurat",
-   "kasus": 395
+   "kasus": 396
   }
  },
  "provinsi": {
@@ -65,7 +65,7 @@
   "73": {
    "nama": "Sulawesi Selatan",
    "polda": "Polda Sulawesi Selatan",
-   "JALUR KHUSUS": 4,
+   "JALUR KHUSUS": 3,
    "TINDAK": 2,
    "PANTAU": 13,
    "TERCATAT": 10
@@ -97,9 +97,9 @@
   "32": {
    "nama": "Jawa Barat",
    "polda": "Polda Jawa Barat",
-   "JALUR KHUSUS": 1,
+   "JALUR KHUSUS": 2,
    "TINDAK": 3,
-   "PANTAU": 16,
+   "PANTAU": 17,
    "TERCATAT": 54
   },
   "53": {
@@ -128,14 +128,14 @@
    "polda": "Polda Banten",
    "TINDAK": 2,
    "PANTAU": 6,
-   "TERCATAT": 14
+   "TERCATAT": 13
   },
   "14": {
    "nama": "Riau",
    "polda": "Polda Riau",
    "TINDAK": 2,
    "PANTAU": 4,
-   "TERCATAT": 16
+   "TERCATAT": 17
   },
   "11": {
    "nama": "Aceh",
@@ -149,7 +149,7 @@
    "polda": "Polda Metro Jaya",
    "TINDAK": 1,
    "PANTAU": 17,
-   "TERCATAT": 38
+   "TERCATAT": 37
   },
   "92": {
    "nama": "Papua Barat Daya",
@@ -168,7 +168,7 @@
   "35": {
    "nama": "Jawa Timur",
    "polda": "Polda Jawa Timur",
-   "TINDAK": 6,
+   "TINDAK": 7,
    "PANTAU": 13,
    "TERCATAT": 59
   },
@@ -197,7 +197,7 @@
    "nama": "Kalimantan Timur",
    "polda": "Polda Kalimantan Timur",
    "TINDAK": 2,
-   "PANTAU": 3,
+   "PANTAU": 1,
    "TERCATAT": 4
   },
   "61": {
@@ -226,6 +226,12 @@
    "polda": "Polda Papua",
    "PANTAU": 13,
    "TERCATAT": 8
+  },
+  "71": {
+   "nama": "Sulawesi Utara",
+   "polda": "Polda Sulawesi Utara",
+   "PANTAU": 1,
+   "TERCATAT": 2
   },
   "81": {
    "nama": "Maluku",
@@ -256,12 +262,6 @@
    "polda": "Polda Kepulauan Riau",
    "PANTAU": 4,
    "TERCATAT": 18
-  },
-  "71": {
-   "nama": "Sulawesi Utara",
-   "polda": "Polda Sulawesi Utara",
-   "PANTAU": 1,
-   "TERCATAT": 2
   },
   "15": {
    "nama": "Jambi",
@@ -306,24 +306,24 @@
  },
  "langkah": {
   "dengar": {
-   "artikel": 867,
-   "sumber": 4
+   "artikel": 878,
+   "sumber": 3
   },
   "pilah": {
-   "relevan": 20,
-   "sudah_ada": 837,
+   "relevan": 14,
+   "sudah_ada": 861,
    "hoaks": 0,
-   "tidak_relevan": 8,
-   "bukan_kejadian": 2,
+   "tidak_relevan": 0,
+   "bukan_kejadian": 3,
    "luar_negeri": 0,
-   "kasus_baru": 12,
+   "kasus_baru": 6,
    "digabung": 8
   },
   "timbang": {
    "DARURAT": 1,
    "JALUR KHUSUS": 16,
-   "TINDAK": 44,
-   "PANTAU": 187,
+   "TINDAK": 45,
+   "PANTAU": 186,
    "TERCATAT": 1066
   },
   "teruskan": {
@@ -336,10 +336,10 @@
    "tanggapan_sejak_berita_pertama": 451,
    "median_jeda_jam": 13.8,
    "n_jeda": 78,
-   "melewati_batas": 128
+   "melewati_batas": 126
   },
   "arsipkan": {
-   "baris": 26131,
+   "baris": 26137,
    "dikoreksi": 77,
    "bulan": 3,
    "hari_riwayat": 28
@@ -368,7 +368,7 @@
    "topik": "narkoba",
    "nama": "Narkoba",
    "hari_ini": 33,
-   "rata": 3.39
+   "rata": 3.43
   },
   {
    "kode_prov": "73",
@@ -395,16 +395,7 @@
    "rata": 1.93
   }
  ],
- "lonjakan_nasional": [
-  {
-   "topik": "anggota",
-   "nama": "Perilaku anggota",
-   "kemarin": 1,
-   "rata28": 1.2,
-   "rasio": 0.85,
-   "lonjakan": false
-  }
- ],
+ "lonjakan_nasional": [],
  "hari_riwayat": 28,
  "gempa_darurat": [],
  "hoaks_terbaru": [
