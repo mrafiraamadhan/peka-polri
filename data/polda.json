@@ -1,28 +1,28 @@
 {
- "diperbarui_utc": "2026-12-28T22:02:45Z",
+ "diperbarui_utc": "2026-12-28T22:54:30Z",
  "jendela_hari": 30,
  "hari_riwayat": 28,
  "arsip_sejak_utc": "2026-10-27T13:00:00Z",
- "kasus_tanpa_polda": 5532,
+ "kasus_tanpa_polda": 5537,
  "polda": [
   {
    "polda": "Polda Jawa Timur",
    "provinsi": [
     "35"
    ],
-   "kasus": 915,
+   "kasus": 914,
    "perlu": 442,
    "perlu_tanggap": 92,
    "persen_tanggap": 20.8,
-   "tanggap": 441,
+   "tanggap": 440,
    "jalur_khusus": 38,
-   "melewati_batas": 265,
+   "melewati_batas": 266,
    "median_jeda_jam": 16.9,
    "n_jeda": 92,
    "topik_teratas": [
     [
      "jalanan",
-     295
+     294
     ],
     [
      "darurat",
@@ -68,11 +68,11 @@
    "provinsi": [
     "32"
    ],
-   "kasus": 635,
-   "perlu": 247,
+   "kasus": 634,
+   "perlu": 246,
    "perlu_tanggap": 50,
-   "persen_tanggap": 20.2,
-   "tanggap": 298,
+   "persen_tanggap": 20.3,
+   "tanggap": 297,
    "jalur_khusus": 11,
    "melewati_batas": 154,
    "median_jeda_jam": 18.3,
@@ -80,11 +80,11 @@
    "topik_teratas": [
     [
      "darurat",
-     178
+     179
     ],
     [
      "jalanan",
-     157
+     155
     ],
     [
      "narkoba",
@@ -329,7 +329,7 @@
    "provinsi": [
     "11"
    ],
-   "kasus": 305,
+   "kasus": 304,
    "perlu": 76,
    "perlu_tanggap": 8,
    "persen_tanggap": 10.5,
@@ -341,7 +341,7 @@
    "topik_teratas": [
     [
      "darurat",
-     146
+     145
     ],
     [
      "narkoba",
@@ -1206,30 +1206,6 @@
    "penanggung_jawab": "Kasat Binmas Polrestabes Medan bersama pemerintah daerah"
   },
   {
-   "kode_kab": "3272",
-   "kabkota": "Kota Sukabumi",
-   "kode_prov": "32",
-   "provinsi": "Jawa Barat",
-   "polda": "Polda Jawa Barat",
-   "polres": "Polres Sukabumi Kota",
-   "topik": "jalanan",
-   "nama": "Kejahatan jalanan",
-   "kejadian": 8,
-   "kasus": 21,
-   "tanggal": [
-    "2026-11-29",
-    "2026-12-02",
-    "2026-12-05",
-    "2026-12-09",
-    "2026-12-14",
-    "2026-12-19",
-    "2026-12-22",
-    "2026-12-26"
-   ],
-   "kejadian_ditanggapi": 7,
-   "penanggung_jawab": "Kasat Binmas Polres Sukabumi Kota bersama pemerintah daerah"
-  },
-  {
    "kode_kab": "3524",
    "kabkota": "Kabupaten Lamongan",
    "kode_prov": "35",
@@ -1287,7 +1263,7 @@
    "topik": "jalanan",
    "nama": "Kejahatan jalanan",
    "kejadian": 7,
-   "kasus": 54,
+   "kasus": 53,
    "tanggal": [
     "2026-11-29",
     "2026-12-02",
@@ -1345,6 +1321,29 @@
    ],
    "kejadian_ditanggapi": 6,
    "penanggung_jawab": "Kasat Binmas Polresta Pekanbaru bersama pemerintah daerah"
+  },
+  {
+   "kode_kab": "3272",
+   "kabkota": "Kota Sukabumi",
+   "kode_prov": "32",
+   "provinsi": "Jawa Barat",
+   "polda": "Polda Jawa Barat",
+   "polres": "Polres Sukabumi Kota",
+   "topik": "jalanan",
+   "nama": "Kejahatan jalanan",
+   "kejadian": 7,
+   "kasus": 19,
+   "tanggal": [
+    "2026-11-30",
+    "2026-12-04",
+    "2026-12-08",
+    "2026-12-14",
+    "2026-12-19",
+    "2026-12-22",
+    "2026-12-26"
+   ],
+   "kejadian_ditanggapi": 6,
+   "penanggung_jawab": "Kasat Binmas Polres Sukabumi Kota bersama pemerintah daerah"
   },
   {
    "kode_kab": "3273",
@@ -2068,6 +2067,28 @@
    "penanggung_jawab": "Kasat Binmas Polres Batu Bara bersama pemerintah daerah"
   },
   {
+   "kode_kab": "3203",
+   "kabkota": "Kabupaten Cianjur",
+   "kode_prov": "32",
+   "provinsi": "Jawa Barat",
+   "polda": "Polda Jawa Barat",
+   "polres": "Polres Cianjur",
+   "topik": "darurat",
+   "nama": "Bencana dan keadaan darurat",
+   "kejadian": 6,
+   "kasus": 11,
+   "tanggal": [
+    "2026-11-29",
+    "2026-12-10",
+    "2026-12-14",
+    "2026-12-20",
+    "2026-12-25",
+    "2026-12-28"
+   ],
+   "kejadian_ditanggapi": 2,
+   "penanggung_jawab": "Kasat Binmas Polres Cianjur bersama pemerintah daerah"
+  },
+  {
    "kode_kab": "3513",
    "kabkota": "Kabupaten Probolinggo",
    "kode_prov": "35",
@@ -2440,28 +2461,6 @@
    ],
    "kejadian_ditanggapi": 3,
    "penanggung_jawab": "Kasat Binmas Polresta Tanjungpinang bersama pemerintah daerah"
-  },
-  {
-   "kode_kab": "1103",
-   "kabkota": "Kabupaten Aceh Selatan",
-   "kode_prov": "11",
-   "provinsi": "Aceh",
-   "polda": "Polda Aceh",
-   "polres": "Polres Aceh Selatan",
-   "topik": "darurat",
-   "nama": "Bencana dan keadaan darurat",
-   "kejadian": 6,
-   "kasus": 6,
-   "tanggal": [
-    "2026-12-02",
-    "2026-12-05",
-    "2026-12-14",
-    "2026-12-17",
-    "2026-12-20",
-    "2026-12-28"
-   ],
-   "kejadian_ditanggapi": 0,
-   "penanggung_jawab": "Kasat Binmas Polres Aceh Selatan bersama pemerintah daerah"
   }
  ],
  "aturan_rawan": {

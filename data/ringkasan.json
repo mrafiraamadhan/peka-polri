@@ -1,5 +1,5 @@
 {
- "diperbarui_utc": "2026-12-28T22:02:45Z",
+ "diperbarui_utc": "2026-12-28T22:54:30Z",
  "versi_aturan": "2026-10-31",
  "jalur_khusus_jenis": {
   "anggota": 20,
@@ -12,9 +12,9 @@
   "JALUR KHUSUS": 30,
   "TINDAK": 62,
   "PANTAU": 178,
-  "TERCATAT": 1254
+  "TERCATAT": 1256
  },
- "kasus_aktif": 1527,
+ "kasus_aktif": 1529,
  "topik": {
   "anggota": {
    "nama": "Perilaku anggota",
@@ -26,19 +26,19 @@
   },
   "narkoba": {
    "nama": "Narkoba",
-   "kasus": 346
+   "kasus": 345
   },
   "penipuan": {
    "nama": "Penipuan dan kejahatan daring",
-   "kasus": 155
+   "kasus": 156
   },
   "jalanan": {
    "nama": "Kejahatan jalanan",
-   "kasus": 263
+   "kasus": 264
   },
   "konflik": {
    "nama": "Konflik dan kerumunan",
-   "kasus": 90
+   "kasus": 89
   },
   "lalulintas": {
    "nama": "Lalu lintas",
@@ -50,7 +50,7 @@
   },
   "darurat": {
    "nama": "Bencana dan keadaan darurat",
-   "kasus": 448
+   "kasus": 450
   }
  },
  "provinsi": {
@@ -61,7 +61,7 @@
    "JALUR KHUSUS": 2,
    "TINDAK": 3,
    "PANTAU": 26,
-   "TERCATAT": 46
+   "TERCATAT": 47
   },
   "31": {
    "nama": "DKI Jakarta",
@@ -70,7 +70,7 @@
    "JALUR KHUSUS": 1,
    "TINDAK": 2,
    "PANTAU": 17,
-   "TERCATAT": 55
+   "TERCATAT": 54
   },
   "35": {
    "nama": "Jawa Timur",
@@ -223,7 +223,7 @@
    "polda": "Polda Sumatera Utara",
    "TINDAK": 2,
    "PANTAU": 3,
-   "TERCATAT": 34
+   "TERCATAT": 33
   },
   "97": {
    "nama": "Papua Pegunungan",
@@ -322,36 +322,36 @@
    "sumber": 4
   },
   "pilah": {
-   "relevan": 9,
-   "sudah_ada": 892,
+   "relevan": 13,
+   "sudah_ada": 888,
    "hoaks": 0,
    "tidak_relevan": 1,
    "bukan_kejadian": 3,
    "luar_negeri": 0,
-   "kasus_baru": 4,
-   "digabung": 5
+   "kasus_baru": 6,
+   "digabung": 7
   },
   "timbang": {
    "DARURAT": 3,
    "JALUR KHUSUS": 30,
    "TINDAK": 62,
    "PANTAU": 178,
-   "TERCATAT": 1254
+   "TERCATAT": 1256
   },
   "teruskan": {
    "polda": 35,
    "kasus": 273
   },
   "kabarkan": {
-   "tanggapan_terlihat": 605,
-   "kasus": 1527,
-   "tanggapan_sejak_berita_pertama": 500,
+   "tanggapan_terlihat": 603,
+   "kasus": 1529,
+   "tanggapan_sejak_berita_pertama": 498,
    "median_jeda_jam": 8.3,
    "n_jeda": 105,
-   "melewati_batas": 126
+   "melewati_batas": 127
   },
   "arsipkan": {
-   "baris": 26690,
+   "baris": 26696,
    "dikoreksi": 77,
    "bulan": 3,
    "hari_riwayat": 28
@@ -417,12 +417,12 @@
  ],
  "lonjakan_nasional": [
   {
-   "topik": "jalanan",
-   "nama": "Kejahatan jalanan",
-   "kemarin": 0,
-   "rata28": 0.3,
-   "rasio": 0.0,
-   "lonjakan": false
+   "topik": "layanan",
+   "nama": "Layanan kepolisian",
+   "kemarin": 7,
+   "rata28": 0.4,
+   "rasio": 17.82,
+   "lonjakan": true
   }
  ],
  "hari_riwayat": 28,
