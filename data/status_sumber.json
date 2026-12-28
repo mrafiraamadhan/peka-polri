@@ -1,29 +1,29 @@
 {
- "diperbarui_utc": "2026-12-28T15:46:27Z",
+ "diperbarui_utc": "2026-12-28T16:37:58Z",
  "sumber": {
   "Berita daring (Google News RSS)": {
-   "dicek_utc": "2026-12-28T15:47:05Z",
+   "dicek_utc": "2026-12-28T16:38:35Z",
    "ok": true,
-   "n": 900,
+   "n": 902,
    "pesan": "10 dari 10 kueri berhasil",
    "berkas": "kasus_terkini.json"
   },
   "Daftar hoaks TurnBackHoax (MAFINDO)": {
-   "dicek_utc": "2026-12-28T15:47:07Z",
-   "ok": true,
-   "n": 10,
-   "pesan": "10 klaim terbaru",
+   "dicek_utc": "2026-12-28T16:38:59Z",
+   "ok": false,
+   "n": 0,
+   "pesan": "403 Client Error: Forbidden for url: https://turnbackhoax.id/feed/",
    "berkas": "ringkasan.json"
   },
   "Gempa BMKG": {
-   "dicek_utc": "2026-12-28T15:47:08Z",
+   "dicek_utc": "2026-12-28T16:39:00Z",
    "ok": true,
    "n": 3,
    "pesan": "3 dari 3 berkas",
    "berkas": "bmkg.json"
   },
   "Volume berita GDELT (90 hari)": {
-   "dicek_utc": "2026-12-28T15:47:28Z",
+   "dicek_utc": "2026-12-28T16:39:20Z",
    "ok": false,
    "n": 9,
    "pesan": "0 dari 9 topik diperbarui; topik lain memakai deret terakhir (GDELT membatasi permintaan (429))",
@@ -31,10 +31,10 @@
   }
  },
  "log": [
-  "15:46:27 PEKA mulai 2026-12-28T15:46:27Z ",
-  "15:47:05 dengar berita: 900 artikel dari 10 kueri (Google ok 10, Bing 0)",
-  "15:47:28 dengar GDELT: 0/9 topik diperbarui | berhenti: GDELT membatasi permintaan (429)",
-  "15:47:28 pilah: {'masuk': 900, 'sudah_ada': 851, 'bukan_kejadian': 14, 'hoaks': 1, 'tidak_relevan': 1, 'kasus_baru': 16, 'gabung': 17, 'relevan': 33}",
-  "15:47:28 papan Polda: 38 Polda berkasus | titik rawan: 523"
+  "16:37:59 PEKA mulai 2026-12-28T16:37:58Z ",
+  "16:38:35 dengar berita: 902 artikel dari 10 kueri (Google ok 10, Bing 0)",
+  "16:39:20 dengar GDELT: 0/9 topik diperbarui | berhenti: GDELT membatasi permintaan (429)",
+  "16:39:20 pilah: {'masuk': 902, 'sudah_ada': 873, 'bukan_kejadian': 6, 'kasus_baru': 9, 'gabung': 14, 'relevan': 23}",
+  "16:39:21 papan Polda: 38 Polda berkasus | titik rawan: 523"
  ]
 }
