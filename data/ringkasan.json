@@ -1,5 +1,5 @@
 {
- "diperbarui_utc": "2026-12-28T19:27:38Z",
+ "diperbarui_utc": "2026-12-28T20:19:19Z",
  "versi_aturan": "2026-10-31",
  "jalur_khusus_jenis": {
   "anggota": 20,
@@ -10,9 +10,9 @@
  "status": {
   "DARURAT": 3,
   "JALUR KHUSUS": 30,
-  "TINDAK": 61,
-  "PANTAU": 178,
-  "TERCATAT": 1255
+  "TINDAK": 62,
+  "PANTAU": 176,
+  "TERCATAT": 1256
  },
  "kasus_aktif": 1527,
  "topik": {
@@ -69,7 +69,7 @@
    "JALUR KHUSUS": 1,
    "TINDAK": 2,
    "PANTAU": 17,
-   "TERCATAT": 54
+   "TERCATAT": 55
   },
   "35": {
    "nama": "Jawa Timur",
@@ -183,12 +183,19 @@
    "PANTAU": 1,
    "TERCATAT": 5
   },
+  "52": {
+   "nama": "Nusa Tenggara Barat",
+   "polda": "Polda Nusa Tenggara Barat",
+   "TINDAK": 1,
+   "PANTAU": 7,
+   "TERCATAT": 13
+  },
   "61": {
    "nama": "Kalimantan Barat",
    "polda": "Polda Kalimantan Barat",
    "TINDAK": 2,
    "PANTAU": 4,
-   "TERCATAT": 20
+   "TERCATAT": 21
   },
   "74": {
    "nama": "Sulawesi Tenggara",
@@ -238,12 +245,6 @@
    "TINDAK": 1,
    "PANTAU": 4,
    "TERCATAT": 6
-  },
-  "52": {
-   "nama": "Nusa Tenggara Barat",
-   "polda": "Polda Nusa Tenggara Barat",
-   "PANTAU": 9,
-   "TERCATAT": 12
   },
   "71": {
    "nama": "Sulawesi Utara",
@@ -318,36 +319,36 @@
  "langkah": {
   "dengar": {
    "artikel": 906,
-   "sumber": 4
+   "sumber": 2
   },
   "pilah": {
-   "relevan": 8,
-   "sudah_ada": 886,
+   "relevan": 4,
+   "sudah_ada": 897,
    "hoaks": 0,
-   "tidak_relevan": 4,
-   "bukan_kejadian": 6,
-   "luar_negeri": 2,
-   "kasus_baru": 6,
-   "digabung": 2
+   "tidak_relevan": 1,
+   "bukan_kejadian": 3,
+   "luar_negeri": 1,
+   "kasus_baru": 1,
+   "digabung": 3
   },
   "timbang": {
    "DARURAT": 3,
    "JALUR KHUSUS": 30,
-   "TINDAK": 61,
-   "PANTAU": 178,
-   "TERCATAT": 1255
+   "TINDAK": 62,
+   "PANTAU": 176,
+   "TERCATAT": 1256
   },
   "teruskan": {
    "polda": 35,
-   "kasus": 272
+   "kasus": 271
   },
   "kabarkan": {
-   "tanggapan_terlihat": 603,
+   "tanggapan_terlihat": 605,
    "kasus": 1527,
-   "tanggapan_sejak_berita_pertama": 499,
-   "median_jeda_jam": 8.9,
-   "n_jeda": 104,
-   "melewati_batas": 124
+   "tanggapan_sejak_berita_pertama": 500,
+   "median_jeda_jam": 8.3,
+   "n_jeda": 105,
+   "melewati_batas": 125
   },
   "arsipkan": {
    "baris": 26682,
@@ -362,7 +363,7 @@
    "prov": "Sumatera Selatan",
    "topik": "narkoba",
    "nama": "Narkoba",
-   "hari_ini": 19,
+   "hari_ini": 17,
    "rata": 4.14
   },
   {
@@ -414,48 +415,8 @@
    "rata": 1.82
   }
  ],
- "lonjakan_nasional": [
-  {
-   "topik": "penipuan",
-   "nama": "Penipuan dan kejahatan daring",
-   "kemarin": 17,
-   "rata28": 1.4,
-   "rasio": 12.53,
-   "lonjakan": true
-  }
- ],
+ "lonjakan_nasional": [],
  "hari_riwayat": 28,
  "gempa_darurat": [],
- "hoaks_terbaru": [
-  {
-   "judul": "[SALAH] Febrie Adriansyah Dinyatakan Bebas Tak Bersalah",
-   "url": "https://turnbackhoax.id/articles/37827-salah-febrie-adriansyah-dinyatakan-bebas-tak-bersalah",
-   "terbit": null
-  },
-  {
-   "judul": "[SALAH] Gibran Tetap Dianggap Sah Jadi Wapres Hingga 2029",
-   "url": "https://turnbackhoax.id/articles/37824-salah-gibran-tetap-dianggap-sah-jadi-wapres-hingga-2029",
-   "terbit": null
-  },
-  {
-   "judul": "[PENIPUAN] BPJS Kesehatan Beri Bantuan Rp57 Juta per Orang",
-   "url": "https://turnbackhoax.id/articles/37823-penipuan-bpjs-kesehatan-beri-bantuan-rp57-juta-per-orang",
-   "terbit": null
-  },
-  {
-   "judul": "[SALAH] Ketua Komnas HAM: \"Ikhlaskan Saja Kalau Kena Begal\"",
-   "url": "https://turnbackhoax.id/articles/37822-salah-ketua-komnas-ham-ikhlaskan-saja-kalau-kena-begal",
-   "terbit": null
-  },
-  {
-   "judul": "[SALAH] Video “Banjir di Aceh Utara pada Desember 2026”",
-   "url": "https://turnbackhoax.id/articles/37806-salah-video-banjir-di-aceh-utara-pada-desember-2026",
-   "terbit": null
-  },
-  {
-   "judul": "[BELUM TERBUKTI] Daftar Nama Orang Yang Disadap Mantan Kapolri Listyo",
-   "url": "https://turnbackhoax.id/articles/37797-belum-terbukti-daftar-nama-orang-yang-disadap-mantan-kapolri-listyo",
-   "terbit": null
-  }
- ]
+ "hoaks_terbaru": []
 }
