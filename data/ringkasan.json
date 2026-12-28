@@ -1,24 +1,24 @@
 {
- "diperbarui_utc": "2026-12-28T05:00:08Z",
+ "diperbarui_utc": "2026-12-28T05:51:36Z",
  "versi_aturan": "2026-10-31",
  "jalur_khusus_jenis": {
   "anggota": 13,
   "perkara": 3
  },
- "anggota_sudah_ditangani": 11,
+ "anggota_sudah_ditangani": 14,
  "jendela_jam": 72,
  "status": {
   "DARURAT": 1,
   "JALUR KHUSUS": 16,
-  "TINDAK": 45,
-  "PANTAU": 246,
-  "TERCATAT": 1057
+  "TINDAK": 46,
+  "PANTAU": 153,
+  "TERCATAT": 1163
  },
- "kasus_aktif": 1365,
+ "kasus_aktif": 1379,
  "topik": {
   "anggota": {
    "nama": "Perilaku anggota",
-   "kasus": 24
+   "kasus": 27
   },
   "perempuan_anak": {
    "nama": "Kekerasan terhadap perempuan dan anak",
@@ -26,19 +26,19 @@
   },
   "narkoba": {
    "nama": "Narkoba",
-   "kasus": 317
+   "kasus": 318
   },
   "penipuan": {
    "nama": "Penipuan dan kejahatan daring",
-   "kasus": 127
+   "kasus": 132
   },
   "jalanan": {
    "nama": "Kejahatan jalanan",
-   "kasus": 243
+   "kasus": 246
   },
   "konflik": {
    "nama": "Konflik dan kerumunan",
-   "kasus": 83
+   "kasus": 84
   },
   "lalulintas": {
    "nama": "Lalu lintas",
@@ -50,7 +50,7 @@
   },
   "darurat": {
    "nama": "Bencana dan keadaan darurat",
-   "kasus": 419
+   "kasus": 420
   }
  },
  "provinsi": {
@@ -84,15 +84,15 @@
    "JALUR KHUSUS": 3,
    "TINDAK": 1,
    "PANTAU": 16,
-   "TERCATAT": 43
+   "TERCATAT": 45
   },
   "33": {
    "nama": "Jawa Tengah",
    "polda": "Polda Jawa Tengah",
    "JALUR KHUSUS": 1,
    "TINDAK": 5,
-   "PANTAU": 9,
-   "TERCATAT": 44
+   "PANTAU": 8,
+   "TERCATAT": 47
   },
   "32": {
    "nama": "Jawa Barat",
@@ -100,7 +100,7 @@
    "JALUR KHUSUS": 2,
    "TINDAK": 3,
    "PANTAU": 18,
-   "TERCATAT": 53
+   "TERCATAT": 54
   },
   "53": {
    "nama": "Nusa Tenggara Timur",
@@ -119,7 +119,7 @@
   "18": {
    "nama": "Lampung",
    "polda": "Polda Lampung",
-   "TINDAK": 3,
+   "TINDAK": 4,
    "PANTAU": 3,
    "TERCATAT": 33
   },
@@ -149,14 +149,14 @@
    "polda": "Polda Aceh",
    "TINDAK": 3,
    "PANTAU": 5,
-   "TERCATAT": 19
+   "TERCATAT": 20
   },
   "31": {
    "nama": "DKI Jakarta",
    "polda": "Polda Metro Jaya",
    "TINDAK": 1,
-   "PANTAU": 17,
-   "TERCATAT": 40
+   "PANTAU": 16,
+   "TERCATAT": 45
   },
   "63": {
    "nama": "Kalimantan Selatan",
@@ -184,7 +184,7 @@
    "polda": "Polda Kalimantan Timur",
    "TINDAK": 2,
    "PANTAU": 1,
-   "TERCATAT": 5
+   "TERCATAT": 4
   },
   "61": {
    "nama": "Kalimantan Barat",
@@ -206,12 +206,6 @@
    "TINDAK": 1,
    "PANTAU": 3,
    "TERCATAT": 38
-  },
-  "94": {
-   "nama": "Papua",
-   "polda": "Polda Papua",
-   "PANTAU": 10,
-   "TERCATAT": 10
   },
   "52": {
    "nama": "Nusa Tenggara Barat",
@@ -237,23 +231,23 @@
    "PANTAU": 2,
    "TERCATAT": 9
   },
-  "92": {
-   "nama": "Papua Barat Daya",
-   "polda": "Polda yang membawahi Papua Barat Daya",
-   "PANTAU": 2,
-   "TERCATAT": 1
-  },
   "34": {
    "nama": "DI Yogyakarta",
    "polda": "Polda DI Yogyakarta",
    "PANTAU": 2,
-   "TERCATAT": 4
+   "TERCATAT": 5
   },
   "21": {
    "nama": "Kepulauan Riau",
    "polda": "Polda Kepulauan Riau",
    "PANTAU": 4,
-   "TERCATAT": 18
+   "TERCATAT": 19
+  },
+  "94": {
+   "nama": "Papua",
+   "polda": "Polda Papua",
+   "PANTAU": 6,
+   "TERCATAT": 14
   },
   "15": {
    "nama": "Jambi",
@@ -277,7 +271,13 @@
    "nama": "Sumatera Barat",
    "polda": "Polda Sumatera Barat",
    "PANTAU": 2,
-   "TERCATAT": 31
+   "TERCATAT": 30
+  },
+  "92": {
+   "nama": "Papua Barat Daya",
+   "polda": "Polda yang membawahi Papua Barat Daya",
+   "PANTAU": 1,
+   "TERCATAT": 2
   },
   "96": {
    "nama": "Papua Tengah",
@@ -289,7 +289,7 @@
    "nama": "Papua Pegunungan",
    "polda": "Polda yang membawahi Papua Pegunungan",
    "PANTAU": 1,
-   "TERCATAT": 1
+   "TERCATAT": 2
   },
   "65": {
    "nama": "Kalimantan Utara",
@@ -304,40 +304,40 @@
  },
  "langkah": {
   "dengar": {
-   "artikel": 868,
-   "sumber": 3
+   "artikel": 871,
+   "sumber": 4
   },
   "pilah": {
-   "relevan": 69,
-   "sudah_ada": 764,
-   "hoaks": 1,
-   "tidak_relevan": 7,
-   "bukan_kejadian": 24,
-   "luar_negeri": 3,
-   "kasus_baru": 28,
-   "digabung": 41
+   "relevan": 74,
+   "sudah_ada": 769,
+   "hoaks": 2,
+   "tidak_relevan": 1,
+   "bukan_kejadian": 23,
+   "luar_negeri": 2,
+   "kasus_baru": 27,
+   "digabung": 47
   },
   "timbang": {
    "DARURAT": 1,
    "JALUR KHUSUS": 16,
-   "TINDAK": 45,
-   "PANTAU": 246,
-   "TERCATAT": 1057
+   "TINDAK": 46,
+   "PANTAU": 153,
+   "TERCATAT": 1163
   },
   "teruskan": {
    "polda": 35,
-   "kasus": 308
+   "kasus": 216
   },
   "kabarkan": {
-   "tanggapan_terlihat": 548,
-   "kasus": 1365,
-   "tanggapan_sejak_berita_pertama": 465,
-   "median_jeda_jam": 11.2,
-   "n_jeda": 83,
-   "melewati_batas": 158
+   "tanggapan_terlihat": 560,
+   "kasus": 1379,
+   "tanggapan_sejak_berita_pertama": 474,
+   "median_jeda_jam": 11.3,
+   "n_jeda": 86,
+   "melewati_batas": 107
   },
   "arsipkan": {
-   "baris": 26282,
+   "baris": 26309,
    "dikoreksi": 77,
    "bulan": 3,
    "hari_riwayat": 28
@@ -349,7 +349,7 @@
    "prov": "Sumatera Selatan",
    "topik": "narkoba",
    "nama": "Narkoba",
-   "hari_ini": 38,
+   "hari_ini": 36,
    "rata": 3.43
   },
   {
@@ -358,31 +358,15 @@
    "topik": "penipuan",
    "nama": "Penipuan dan kejahatan daring",
    "hari_ini": 15,
-   "rata": 1.43
-  },
-  {
-   "kode_prov": null,
-   "prov": "Tanpa lokasi",
-   "topik": "narkoba",
-   "nama": "Narkoba",
-   "hari_ini": 69,
-   "rata": 34.21
+   "rata": 1.46
   },
   {
    "kode_prov": "11",
    "prov": "Aceh",
    "topik": "narkoba",
    "nama": "Narkoba",
-   "hari_ini": 9,
+   "hari_ini": 6,
    "rata": 1.93
-  },
-  {
-   "kode_prov": "94",
-   "prov": "Papua",
-   "topik": "darurat",
-   "nama": "Bencana dan keadaan darurat",
-   "hari_ini": 5,
-   "rata": 0.46
   },
   {
    "kode_prov": "35",
@@ -393,7 +377,16 @@
    "rata": 3.0
   }
  ],
- "lonjakan_nasional": [],
+ "lonjakan_nasional": [
+  {
+   "topik": "anggota",
+   "nama": "Perilaku anggota",
+   "kemarin": 0,
+   "rata28": 1.2,
+   "rasio": 0.0,
+   "lonjakan": false
+  }
+ ],
  "hari_riwayat": 28,
  "gempa_darurat": [],
  "hoaks_terbaru": [
