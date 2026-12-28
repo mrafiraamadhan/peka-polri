@@ -1,32 +1,32 @@
 {
- "diperbarui_utc": "2026-12-28T17:43:49Z",
+ "diperbarui_utc": "2026-12-28T18:35:08Z",
  "versi_aturan": "2026-10-31",
  "jalur_khusus_jenis": {
-  "anggota": 18,
+  "anggota": 19,
   "perkara": 10
  },
  "anggota_sudah_ditangani": 17,
  "jendela_jam": 72,
  "status": {
-  "DARURAT": 3,
-  "JALUR KHUSUS": 28,
+  "DARURAT": 4,
+  "JALUR KHUSUS": 29,
   "TINDAK": 61,
   "PANTAU": 181,
-  "TERCATAT": 1252
+  "TERCATAT": 1254
  },
- "kasus_aktif": 1525,
+ "kasus_aktif": 1529,
  "topik": {
   "anggota": {
    "nama": "Perilaku anggota",
-   "kasus": 35
+   "kasus": 36
   },
   "perempuan_anak": {
    "nama": "Kekerasan terhadap perempuan dan anak",
-   "kasus": 91
+   "kasus": 90
   },
   "narkoba": {
    "nama": "Narkoba",
-   "kasus": 343
+   "kasus": 344
   },
   "penipuan": {
    "nama": "Penipuan dan kejahatan daring",
@@ -34,7 +34,7 @@
   },
   "jalanan": {
    "nama": "Kejahatan jalanan",
-   "kasus": 266
+   "kasus": 267
   },
   "konflik": {
    "nama": "Konflik dan kerumunan",
@@ -50,7 +50,7 @@
   },
   "darurat": {
    "nama": "Bencana dan keadaan darurat",
-   "kasus": 444
+   "kasus": 446
   }
  },
  "provinsi": {
@@ -75,8 +75,17 @@
    "DARURAT": 1,
    "JALUR KHUSUS": 1,
    "TINDAK": 2,
-   "PANTAU": 19,
+   "PANTAU": 18,
    "TERCATAT": 53
+  },
+  "35": {
+   "nama": "Jawa Timur",
+   "polda": "Polda Jawa Timur",
+   "DARURAT": 1,
+   "JALUR KHUSUS": 2,
+   "TINDAK": 15,
+   "PANTAU": 16,
+   "TERCATAT": 67
   },
   "62": {
    "nama": "Kalimantan Tengah",
@@ -98,8 +107,8 @@
    "polda": "Polda Sumatera Selatan",
    "JALUR KHUSUS": 5,
    "TINDAK": 1,
-   "PANTAU": 20,
-   "TERCATAT": 52
+   "PANTAU": 21,
+   "TERCATAT": 53
   },
   "33": {
    "nama": "Jawa Tengah",
@@ -143,16 +152,8 @@
    "nama": "Sulawesi Tengah",
    "polda": "Polda Sulawesi Tengah",
    "JALUR KHUSUS": 1,
-   "PANTAU": 2,
+   "PANTAU": 3,
    "TERCATAT": 10
-  },
-  "35": {
-   "nama": "Jawa Timur",
-   "polda": "Polda Jawa Timur",
-   "JALUR KHUSUS": 2,
-   "TINDAK": 15,
-   "PANTAU": 16,
-   "TERCATAT": 68
   },
   "19": {
    "nama": "Kepulauan Bangka Belitung",
@@ -275,12 +276,6 @@
    "PANTAU": 6,
    "TERCATAT": 12
   },
-  "76": {
-   "nama": "Sulawesi Barat",
-   "polda": "Polda Sulawesi Barat",
-   "PANTAU": 1,
-   "TERCATAT": 5
-  },
   "17": {
    "nama": "Bengkulu",
    "polda": "Polda Bengkulu",
@@ -305,6 +300,11 @@
    "PANTAU": 1,
    "TERCATAT": 5
   },
+  "76": {
+   "nama": "Sulawesi Barat",
+   "polda": "Polda Sulawesi Barat",
+   "TERCATAT": 5
+  },
   "95": {
    "nama": "Papua Selatan",
    "polda": "Polda yang membawahi Papua Selatan",
@@ -318,40 +318,40 @@
  },
  "langkah": {
   "dengar": {
-   "artikel": 903,
-   "sumber": 3
+   "artikel": 905,
+   "sumber": 4
   },
   "pilah": {
-   "relevan": 3,
-   "sudah_ada": 897,
+   "relevan": 20,
+   "sudah_ada": 876,
    "hoaks": 0,
    "tidak_relevan": 1,
-   "bukan_kejadian": 2,
-   "luar_negeri": 0,
-   "kasus_baru": 1,
-   "digabung": 2
+   "bukan_kejadian": 6,
+   "luar_negeri": 2,
+   "kasus_baru": 7,
+   "digabung": 13
   },
   "timbang": {
-   "DARURAT": 3,
-   "JALUR KHUSUS": 28,
+   "DARURAT": 4,
+   "JALUR KHUSUS": 29,
    "TINDAK": 61,
    "PANTAU": 181,
-   "TERCATAT": 1252
+   "TERCATAT": 1254
   },
   "teruskan": {
-   "polda": 36,
-   "kasus": 273
+   "polda": 35,
+   "kasus": 275
   },
   "kabarkan": {
-   "tanggapan_terlihat": 604,
-   "kasus": 1525,
-   "tanggapan_sejak_berita_pertama": 500,
+   "tanggapan_terlihat": 605,
+   "kasus": 1529,
+   "tanggapan_sejak_berita_pertama": 501,
    "median_jeda_jam": 8.9,
    "n_jeda": 104,
-   "melewati_batas": 130
+   "melewati_batas": 128
   },
   "arsipkan": {
-   "baris": 26669,
+   "baris": 26676,
    "dikoreksi": 77,
    "bulan": 3,
    "hari_riwayat": 28
@@ -363,8 +363,8 @@
    "prov": "Sumatera Selatan",
    "topik": "narkoba",
    "nama": "Narkoba",
-   "hari_ini": 19,
-   "rata": 4.11
+   "hari_ini": 20,
+   "rata": 4.14
   },
   {
    "kode_prov": "31",
@@ -415,7 +415,24 @@
    "rata": 1.82
   }
  ],
- "lonjakan_nasional": [],
+ "lonjakan_nasional": [
+  {
+   "topik": "narkoba",
+   "nama": "Narkoba",
+   "kemarin": 24,
+   "rata28": 1.9,
+   "rasio": 12.68,
+   "lonjakan": true
+  },
+  {
+   "topik": "perempuan_anak",
+   "nama": "Kekerasan terhadap perempuan dan anak",
+   "kemarin": 0,
+   "rata28": 0.5,
+   "rasio": 0.0,
+   "lonjakan": false
+  }
+ ],
  "hari_riwayat": 28,
  "gempa_darurat": [],
  "hoaks_terbaru": [
