@@ -1,5 +1,5 @@
 {
- "diperbarui_utc": "2026-12-28T20:19:19Z",
+ "diperbarui_utc": "2026-12-28T21:11:05Z",
  "versi_aturan": "2026-10-31",
  "jalur_khusus_jenis": {
   "anggota": 20,
@@ -8,13 +8,13 @@
  "anggota_sudah_ditangani": 17,
  "jendela_jam": 72,
  "status": {
-  "DARURAT": 3,
+  "DARURAT": 2,
   "JALUR KHUSUS": 30,
   "TINDAK": 62,
   "PANTAU": 176,
-  "TERCATAT": 1256
+  "TERCATAT": 1259
  },
- "kasus_aktif": 1527,
+ "kasus_aktif": 1529,
  "topik": {
   "anggota": {
    "nama": "Perilaku anggota",
@@ -22,7 +22,7 @@
   },
   "perempuan_anak": {
    "nama": "Kekerasan terhadap perempuan dan anak",
-   "kasus": 88
+   "kasus": 89
   },
   "narkoba": {
    "nama": "Narkoba",
@@ -50,18 +50,10 @@
   },
   "darurat": {
    "nama": "Bencana dan keadaan darurat",
-   "kasus": 448
+   "kasus": 449
   }
  },
  "provinsi": {
-  "51": {
-   "nama": "Bali",
-   "polda": "Polda Bali",
-   "DARURAT": 1,
-   "TINDAK": 2,
-   "PANTAU": 4,
-   "TERCATAT": 11
-  },
   "31": {
    "nama": "DKI Jakarta",
    "polda": "Polda Metro Jaya",
@@ -109,7 +101,7 @@
    "JALUR KHUSUS": 1,
    "TINDAK": 8,
    "PANTAU": 10,
-   "TERCATAT": 44
+   "TERCATAT": 45
   },
   "32": {
    "nama": "Jawa Barat",
@@ -169,6 +161,13 @@
    "PANTAU": 3,
    "TERCATAT": 25
   },
+  "51": {
+   "nama": "Bali",
+   "polda": "Polda Bali",
+   "TINDAK": 2,
+   "PANTAU": 4,
+   "TERCATAT": 12
+  },
   "18": {
    "nama": "Lampung",
    "polda": "Polda Lampung",
@@ -195,7 +194,7 @@
    "polda": "Polda Kalimantan Barat",
    "TINDAK": 2,
    "PANTAU": 4,
-   "TERCATAT": 21
+   "TERCATAT": 20
   },
   "74": {
    "nama": "Sulawesi Tenggara",
@@ -223,7 +222,7 @@
    "polda": "Polda Sumatera Utara",
    "TINDAK": 2,
    "PANTAU": 3,
-   "TERCATAT": 33
+   "TERCATAT": 34
   },
   "97": {
    "nama": "Papua Pegunungan",
@@ -318,40 +317,40 @@
  },
  "langkah": {
   "dengar": {
-   "artikel": 906,
-   "sumber": 2
+   "artikel": 904,
+   "sumber": 3
   },
   "pilah": {
-   "relevan": 4,
-   "sudah_ada": 897,
+   "relevan": 9,
+   "sudah_ada": 888,
    "hoaks": 0,
    "tidak_relevan": 1,
-   "bukan_kejadian": 3,
-   "luar_negeri": 1,
-   "kasus_baru": 1,
-   "digabung": 3
+   "bukan_kejadian": 6,
+   "luar_negeri": 0,
+   "kasus_baru": 4,
+   "digabung": 5
   },
   "timbang": {
-   "DARURAT": 3,
+   "DARURAT": 2,
    "JALUR KHUSUS": 30,
    "TINDAK": 62,
    "PANTAU": 176,
-   "TERCATAT": 1256
+   "TERCATAT": 1259
   },
   "teruskan": {
    "polda": 35,
-   "kasus": 271
+   "kasus": 270
   },
   "kabarkan": {
-   "tanggapan_terlihat": 605,
-   "kasus": 1527,
-   "tanggapan_sejak_berita_pertama": 500,
+   "tanggapan_terlihat": 606,
+   "kasus": 1529,
+   "tanggapan_sejak_berita_pertama": 501,
    "median_jeda_jam": 8.3,
    "n_jeda": 105,
-   "melewati_batas": 125
+   "melewati_batas": 124
   },
   "arsipkan": {
-   "baris": 26682,
+   "baris": 26686,
    "dikoreksi": 77,
    "bulan": 3,
    "hari_riwayat": 28
@@ -418,5 +417,36 @@
  "lonjakan_nasional": [],
  "hari_riwayat": 28,
  "gempa_darurat": [],
- "hoaks_terbaru": []
+ "hoaks_terbaru": [
+  {
+   "judul": "[SALAH] Febrie Adriansyah Dinyatakan Bebas Tak Bersalah",
+   "url": "https://turnbackhoax.id/articles/37827-salah-febrie-adriansyah-dinyatakan-bebas-tak-bersalah",
+   "terbit": null
+  },
+  {
+   "judul": "[SALAH] Gibran Tetap Dianggap Sah Jadi Wapres Hingga 2029",
+   "url": "https://turnbackhoax.id/articles/37824-salah-gibran-tetap-dianggap-sah-jadi-wapres-hingga-2029",
+   "terbit": null
+  },
+  {
+   "judul": "[PENIPUAN] BPJS Kesehatan Beri Bantuan Rp57 Juta per Orang",
+   "url": "https://turnbackhoax.id/articles/37823-penipuan-bpjs-kesehatan-beri-bantuan-rp57-juta-per-orang",
+   "terbit": null
+  },
+  {
+   "judul": "[SALAH] Ketua Komnas HAM: \"Ikhlaskan Saja Kalau Kena Begal\"",
+   "url": "https://turnbackhoax.id/articles/37822-salah-ketua-komnas-ham-ikhlaskan-saja-kalau-kena-begal",
+   "terbit": null
+  },
+  {
+   "judul": "[SALAH] Video “Banjir di Aceh Utara pada Desember 2026”",
+   "url": "https://turnbackhoax.id/articles/37806-salah-video-banjir-di-aceh-utara-pada-desember-2026",
+   "terbit": null
+  },
+  {
+   "judul": "[BELUM TERBUKTI] Daftar Nama Orang Yang Disadap Mantan Kapolri Listyo",
+   "url": "https://turnbackhoax.id/articles/37797-belum-terbukti-daftar-nama-orang-yang-disadap-mantan-kapolri-listyo",
+   "terbit": null
+  }
+ ]
 }

@@ -1,9 +1,9 @@
 {
- "diperbarui_utc": "2026-12-28T20:19:19Z",
+ "diperbarui_utc": "2026-12-28T21:11:05Z",
  "jendela_hari": 30,
  "hari_riwayat": 28,
  "arsip_sejak_utc": "2026-10-27T13:00:00Z",
- "kasus_tanpa_polda": 5528,
+ "kasus_tanpa_polda": 5530,
  "polda": [
   {
    "polda": "Polda Jawa Timur",
@@ -126,11 +126,11 @@
    "provinsi": [
     "33"
    ],
-   "kasus": 467,
+   "kasus": 468,
    "perlu": 190,
    "perlu_tanggap": 36,
    "persen_tanggap": 18.9,
-   "tanggap": 196,
+   "tanggap": 197,
    "jalur_khusus": 11,
    "melewati_batas": 121,
    "median_jeda_jam": 18.3,
@@ -142,7 +142,7 @@
     ],
     [
      "jalanan",
-     89
+     90
     ],
     [
      "narkoba",
@@ -155,11 +155,11 @@
    "provinsi": [
     "12"
    ],
-   "kasus": 470,
+   "kasus": 471,
    "perlu": 185,
    "perlu_tanggap": 32,
    "persen_tanggap": 17.3,
-   "tanggap": 246,
+   "tanggap": 247,
    "jalur_khusus": 21,
    "melewati_batas": 124,
    "median_jeda_jam": 19.0,
@@ -242,7 +242,7 @@
    "provinsi": [
     "18"
    ],
-   "kasus": 246,
+   "kasus": 245,
    "perlu": 94,
    "perlu_tanggap": 11,
    "persen_tanggap": 11.7,
@@ -261,8 +261,8 @@
      48
     ],
     [
-     "darurat",
-     28
+     "perempuan_anak",
+     27
     ]
    ]
   },
@@ -359,12 +359,12 @@
     "51"
    ],
    "kasus": 194,
-   "perlu": 75,
+   "perlu": 74,
    "perlu_tanggap": 8,
-   "persen_tanggap": 10.7,
+   "persen_tanggap": 10.8,
    "tanggap": 79,
    "jalur_khusus": 1,
-   "melewati_batas": 62,
+   "melewati_batas": 61,
    "median_jeda_jam": 27.2,
    "n_jeda": 8,
    "topik_teratas": [
@@ -1715,6 +1715,29 @@
    "penanggung_jawab": "Kasat Binmas Polresta Jambi bersama pemerintah daerah"
   },
   {
+   "kode_kab": "1275",
+   "kabkota": "Kota Medan",
+   "kode_prov": "12",
+   "provinsi": "Sumatera Utara",
+   "polda": "Polda Sumatera Utara",
+   "polres": "Polrestabes Medan",
+   "topik": "perempuan_anak",
+   "nama": "Kekerasan terhadap perempuan dan anak",
+   "kejadian": 7,
+   "kasus": 8,
+   "tanggal": [
+    "2026-11-29",
+    "2026-12-02",
+    "2026-12-05",
+    "2026-12-09",
+    "2026-12-13",
+    "2026-12-21",
+    "2026-12-29"
+   ],
+   "kejadian_ditanggapi": 3,
+   "penanggung_jawab": "Kasat Binmas Polrestabes Medan bersama pemerintah daerah"
+  },
+  {
    "kode_kab": "1117",
    "kabkota": "Kabupaten Bener Meriah",
    "kode_prov": "11",
@@ -2067,6 +2090,28 @@
    "penanggung_jawab": "Kasat Binmas Polres Probolinggo bersama pemerintah daerah"
   },
   {
+   "kode_kab": "3375",
+   "kabkota": "Kota Pekalongan",
+   "kode_prov": "33",
+   "provinsi": "Jawa Tengah",
+   "polda": "Polda Jawa Tengah",
+   "polres": "Polres Pekalongan Kota",
+   "topik": "jalanan",
+   "nama": "Kejahatan jalanan",
+   "kejadian": 6,
+   "kasus": 11,
+   "tanggal": [
+    "2026-12-03",
+    "2026-12-07",
+    "2026-12-10",
+    "2026-12-20",
+    "2026-12-24",
+    "2026-12-28"
+   ],
+   "kejadian_ditanggapi": 6,
+   "penanggung_jawab": "Kasat Binmas Polres Pekalongan Kota bersama pemerintah daerah"
+  },
+  {
    "kode_kab": "3374",
    "kabkota": "Kota Semarang",
    "kode_prov": "33",
@@ -2397,28 +2442,6 @@
    "penanggung_jawab": "Kasat Binmas Polresta Tanjungpinang bersama pemerintah daerah"
   },
   {
-   "kode_kab": "1275",
-   "kabkota": "Kota Medan",
-   "kode_prov": "12",
-   "provinsi": "Sumatera Utara",
-   "polda": "Polda Sumatera Utara",
-   "polres": "Polrestabes Medan",
-   "topik": "perempuan_anak",
-   "nama": "Kekerasan terhadap perempuan dan anak",
-   "kejadian": 6,
-   "kasus": 7,
-   "tanggal": [
-    "2026-11-29",
-    "2026-12-02",
-    "2026-12-05",
-    "2026-12-09",
-    "2026-12-13",
-    "2026-12-21"
-   ],
-   "kejadian_ditanggapi": 2,
-   "penanggung_jawab": "Kasat Binmas Polrestabes Medan bersama pemerintah daerah"
-  },
-  {
    "kode_kab": "1103",
    "kabkota": "Kabupaten Aceh Selatan",
    "kode_prov": "11",
@@ -2439,27 +2462,6 @@
    ],
    "kejadian_ditanggapi": 0,
    "penanggung_jawab": "Kasat Binmas Polres Aceh Selatan bersama pemerintah daerah"
-  },
-  {
-   "kode_kab": "3171",
-   "kabkota": "Kota Jakarta Selatan",
-   "kode_prov": "31",
-   "provinsi": "DKI Jakarta",
-   "polda": "Polda Metro Jaya",
-   "polres": "Polres Metro Jakarta Selatan",
-   "topik": "darurat",
-   "nama": "Bencana dan keadaan darurat",
-   "kejadian": 5,
-   "kasus": 25,
-   "tanggal": [
-    "2026-12-01",
-    "2026-12-07",
-    "2026-12-10",
-    "2026-12-13",
-    "2026-12-19"
-   ],
-   "kejadian_ditanggapi": 3,
-   "penanggung_jawab": "Kasat Binmas Polres Metro Jakarta Selatan bersama pemerintah daerah"
   }
  ],
  "aturan_rawan": {
