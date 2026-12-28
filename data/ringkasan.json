@@ -1,5 +1,5 @@
 {
- "diperbarui_utc": "2026-12-28T21:11:05Z",
+ "diperbarui_utc": "2026-12-28T22:02:45Z",
  "versi_aturan": "2026-10-31",
  "jalur_khusus_jenis": {
   "anggota": 20,
@@ -8,13 +8,13 @@
  "anggota_sudah_ditangani": 17,
  "jendela_jam": 72,
  "status": {
-  "DARURAT": 2,
+  "DARURAT": 3,
   "JALUR KHUSUS": 30,
   "TINDAK": 62,
-  "PANTAU": 176,
-  "TERCATAT": 1259
+  "PANTAU": 178,
+  "TERCATAT": 1254
  },
- "kasus_aktif": 1529,
+ "kasus_aktif": 1527,
  "topik": {
   "anggota": {
    "nama": "Perilaku anggota",
@@ -22,11 +22,11 @@
   },
   "perempuan_anak": {
    "nama": "Kekerasan terhadap perempuan dan anak",
-   "kasus": 89
+   "kasus": 88
   },
   "narkoba": {
    "nama": "Narkoba",
-   "kasus": 344
+   "kasus": 346
   },
   "penipuan": {
    "nama": "Penipuan dan kejahatan daring",
@@ -34,11 +34,11 @@
   },
   "jalanan": {
    "nama": "Kejahatan jalanan",
-   "kasus": 266
+   "kasus": 263
   },
   "konflik": {
    "nama": "Konflik dan kerumunan",
-   "kasus": 89
+   "kasus": 90
   },
   "lalulintas": {
    "nama": "Lalu lintas",
@@ -50,10 +50,19 @@
   },
   "darurat": {
    "nama": "Bencana dan keadaan darurat",
-   "kasus": 449
+   "kasus": 448
   }
  },
  "provinsi": {
+  "32": {
+   "nama": "Jawa Barat",
+   "polda": "Polda Jawa Barat",
+   "DARURAT": 1,
+   "JALUR KHUSUS": 2,
+   "TINDAK": 3,
+   "PANTAU": 26,
+   "TERCATAT": 46
+  },
   "31": {
    "nama": "DKI Jakarta",
    "polda": "Polda Metro Jaya",
@@ -70,7 +79,7 @@
    "JALUR KHUSUS": 2,
    "TINDAK": 15,
    "PANTAU": 16,
-   "TERCATAT": 66
+   "TERCATAT": 65
   },
   "62": {
    "nama": "Kalimantan Tengah",
@@ -100,16 +109,8 @@
    "polda": "Polda Jawa Tengah",
    "JALUR KHUSUS": 1,
    "TINDAK": 8,
-   "PANTAU": 10,
+   "PANTAU": 11,
    "TERCATAT": 45
-  },
-  "32": {
-   "nama": "Jawa Barat",
-   "polda": "Polda Jawa Barat",
-   "JALUR KHUSUS": 2,
-   "TINDAK": 3,
-   "PANTAU": 26,
-   "TERCATAT": 47
   },
   "53": {
    "nama": "Nusa Tenggara Timur",
@@ -159,7 +160,7 @@
    "polda": "Polda Riau",
    "TINDAK": 1,
    "PANTAU": 3,
-   "TERCATAT": 25
+   "TERCATAT": 24
   },
   "51": {
    "nama": "Bali",
@@ -179,7 +180,7 @@
    "nama": "Kalimantan Selatan",
    "polda": "Polda Kalimantan Selatan",
    "TINDAK": 1,
-   "PANTAU": 1,
+   "PANTAU": 2,
    "TERCATAT": 5
   },
   "52": {
@@ -273,7 +274,7 @@
    "nama": "Jambi",
    "polda": "Polda Jambi",
    "PANTAU": 1,
-   "TERCATAT": 25
+   "TERCATAT": 24
   },
   "13": {
    "nama": "Sumatera Barat",
@@ -317,40 +318,40 @@
  },
  "langkah": {
   "dengar": {
-   "artikel": 904,
-   "sumber": 3
+   "artikel": 905,
+   "sumber": 4
   },
   "pilah": {
    "relevan": 9,
-   "sudah_ada": 888,
+   "sudah_ada": 892,
    "hoaks": 0,
    "tidak_relevan": 1,
-   "bukan_kejadian": 6,
+   "bukan_kejadian": 3,
    "luar_negeri": 0,
    "kasus_baru": 4,
    "digabung": 5
   },
   "timbang": {
-   "DARURAT": 2,
+   "DARURAT": 3,
    "JALUR KHUSUS": 30,
    "TINDAK": 62,
-   "PANTAU": 176,
-   "TERCATAT": 1259
+   "PANTAU": 178,
+   "TERCATAT": 1254
   },
   "teruskan": {
    "polda": 35,
-   "kasus": 270
+   "kasus": 273
   },
   "kabarkan": {
-   "tanggapan_terlihat": 606,
-   "kasus": 1529,
-   "tanggapan_sejak_berita_pertama": 501,
+   "tanggapan_terlihat": 605,
+   "kasus": 1527,
+   "tanggapan_sejak_berita_pertama": 500,
    "median_jeda_jam": 8.3,
    "n_jeda": 105,
-   "melewati_batas": 124
+   "melewati_batas": 126
   },
   "arsipkan": {
-   "baris": 26686,
+   "baris": 26690,
    "dikoreksi": 77,
    "bulan": 3,
    "hari_riwayat": 28
@@ -414,7 +415,16 @@
    "rata": 1.82
   }
  ],
- "lonjakan_nasional": [],
+ "lonjakan_nasional": [
+  {
+   "topik": "jalanan",
+   "nama": "Kejahatan jalanan",
+   "kemarin": 0,
+   "rata28": 0.3,
+   "rasio": 0.0,
+   "lonjakan": false
+  }
+ ],
  "hari_riwayat": 28,
  "gempa_darurat": [],
  "hoaks_terbaru": [
