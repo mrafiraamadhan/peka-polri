@@ -1,5 +1,5 @@
 {
- "diperbarui_utc": "2026-12-27T23:48:50Z",
+ "diperbarui_utc": "2026-12-28T00:40:35Z",
  "versi_aturan": "2026-10-31",
  "jalur_khusus_jenis": {
   "perkara": 3,
@@ -10,11 +10,11 @@
  "status": {
   "DARURAT": 1,
   "JALUR KHUSUS": 15,
-  "TINDAK": 45,
-  "PANTAU": 184,
-  "TERCATAT": 1066
+  "TINDAK": 44,
+  "PANTAU": 264,
+  "TERCATAT": 998
  },
- "kasus_aktif": 1311,
+ "kasus_aktif": 1322,
  "topik": {
   "anggota": {
    "nama": "Perilaku anggota",
@@ -26,23 +26,23 @@
   },
   "narkoba": {
    "nama": "Narkoba",
-   "kasus": 300
+   "kasus": 302
   },
   "penipuan": {
    "nama": "Penipuan dan kejahatan daring",
-   "kasus": 124
+   "kasus": 126
   },
   "jalanan": {
    "nama": "Kejahatan jalanan",
-   "kasus": 236
+   "kasus": 238
   },
   "konflik": {
    "nama": "Konflik dan kerumunan",
-   "kasus": 78
+   "kasus": 79
   },
   "lalulintas": {
    "nama": "Lalu lintas",
-   "kasus": 86
+   "kasus": 85
   },
   "layanan": {
    "nama": "Layanan kepolisian",
@@ -50,7 +50,7 @@
   },
   "darurat": {
    "nama": "Bencana dan keadaan darurat",
-   "kasus": 390
+   "kasus": 395
   }
  },
  "provinsi": {
@@ -59,7 +59,7 @@
    "polda": "Polda Kepulauan Bangka Belitung",
    "DARURAT": 1,
    "TINDAK": 1,
-   "PANTAU": 1,
+   "PANTAU": 2,
    "TERCATAT": 9
   },
   "73": {
@@ -100,7 +100,7 @@
    "JALUR KHUSUS": 2,
    "TINDAK": 3,
    "PANTAU": 17,
-   "TERCATAT": 54
+   "TERCATAT": 55
   },
   "53": {
    "nama": "Nusa Tenggara Timur",
@@ -128,7 +128,7 @@
    "polda": "Polda Banten",
    "TINDAK": 2,
    "PANTAU": 6,
-   "TERCATAT": 13
+   "TERCATAT": 14
   },
   "14": {
    "nama": "Riau",
@@ -149,7 +149,7 @@
    "polda": "Polda Metro Jaya",
    "TINDAK": 1,
    "PANTAU": 17,
-   "TERCATAT": 36
+   "TERCATAT": 35
   },
   "92": {
    "nama": "Papua Barat Daya",
@@ -169,13 +169,13 @@
    "nama": "Jawa Timur",
    "polda": "Polda Jawa Timur",
    "TINDAK": 7,
-   "PANTAU": 13,
-   "TERCATAT": 57
+   "PANTAU": 14,
+   "TERCATAT": 56
   },
   "51": {
    "nama": "Bali",
    "polda": "Polda Bali",
-   "TINDAK": 2,
+   "TINDAK": 1,
    "PANTAU": 4,
    "TERCATAT": 12
   },
@@ -219,7 +219,7 @@
    "polda": "Polda Sumatera Utara",
    "TINDAK": 1,
    "PANTAU": 3,
-   "TERCATAT": 37
+   "TERCATAT": 38
   },
   "94": {
    "nama": "Papua",
@@ -249,7 +249,7 @@
    "nama": "Nusa Tenggara Barat",
    "polda": "Polda Nusa Tenggara Barat",
    "PANTAU": 9,
-   "TERCATAT": 5
+   "TERCATAT": 6
   },
   "34": {
    "nama": "DI Yogyakarta",
@@ -267,7 +267,7 @@
    "nama": "Jambi",
    "polda": "Polda Jambi",
    "PANTAU": 2,
-   "TERCATAT": 26
+   "TERCATAT": 27
   },
   "76": {
    "nama": "Sulawesi Barat",
@@ -306,46 +306,54 @@
  },
  "langkah": {
   "dengar": {
-   "artikel": 876,
+   "artikel": 877,
    "sumber": 4
   },
   "pilah": {
-   "relevan": 13,
-   "sudah_ada": 857,
+   "relevan": 39,
+   "sudah_ada": 824,
    "hoaks": 0,
    "tidak_relevan": 1,
-   "bukan_kejadian": 5,
+   "bukan_kejadian": 13,
    "luar_negeri": 0,
-   "kasus_baru": 5,
-   "digabung": 8
+   "kasus_baru": 18,
+   "digabung": 21
   },
   "timbang": {
    "DARURAT": 1,
    "JALUR KHUSUS": 15,
-   "TINDAK": 45,
-   "PANTAU": 184,
-   "TERCATAT": 1066
+   "TINDAK": 44,
+   "PANTAU": 264,
+   "TERCATAT": 998
   },
   "teruskan": {
    "polda": 35,
-   "kasus": 245
+   "kasus": 324
   },
   "kabarkan": {
-   "tanggapan_terlihat": 531,
-   "kasus": 1311,
-   "tanggapan_sejak_berita_pertama": 452,
+   "tanggapan_terlihat": 536,
+   "kasus": 1322,
+   "tanggapan_sejak_berita_pertama": 457,
    "median_jeda_jam": 13.0,
    "n_jeda": 79,
-   "melewati_batas": 125
+   "melewati_batas": 159
   },
   "arsipkan": {
-   "baris": 26146,
+   "baris": 26164,
    "dikoreksi": 77,
    "bulan": 3,
    "hari_riwayat": 28
   }
  },
  "lonjakan_wilayah": [
+  {
+   "kode_prov": null,
+   "prov": "Tanpa lokasi",
+   "topik": "narkoba",
+   "nama": "Narkoba",
+   "hari_ini": 72,
+   "rata": 34.25
+  },
   {
    "kode_prov": "94",
    "prov": "Papua",
@@ -397,11 +405,11 @@
  ],
  "lonjakan_nasional": [
   {
-   "topik": "konflik",
-   "nama": "Konflik dan kerumunan",
+   "topik": "lalulintas",
+   "nama": "Lalu lintas",
    "kemarin": 0,
-   "rata28": 2.9,
-   "rasio": 0.0,
+   "rata28": 0.0,
+   "rasio": null,
    "lonjakan": false
   }
  ],
