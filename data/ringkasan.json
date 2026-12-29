@@ -1,48 +1,48 @@
 {
- "diperbarui_utc": "2026-12-28T23:46:18Z",
+ "diperbarui_utc": "2026-12-29T00:37:57Z",
  "versi_aturan": "2026-10-31",
  "jalur_khusus_jenis": {
-  "anggota": 20,
+  "anggota": 21,
   "perkara": 10
  },
  "anggota_sudah_ditangani": 17,
  "jendela_jam": 72,
  "status": {
   "DARURAT": 2,
-  "JALUR KHUSUS": 30,
+  "JALUR KHUSUS": 31,
   "TINDAK": 63,
-  "PANTAU": 182,
-  "TERCATAT": 1252
+  "PANTAU": 190,
+  "TERCATAT": 1249
  },
- "kasus_aktif": 1529,
+ "kasus_aktif": 1535,
  "topik": {
   "anggota": {
    "nama": "Perilaku anggota",
-   "kasus": 37
+   "kasus": 38
   },
   "perempuan_anak": {
    "nama": "Kekerasan terhadap perempuan dan anak",
-   "kasus": 87
+   "kasus": 86
   },
   "narkoba": {
    "nama": "Narkoba",
-   "kasus": 343
+   "kasus": 347
   },
   "penipuan": {
    "nama": "Penipuan dan kejahatan daring",
-   "kasus": 157
+   "kasus": 159
   },
   "jalanan": {
    "nama": "Kejahatan jalanan",
-   "kasus": 265
+   "kasus": 263
   },
   "konflik": {
    "nama": "Konflik dan kerumunan",
-   "kasus": 90
+   "kasus": 89
   },
   "lalulintas": {
    "nama": "Lalu lintas",
-   "kasus": 99
+   "kasus": 100
   },
   "layanan": {
    "nama": "Layanan kepolisian",
@@ -50,7 +50,7 @@
   },
   "darurat": {
    "nama": "Bencana dan keadaan darurat",
-   "kasus": 448
+   "kasus": 450
   }
  },
  "provinsi": {
@@ -69,7 +69,7 @@
    "DARURAT": 1,
    "JALUR KHUSUS": 2,
    "TINDAK": 16,
-   "PANTAU": 16,
+   "PANTAU": 17,
    "TERCATAT": 66
   },
   "62": {
@@ -92,7 +92,7 @@
    "polda": "Polda Sumatera Selatan",
    "JALUR KHUSUS": 6,
    "TINDAK": 1,
-   "PANTAU": 21,
+   "PANTAU": 22,
    "TERCATAT": 53
   },
   "33": {
@@ -101,7 +101,7 @@
    "JALUR KHUSUS": 1,
    "TINDAK": 8,
    "PANTAU": 11,
-   "TERCATAT": 45
+   "TERCATAT": 46
   },
   "32": {
    "nama": "Jawa Barat",
@@ -109,7 +109,7 @@
    "JALUR KHUSUS": 2,
    "TINDAK": 3,
    "PANTAU": 26,
-   "TERCATAT": 47
+   "TERCATAT": 46
   },
   "53": {
    "nama": "Nusa Tenggara Timur",
@@ -130,8 +130,8 @@
    "polda": "Polda Banten",
    "JALUR KHUSUS": 1,
    "TINDAK": 5,
-   "PANTAU": 2,
-   "TERCATAT": 13
+   "PANTAU": 1,
+   "TERCATAT": 14
   },
   "72": {
    "nama": "Sulawesi Tengah",
@@ -143,9 +143,10 @@
   "19": {
    "nama": "Kepulauan Bangka Belitung",
    "polda": "Polda Kepulauan Bangka Belitung",
+   "JALUR KHUSUS": 1,
    "TINDAK": 1,
    "PANTAU": 1,
-   "TERCATAT": 10
+   "TERCATAT": 9
   },
   "11": {
    "nama": "Aceh",
@@ -172,8 +173,8 @@
    "nama": "Lampung",
    "polda": "Polda Lampung",
    "TINDAK": 4,
-   "PANTAU": 5,
-   "TERCATAT": 31
+   "PANTAU": 4,
+   "TERCATAT": 32
   },
   "63": {
    "nama": "Kalimantan Selatan",
@@ -245,6 +246,12 @@
    "PANTAU": 4,
    "TERCATAT": 6
   },
+  "21": {
+   "nama": "Kepulauan Riau",
+   "polda": "Polda Kepulauan Riau",
+   "PANTAU": 14,
+   "TERCATAT": 10
+  },
   "71": {
    "nama": "Sulawesi Utara",
    "polda": "Polda Sulawesi Utara",
@@ -257,16 +264,10 @@
    "PANTAU": 2,
    "TERCATAT": 1
   },
-  "21": {
-   "nama": "Kepulauan Riau",
-   "polda": "Polda Kepulauan Riau",
-   "PANTAU": 5,
-   "TERCATAT": 18
-  },
   "94": {
    "nama": "Papua",
    "polda": "Polda Papua",
-   "PANTAU": 7,
+   "PANTAU": 6,
    "TERCATAT": 12
   },
   "15": {
@@ -279,7 +280,7 @@
    "nama": "Sumatera Barat",
    "polda": "Polda Sumatera Barat",
    "PANTAU": 3,
-   "TERCATAT": 34
+   "TERCATAT": 36
   },
   "92": {
    "nama": "Papua Barat Daya",
@@ -317,40 +318,40 @@
  },
  "langkah": {
   "dengar": {
-   "artikel": 906,
-   "sumber": 3
+   "artikel": 904,
+   "sumber": 2
   },
   "pilah": {
-   "relevan": 29,
-   "sudah_ada": 869,
+   "relevan": 32,
+   "sudah_ada": 858,
    "hoaks": 0,
-   "tidak_relevan": 3,
-   "bukan_kejadian": 5,
+   "tidak_relevan": 5,
+   "bukan_kejadian": 9,
    "luar_negeri": 0,
-   "kasus_baru": 12,
-   "digabung": 17
+   "kasus_baru": 14,
+   "digabung": 18
   },
   "timbang": {
    "DARURAT": 2,
-   "JALUR KHUSUS": 30,
+   "JALUR KHUSUS": 31,
    "TINDAK": 63,
-   "PANTAU": 182,
-   "TERCATAT": 1252
+   "PANTAU": 190,
+   "TERCATAT": 1249
   },
   "teruskan": {
    "polda": 35,
-   "kasus": 277
+   "kasus": 286
   },
   "kabarkan": {
-   "tanggapan_terlihat": 601,
-   "kasus": 1529,
-   "tanggapan_sejak_berita_pertama": 497,
-   "median_jeda_jam": 7.7,
-   "n_jeda": 104,
-   "melewati_batas": 126
+   "tanggapan_terlihat": 603,
+   "kasus": 1535,
+   "tanggapan_sejak_berita_pertama": 500,
+   "median_jeda_jam": 7.0,
+   "n_jeda": 103,
+   "melewati_batas": 128
   },
   "arsipkan": {
-   "baris": 26708,
+   "baris": 26722,
    "dikoreksi": 77,
    "bulan": 3,
    "hari_riwayat": 28
@@ -371,7 +372,15 @@
    "topik": "penipuan",
    "nama": "Penipuan dan kejahatan daring",
    "hari_ini": 14,
-   "rata": 2.07
+   "rata": 2.11
+  },
+  {
+   "kode_prov": "21",
+   "prov": "Kepulauan Riau",
+   "topik": "darurat",
+   "nama": "Bencana dan keadaan darurat",
+   "hari_ini": 5,
+   "rata": 0.89
   },
   {
    "kode_prov": "11",
@@ -417,36 +426,5 @@
  "lonjakan_nasional": [],
  "hari_riwayat": 28,
  "gempa_darurat": [],
- "hoaks_terbaru": [
-  {
-   "judul": "[SALAH] Febrie Adriansyah Dinyatakan Bebas Tak Bersalah",
-   "url": "https://turnbackhoax.id/articles/37827-salah-febrie-adriansyah-dinyatakan-bebas-tak-bersalah",
-   "terbit": null
-  },
-  {
-   "judul": "[SALAH] Gibran Tetap Dianggap Sah Jadi Wapres Hingga 2029",
-   "url": "https://turnbackhoax.id/articles/37824-salah-gibran-tetap-dianggap-sah-jadi-wapres-hingga-2029",
-   "terbit": null
-  },
-  {
-   "judul": "[PENIPUAN] BPJS Kesehatan Beri Bantuan Rp57 Juta per Orang",
-   "url": "https://turnbackhoax.id/articles/37823-penipuan-bpjs-kesehatan-beri-bantuan-rp57-juta-per-orang",
-   "terbit": null
-  },
-  {
-   "judul": "[SALAH] Ketua Komnas HAM: \"Ikhlaskan Saja Kalau Kena Begal\"",
-   "url": "https://turnbackhoax.id/articles/37822-salah-ketua-komnas-ham-ikhlaskan-saja-kalau-kena-begal",
-   "terbit": null
-  },
-  {
-   "judul": "[SALAH] Video “Banjir di Aceh Utara pada Desember 2026”",
-   "url": "https://turnbackhoax.id/articles/37806-salah-video-banjir-di-aceh-utara-pada-desember-2026",
-   "terbit": null
-  },
-  {
-   "judul": "[BELUM TERBUKTI] Daftar Nama Orang Yang Disadap Mantan Kapolri Listyo",
-   "url": "https://turnbackhoax.id/articles/37797-belum-terbukti-daftar-nama-orang-yang-disadap-mantan-kapolri-listyo",
-   "terbit": null
-  }
- ]
+ "hoaks_terbaru": []
 }
