@@ -1,5 +1,5 @@
 {
- "diperbarui_utc": "2026-12-29T21:23:22Z",
+ "diperbarui_utc": "2026-12-29T22:14:44Z",
  "versi_aturan": "2026-10-31",
  "jalur_khusus_jenis": {
   "anggota": 28,
@@ -12,9 +12,9 @@
   "JALUR KHUSUS": 38,
   "TINDAK": 69,
   "PANTAU": 232,
-  "TERCATAT": 1312
+  "TERCATAT": 1316
  },
- "kasus_aktif": 1651,
+ "kasus_aktif": 1655,
  "topik": {
   "anggota": {
    "nama": "Perilaku anggota",
@@ -22,11 +22,11 @@
   },
   "perempuan_anak": {
    "nama": "Kekerasan terhadap perempuan dan anak",
-   "kasus": 104
+   "kasus": 105
   },
   "narkoba": {
    "nama": "Narkoba",
-   "kasus": 413
+   "kasus": 416
   },
   "penipuan": {
    "nama": "Penipuan dan kejahatan daring",
@@ -112,7 +112,7 @@
    "JALUR KHUSUS": 1,
    "TINDAK": 3,
    "PANTAU": 24,
-   "TERCATAT": 36
+   "TERCATAT": 37
   },
   "36": {
    "nama": "Banten",
@@ -185,7 +185,7 @@
    "polda": "Polda Kalimantan Barat",
    "TINDAK": 2,
    "PANTAU": 18,
-   "TERCATAT": 8
+   "TERCATAT": 9
   },
   "74": {
    "nama": "Sulawesi Tenggara",
@@ -316,21 +316,21 @@
    "sumber": 3
   },
   "pilah": {
-   "relevan": 6,
-   "sudah_ada": 892,
+   "relevan": 15,
+   "sudah_ada": 885,
    "hoaks": 0,
-   "tidak_relevan": 0,
-   "bukan_kejadian": 8,
-   "luar_negeri": 1,
-   "kasus_baru": 2,
-   "digabung": 4
+   "tidak_relevan": 1,
+   "bukan_kejadian": 6,
+   "luar_negeri": 0,
+   "kasus_baru": 8,
+   "digabung": 7
   },
   "timbang": {
    "DARURAT": 0,
    "JALUR KHUSUS": 38,
    "TINDAK": 69,
    "PANTAU": 232,
-   "TERCATAT": 1312
+   "TERCATAT": 1316
   },
   "teruskan": {
    "polda": 33,
@@ -338,14 +338,14 @@
   },
   "kabarkan": {
    "tanggapan_terlihat": 677,
-   "kasus": 1651,
+   "kasus": 1655,
    "tanggapan_sejak_berita_pertama": 559,
    "median_jeda_jam": 9.6,
    "n_jeda": 118,
-   "melewati_batas": 154
+   "melewati_batas": 155
   },
   "arsipkan": {
-   "baris": 27168,
+   "baris": 27175,
    "dikoreksi": 77,
    "bulan": 3,
    "hari_riwayat": 28
@@ -423,6 +423,14 @@
    "nama": "Narkoba",
    "hari_ini": 5,
    "rata": 1.5
+  },
+  {
+   "kode_prov": "61",
+   "prov": "Kalimantan Barat",
+   "topik": "narkoba",
+   "nama": "Narkoba",
+   "hari_ini": 5,
+   "rata": 1.43
   }
  ],
  "lonjakan_nasional": [],
