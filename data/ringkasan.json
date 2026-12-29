@@ -1,5 +1,5 @@
 {
- "diperbarui_utc": "2026-12-29T20:31:39Z",
+ "diperbarui_utc": "2026-12-29T21:23:22Z",
  "versi_aturan": "2026-10-31",
  "jalur_khusus_jenis": {
   "anggota": 28,
@@ -12,9 +12,9 @@
   "JALUR KHUSUS": 38,
   "TINDAK": 69,
   "PANTAU": 232,
-  "TERCATAT": 1311
+  "TERCATAT": 1312
  },
- "kasus_aktif": 1650,
+ "kasus_aktif": 1651,
  "topik": {
   "anggota": {
    "nama": "Perilaku anggota",
@@ -22,7 +22,7 @@
   },
   "perempuan_anak": {
    "nama": "Kekerasan terhadap perempuan dan anak",
-   "kasus": 105
+   "kasus": 104
   },
   "narkoba": {
    "nama": "Narkoba",
@@ -34,7 +34,7 @@
   },
   "jalanan": {
    "nama": "Kejahatan jalanan",
-   "kasus": 291
+   "kasus": 292
   },
   "konflik": {
    "nama": "Konflik dan kerumunan",
@@ -50,7 +50,7 @@
   },
   "darurat": {
    "nama": "Bencana dan keadaan darurat",
-   "kasus": 445
+   "kasus": 446
   }
  },
  "provinsi": {
@@ -316,13 +316,13 @@
    "sumber": 3
   },
   "pilah": {
-   "relevan": 8,
-   "sudah_ada": 895,
+   "relevan": 6,
+   "sudah_ada": 892,
    "hoaks": 0,
    "tidak_relevan": 0,
-   "bukan_kejadian": 4,
-   "luar_negeri": 0,
-   "kasus_baru": 4,
+   "bukan_kejadian": 8,
+   "luar_negeri": 1,
+   "kasus_baru": 2,
    "digabung": 4
   },
   "timbang": {
@@ -330,7 +330,7 @@
    "JALUR KHUSUS": 38,
    "TINDAK": 69,
    "PANTAU": 232,
-   "TERCATAT": 1311
+   "TERCATAT": 1312
   },
   "teruskan": {
    "polda": 33,
@@ -338,28 +338,20 @@
   },
   "kabarkan": {
    "tanggapan_terlihat": 677,
-   "kasus": 1650,
+   "kasus": 1651,
    "tanggapan_sejak_berita_pertama": 559,
    "median_jeda_jam": 9.6,
    "n_jeda": 118,
-   "melewati_batas": 151
+   "melewati_batas": 154
   },
   "arsipkan": {
-   "baris": 27166,
+   "baris": 27168,
    "dikoreksi": 77,
    "bulan": 3,
    "hari_riwayat": 28
   }
  },
  "lonjakan_wilayah": [
-  {
-   "kode_prov": "33",
-   "prov": "Jawa Tengah",
-   "topik": "narkoba",
-   "nama": "Narkoba",
-   "hari_ini": 7,
-   "rata": 2.39
-  },
   {
    "kode_prov": "35",
    "prov": "Jawa Timur",
@@ -375,6 +367,14 @@
    "nama": "Bencana dan keadaan darurat",
    "hari_ini": 6,
    "rata": 1.68
+  },
+  {
+   "kode_prov": "33",
+   "prov": "Jawa Tengah",
+   "topik": "narkoba",
+   "nama": "Narkoba",
+   "hari_ini": 6,
+   "rata": 2.39
   },
   {
    "kode_prov": "16",
