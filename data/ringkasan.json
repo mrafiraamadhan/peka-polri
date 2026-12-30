@@ -1,5 +1,5 @@
 {
- "diperbarui_utc": "2026-12-30T20:22:11Z",
+ "diperbarui_utc": "2026-12-30T21:13:35Z",
  "versi_aturan": "2026-10-31",
  "jalur_khusus_jenis": {
   "anggota": 33,
@@ -10,9 +10,9 @@
  "status": {
   "DARURAT": 2,
   "JALUR KHUSUS": 48,
-  "TINDAK": 71,
+  "TINDAK": 72,
   "PANTAU": 242,
-  "TERCATAT": 1404
+  "TERCATAT": 1403
  },
  "kasus_aktif": 1767,
  "topik": {
@@ -22,23 +22,23 @@
   },
   "perempuan_anak": {
    "nama": "Kekerasan terhadap perempuan dan anak",
-   "kasus": 125
+   "kasus": 124
   },
   "narkoba": {
    "nama": "Narkoba",
-   "kasus": 449
+   "kasus": 447
   },
   "penipuan": {
    "nama": "Penipuan dan kejahatan daring",
-   "kasus": 186
+   "kasus": 187
   },
   "jalanan": {
    "nama": "Kejahatan jalanan",
-   "kasus": 333
+   "kasus": 335
   },
   "konflik": {
    "nama": "Konflik dan kerumunan",
-   "kasus": 78
+   "kasus": 79
   },
   "lalulintas": {
    "nama": "Lalu lintas",
@@ -50,7 +50,7 @@
   },
   "darurat": {
    "nama": "Bencana dan keadaan darurat",
-   "kasus": 440
+   "kasus": 439
   }
  },
  "provinsi": {
@@ -136,7 +136,7 @@
    "JALUR KHUSUS": 1,
    "TINDAK": 6,
    "PANTAU": 4,
-   "TERCATAT": 25
+   "TERCATAT": 26
   },
   "72": {
    "nama": "Sulawesi Tengah",
@@ -250,12 +250,12 @@
    "polda": "Polda Sulawesi Barat",
    "TINDAK": 1,
    "PANTAU": 1,
-   "TERCATAT": 5
+   "TERCATAT": 4
   },
   "73": {
    "nama": "Sulawesi Selatan",
    "polda": "Polda Sulawesi Selatan",
-   "TINDAK": 1,
+   "TINDAK": 2,
    "PANTAU": 6,
    "TERCATAT": 26
   },
@@ -321,28 +321,28 @@
  "langkah": {
   "dengar": {
    "artikel": 908,
-   "sumber": 3
+   "sumber": 2
   },
   "pilah": {
-   "relevan": 10,
-   "sudah_ada": 892,
+   "relevan": 14,
+   "sudah_ada": 888,
    "hoaks": 0,
    "tidak_relevan": 1,
-   "bukan_kejadian": 5,
-   "luar_negeri": 0,
-   "kasus_baru": 4,
-   "digabung": 6
+   "bukan_kejadian": 4,
+   "luar_negeri": 1,
+   "kasus_baru": 6,
+   "digabung": 8
   },
   "timbang": {
    "DARURAT": 2,
    "JALUR KHUSUS": 48,
-   "TINDAK": 71,
+   "TINDAK": 72,
    "PANTAU": 242,
-   "TERCATAT": 1404
+   "TERCATAT": 1403
   },
   "teruskan": {
    "polda": 35,
-   "kasus": 363
+   "kasus": 364
   },
   "kabarkan": {
    "tanggapan_terlihat": 766,
@@ -353,7 +353,7 @@
    "melewati_batas": 195
   },
   "arsipkan": {
-   "baris": 27619,
+   "baris": 27625,
    "dikoreksi": 77,
    "bulan": 3,
    "hari_riwayat": 28
@@ -393,6 +393,14 @@
    "rata": 2.32
   },
   {
+   "kode_prov": "73",
+   "prov": "Sulawesi Selatan",
+   "topik": "jalanan",
+   "nama": "Kejahatan jalanan",
+   "hari_ini": 5,
+   "rata": 1.5
+  },
+  {
    "kode_prov": "33",
    "prov": "Jawa Tengah",
    "topik": "lalulintas",
@@ -412,36 +420,5 @@
  "lonjakan_nasional": [],
  "hari_riwayat": 28,
  "gempa_darurat": [],
- "hoaks_terbaru": [
-  {
-   "judul": "[SALAH] Luhut Minta Ketua KPK Tidak Memeriksanya",
-   "url": "https://turnbackhoax.id/articles/37838-salah-luhut-minta-ketua-kpk-tidak-memeriksanya",
-   "terbit": null
-  },
-  {
-   "judul": "[SALAH] Ibu dari Pelaku Pembunuhan Siswi di Malang Tidak Terima Anaknya Dihukum Pidana Mati",
-   "url": "https://turnbackhoax.id/articles/37832-salah-ibu-dari-pelaku-pembunuhan-siswi-di-malang-tidak-terima-anaknya-dihukum-pidana-mati",
-   "terbit": null
-  },
-  {
-   "judul": "[SALAH] Ketua DPC Peradi Surabaya Anggap Kasus Bullying Silva Sudah Selesai karena Korban Sudah Meninggal",
-   "url": "https://turnbackhoax.id/articles/37831-salah-ketua-dpc-peradi-surabaya-anggap-kasus-bullying-silva-sudah-selesai-karena-korban-sudah-meninggal",
-   "terbit": null
-  },
-  {
-   "judul": "[BELUM TERBUKTI] Daun Kunyit Ampuh Merontokkan Karang Gigi",
-   "url": "https://turnbackhoax.id/articles/37830-belum-terbukti-daun-kunyit-ampuh-merontokkan-karang-gigi",
-   "terbit": null
-  },
-  {
-   "judul": "[SALAH] Ring 1 Istana Kantongi Bukti Jokowi Dalang Makar",
-   "url": "https://turnbackhoax.id/articles/37829-salah-ring-1-istana-kantongi-bukti-jokowi-dalang-makar",
-   "terbit": null
-  },
-  {
-   "judul": "[SALAH] Febrie Adriansyah Dinyatakan Bebas Tak Bersalah",
-   "url": "https://turnbackhoax.id/articles/37827-salah-febrie-adriansyah-dinyatakan-bebas-tak-bersalah",
-   "terbit": null
-  }
- ]
+ "hoaks_terbaru": []
 }
