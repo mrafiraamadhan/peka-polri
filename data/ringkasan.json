@@ -1,5 +1,5 @@
 {
- "diperbarui_utc": "2026-12-30T21:13:35Z",
+ "diperbarui_utc": "2026-12-30T21:19:03Z",
  "versi_aturan": "2026-10-31",
  "jalur_khusus_jenis": {
   "anggota": 33,
@@ -11,8 +11,8 @@
   "DARURAT": 2,
   "JALUR KHUSUS": 48,
   "TINDAK": 72,
-  "PANTAU": 242,
-  "TERCATAT": 1403
+  "PANTAU": 243,
+  "TERCATAT": 1402
  },
  "kasus_aktif": 1767,
  "topik": {
@@ -30,7 +30,7 @@
   },
   "penipuan": {
    "nama": "Penipuan dan kejahatan daring",
-   "kasus": 187
+   "kasus": 188
   },
   "jalanan": {
    "nama": "Kejahatan jalanan",
@@ -50,7 +50,7 @@
   },
   "darurat": {
    "nama": "Bencana dan keadaan darurat",
-   "kasus": 439
+   "kasus": 438
   }
  },
  "provinsi": {
@@ -287,7 +287,7 @@
   "71": {
    "nama": "Sulawesi Utara",
    "polda": "Polda Sulawesi Utara",
-   "PANTAU": 1,
+   "PANTAU": 2,
    "TERCATAT": 3
   },
   "17": {
@@ -321,28 +321,28 @@
  "langkah": {
   "dengar": {
    "artikel": 908,
-   "sumber": 2
+   "sumber": 3
   },
   "pilah": {
-   "relevan": 14,
-   "sudah_ada": 888,
+   "relevan": 4,
+   "sudah_ada": 904,
    "hoaks": 0,
-   "tidak_relevan": 1,
-   "bukan_kejadian": 4,
-   "luar_negeri": 1,
-   "kasus_baru": 6,
-   "digabung": 8
+   "tidak_relevan": 0,
+   "bukan_kejadian": 0,
+   "luar_negeri": 0,
+   "kasus_baru": 1,
+   "digabung": 3
   },
   "timbang": {
    "DARURAT": 2,
    "JALUR KHUSUS": 48,
    "TINDAK": 72,
-   "PANTAU": 242,
-   "TERCATAT": 1403
+   "PANTAU": 243,
+   "TERCATAT": 1402
   },
   "teruskan": {
    "polda": 35,
-   "kasus": 364
+   "kasus": 365
   },
   "kabarkan": {
    "tanggapan_terlihat": 766,
@@ -353,7 +353,7 @@
    "melewati_batas": 195
   },
   "arsipkan": {
-   "baris": 27625,
+   "baris": 27626,
    "dikoreksi": 77,
    "bulan": 3,
    "hari_riwayat": 28
@@ -420,5 +420,36 @@
  "lonjakan_nasional": [],
  "hari_riwayat": 28,
  "gempa_darurat": [],
- "hoaks_terbaru": []
+ "hoaks_terbaru": [
+  {
+   "judul": "[SALAH] Luhut Minta Ketua KPK Tidak Memeriksanya",
+   "url": "https://turnbackhoax.id/articles/37838-salah-luhut-minta-ketua-kpk-tidak-memeriksanya",
+   "terbit": null
+  },
+  {
+   "judul": "[SALAH] Ibu dari Pelaku Pembunuhan Siswi di Malang Tidak Terima Anaknya Dihukum Pidana Mati",
+   "url": "https://turnbackhoax.id/articles/37832-salah-ibu-dari-pelaku-pembunuhan-siswi-di-malang-tidak-terima-anaknya-dihukum-pidana-mati",
+   "terbit": null
+  },
+  {
+   "judul": "[SALAH] Ketua DPC Peradi Surabaya Anggap Kasus Bullying Silva Sudah Selesai karena Korban Sudah Meninggal",
+   "url": "https://turnbackhoax.id/articles/37831-salah-ketua-dpc-peradi-surabaya-anggap-kasus-bullying-silva-sudah-selesai-karena-korban-sudah-meninggal",
+   "terbit": null
+  },
+  {
+   "judul": "[BELUM TERBUKTI] Daun Kunyit Ampuh Merontokkan Karang Gigi",
+   "url": "https://turnbackhoax.id/articles/37830-belum-terbukti-daun-kunyit-ampuh-merontokkan-karang-gigi",
+   "terbit": null
+  },
+  {
+   "judul": "[SALAH] Ring 1 Istana Kantongi Bukti Jokowi Dalang Makar",
+   "url": "https://turnbackhoax.id/articles/37829-salah-ring-1-istana-kantongi-bukti-jokowi-dalang-makar",
+   "terbit": null
+  },
+  {
+   "judul": "[SALAH] Febrie Adriansyah Dinyatakan Bebas Tak Bersalah",
+   "url": "https://turnbackhoax.id/articles/37827-salah-febrie-adriansyah-dinyatakan-bebas-tak-bersalah",
+   "terbit": null
+  }
+ ]
 }
