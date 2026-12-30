@@ -1,48 +1,48 @@
 {
- "diperbarui_utc": "2026-12-30T08:50:15Z",
+ "diperbarui_utc": "2026-12-30T09:41:50Z",
  "versi_aturan": "2026-10-31",
  "jalur_khusus_jenis": {
-  "anggota": 30,
+  "anggota": 32,
   "perkara": 11
  },
- "anggota_sudah_ditangani": 19,
+ "anggota_sudah_ditangani": 18,
  "jendela_jam": 72,
  "status": {
   "DARURAT": 0,
-  "JALUR KHUSUS": 41,
+  "JALUR KHUSUS": 43,
   "TINDAK": 71,
-  "PANTAU": 232,
-  "TERCATAT": 1362
+  "PANTAU": 235,
+  "TERCATAT": 1377
  },
- "kasus_aktif": 1706,
+ "kasus_aktif": 1726,
  "topik": {
   "anggota": {
    "nama": "Perilaku anggota",
-   "kasus": 49
+   "kasus": 50
   },
   "perempuan_anak": {
    "nama": "Kekerasan terhadap perempuan dan anak",
-   "kasus": 109
+   "kasus": 111
   },
   "narkoba": {
    "nama": "Narkoba",
-   "kasus": 437
+   "kasus": 443
   },
   "penipuan": {
    "nama": "Penipuan dan kejahatan daring",
-   "kasus": 182
+   "kasus": 184
   },
   "jalanan": {
    "nama": "Kejahatan jalanan",
-   "kasus": 322
+   "kasus": 328
   },
   "konflik": {
    "nama": "Konflik dan kerumunan",
-   "kasus": 76
+   "kasus": 78
   },
   "lalulintas": {
    "nama": "Lalu lintas",
-   "kasus": 93
+   "kasus": 95
   },
   "layanan": {
    "nama": "Layanan kepolisian",
@@ -50,7 +50,7 @@
   },
   "darurat": {
    "nama": "Bencana dan keadaan darurat",
-   "kasus": 434
+   "kasus": 433
   }
  },
  "provinsi": {
@@ -72,9 +72,9 @@
   "14": {
    "nama": "Riau",
    "polda": "Polda Riau",
-   "JALUR KHUSUS": 2,
+   "JALUR KHUSUS": 3,
    "PANTAU": 5,
-   "TERCATAT": 32
+   "TERCATAT": 33
   },
   "31": {
    "nama": "DKI Jakarta",
@@ -82,14 +82,14 @@
    "JALUR KHUSUS": 1,
    "TINDAK": 1,
    "PANTAU": 20,
-   "TERCATAT": 74
+   "TERCATAT": 75
   },
   "19": {
    "nama": "Kepulauan Bangka Belitung",
    "polda": "Polda Kepulauan Bangka Belitung",
    "JALUR KHUSUS": 1,
    "PANTAU": 1,
-   "TERCATAT": 9
+   "TERCATAT": 10
   },
   "82": {
    "nama": "Maluku Utara",
@@ -119,7 +119,7 @@
    "polda": "Polda Sulawesi Tengah",
    "JALUR KHUSUS": 1,
    "PANTAU": 1,
-   "TERCATAT": 8
+   "TERCATAT": 10
   },
   "35": {
    "nama": "Jawa Timur",
@@ -127,7 +127,7 @@
    "JALUR KHUSUS": 2,
    "TINDAK": 25,
    "PANTAU": 30,
-   "TERCATAT": 86
+   "TERCATAT": 85
   },
   "51": {
    "nama": "Bali",
@@ -135,7 +135,7 @@
    "JALUR KHUSUS": 2,
    "TINDAK": 1,
    "PANTAU": 9,
-   "TERCATAT": 11
+   "TERCATAT": 12
   },
   "64": {
    "nama": "Kalimantan Timur",
@@ -164,7 +164,7 @@
    "nama": "Jawa Tengah",
    "polda": "Polda Jawa Tengah",
    "TINDAK": 8,
-   "PANTAU": 21,
+   "PANTAU": 22,
    "TERCATAT": 46
   },
   "18": {
@@ -172,7 +172,7 @@
    "polda": "Polda Lampung",
    "TINDAK": 4,
    "PANTAU": 5,
-   "TERCATAT": 24
+   "TERCATAT": 25
   },
   "61": {
    "nama": "Kalimantan Barat",
@@ -186,14 +186,14 @@
    "polda": "Polda Sulawesi Tenggara",
    "TINDAK": 1,
    "PANTAU": 6,
-   "TERCATAT": 8
+   "TERCATAT": 9
   },
   "12": {
    "nama": "Sumatera Utara",
    "polda": "Polda Sumatera Utara",
    "TINDAK": 3,
    "PANTAU": 5,
-   "TERCATAT": 33
+   "TERCATAT": 32
   },
   "73": {
    "nama": "Sulawesi Selatan",
@@ -206,14 +206,14 @@
    "nama": "Papua Pegunungan",
    "polda": "Polda yang membawahi Papua Pegunungan",
    "TINDAK": 1,
-   "PANTAU": 2,
+   "PANTAU": 1,
    "TERCATAT": 3
   },
   "11": {
    "nama": "Aceh",
    "polda": "Polda Aceh",
    "TINDAK": 2,
-   "PANTAU": 10,
+   "PANTAU": 11,
    "TERCATAT": 30
   },
   "65": {
@@ -227,7 +227,7 @@
    "nama": "DI Yogyakarta",
    "polda": "Polda DI Yogyakarta",
    "TINDAK": 2,
-   "PANTAU": 3,
+   "PANTAU": 4,
    "TERCATAT": 8
   },
   "21": {
@@ -235,7 +235,7 @@
    "polda": "Polda Kepulauan Riau",
    "TINDAK": 1,
    "PANTAU": 4,
-   "TERCATAT": 17
+   "TERCATAT": 18
   },
   "76": {
    "nama": "Sulawesi Barat",
@@ -261,7 +261,7 @@
   "71": {
    "nama": "Sulawesi Utara",
    "polda": "Polda Sulawesi Utara",
-   "PANTAU": 2,
+   "PANTAU": 3,
    "TERCATAT": 2
   },
   "13": {
@@ -292,7 +292,7 @@
    "nama": "Jambi",
    "polda": "Polda Jambi",
    "PANTAU": 2,
-   "TERCATAT": 28
+   "TERCATAT": 26
   },
   "81": {
    "nama": "Maluku",
@@ -318,39 +318,39 @@
  "langkah": {
   "dengar": {
    "artikel": 909,
-   "sumber": 2
+   "sumber": 3
   },
   "pilah": {
-   "relevan": 53,
-   "sudah_ada": 829,
+   "relevan": 59,
+   "sudah_ada": 831,
    "hoaks": 0,
    "tidak_relevan": 0,
-   "bukan_kejadian": 24,
-   "luar_negeri": 3,
-   "kasus_baru": 32,
-   "digabung": 21
+   "bukan_kejadian": 19,
+   "luar_negeri": 0,
+   "kasus_baru": 41,
+   "digabung": 18
   },
   "timbang": {
    "DARURAT": 0,
-   "JALUR KHUSUS": 41,
+   "JALUR KHUSUS": 43,
    "TINDAK": 71,
-   "PANTAU": 232,
-   "TERCATAT": 1362
+   "PANTAU": 235,
+   "TERCATAT": 1377
   },
   "teruskan": {
    "polda": 34,
-   "kasus": 344
+   "kasus": 349
   },
   "kabarkan": {
-   "tanggapan_terlihat": 716,
-   "kasus": 1706,
-   "tanggapan_sejak_berita_pertama": 597,
-   "median_jeda_jam": 10.9,
-   "n_jeda": 119,
-   "melewati_batas": 179
+   "tanggapan_terlihat": 726,
+   "kasus": 1726,
+   "tanggapan_sejak_berita_pertama": 608,
+   "median_jeda_jam": 10.4,
+   "n_jeda": 118,
+   "melewati_batas": 178
   },
   "arsipkan": {
-   "baris": 27398,
+   "baris": 27436,
    "dikoreksi": 77,
    "bulan": 3,
    "hari_riwayat": 28
@@ -362,16 +362,8 @@
    "prov": "Jawa Timur",
    "topik": "narkoba",
    "nama": "Narkoba",
-   "hari_ini": 20,
+   "hari_ini": 17,
    "rata": 4.75
-  },
-  {
-   "kode_prov": "65",
-   "prov": "Kalimantan Utara",
-   "topik": "narkoba",
-   "nama": "Narkoba",
-   "hari_ini": 5,
-   "rata": 1.18
   },
   {
    "kode_prov": "61",
@@ -384,18 +376,18 @@
   {
    "kode_prov": "35",
    "prov": "Jawa Timur",
-   "topik": "lalulintas",
-   "nama": "Lalu lintas",
-   "hari_ini": 7,
-   "rata": 3.21
-  },
-  {
-   "kode_prov": "35",
-   "prov": "Jawa Timur",
    "topik": "perempuan_anak",
    "nama": "Kekerasan terhadap perempuan dan anak",
    "hari_ini": 6,
    "rata": 2.29
+  },
+  {
+   "kode_prov": "33",
+   "prov": "Jawa Tengah",
+   "topik": "jalanan",
+   "nama": "Kejahatan jalanan",
+   "hari_ini": 7,
+   "rata": 3.32
   },
   {
    "kode_prov": "13",
@@ -404,6 +396,14 @@
    "nama": "Narkoba",
    "hari_ini": 5,
    "rata": 1.93
+  },
+  {
+   "kode_prov": "52",
+   "prov": "Nusa Tenggara Barat",
+   "topik": "narkoba",
+   "nama": "Narkoba",
+   "hari_ini": 5,
+   "rata": 1.18
   },
   {
    "kode_prov": "73",
@@ -418,7 +418,7 @@
    "prov": "DKI Jakarta",
    "topik": "narkoba",
    "nama": "Narkoba",
-   "hari_ini": 6,
+   "hari_ini": 7,
    "rata": 2.43
   },
   {
@@ -428,10 +428,57 @@
    "nama": "Narkoba",
    "hari_ini": 5,
    "rata": 1.5
+  },
+  {
+   "kode_prov": "33",
+   "prov": "Jawa Tengah",
+   "topik": "narkoba",
+   "nama": "Narkoba",
+   "hari_ini": 5,
+   "rata": 2.39
+  },
+  {
+   "kode_prov": "33",
+   "prov": "Jawa Tengah",
+   "topik": "lalulintas",
+   "nama": "Lalu lintas",
+   "hari_ini": 5,
+   "rata": 1.82
   }
  ],
  "lonjakan_nasional": [],
  "hari_riwayat": 28,
  "gempa_darurat": [],
- "hoaks_terbaru": []
+ "hoaks_terbaru": [
+  {
+   "judul": "[SALAH] Luhut Minta Ketua KPK Tidak Memeriksanya",
+   "url": "https://turnbackhoax.id/articles/37838-salah-luhut-minta-ketua-kpk-tidak-memeriksanya",
+   "terbit": null
+  },
+  {
+   "judul": "[SALAH] Ibu dari Pelaku Pembunuhan Siswi di Malang Tidak Terima Anaknya Dihukum Pidana Mati",
+   "url": "https://turnbackhoax.id/articles/37832-salah-ibu-dari-pelaku-pembunuhan-siswi-di-malang-tidak-terima-anaknya-dihukum-pidana-mati",
+   "terbit": null
+  },
+  {
+   "judul": "[SALAH] Ketua DPC Peradi Surabaya Anggap Kasus Bullying Silva Sudah Selesai karena Korban Sudah Meninggal",
+   "url": "https://turnbackhoax.id/articles/37831-salah-ketua-dpc-peradi-surabaya-anggap-kasus-bullying-silva-sudah-selesai-karena-korban-sudah-meninggal",
+   "terbit": null
+  },
+  {
+   "judul": "[BELUM TERBUKTI] Daun Kunyit Ampuh Merontokkan Karang Gigi",
+   "url": "https://turnbackhoax.id/articles/37830-belum-terbukti-daun-kunyit-ampuh-merontokkan-karang-gigi",
+   "terbit": null
+  },
+  {
+   "judul": "[SALAH] Ring 1 Istana Kantongi Bukti Jokowi Dalang Makar",
+   "url": "https://turnbackhoax.id/articles/37829-salah-ring-1-istana-kantongi-bukti-jokowi-dalang-makar",
+   "terbit": null
+  },
+  {
+   "judul": "[SALAH] Febrie Adriansyah Dinyatakan Bebas Tak Bersalah",
+   "url": "https://turnbackhoax.id/articles/37827-salah-febrie-adriansyah-dinyatakan-bebas-tak-bersalah",
+   "terbit": null
+  }
+ ]
 }
