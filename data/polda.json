@@ -1,9 +1,9 @@
 {
- "diperbarui_utc": "2026-12-30T23:02:50Z",
+ "diperbarui_utc": "2026-12-30T23:54:17Z",
  "jendela_hari": 30,
  "hari_riwayat": 28,
  "arsip_sejak_utc": "2026-10-27T13:00:00Z",
- "kasus_tanpa_polda": 5498,
+ "kasus_tanpa_polda": 5508,
  "polda": [
   {
    "polda": "Polda Jawa Timur",
@@ -12,13 +12,13 @@
    ],
    "kasus": 950,
    "perlu": 456,
-   "perlu_tanggap": 90,
-   "persen_tanggap": 19.7,
-   "tanggap": 451,
+   "perlu_tanggap": 91,
+   "persen_tanggap": 20.0,
+   "tanggap": 452,
    "jalur_khusus": 39,
    "melewati_batas": 276,
-   "median_jeda_jam": 16.9,
-   "n_jeda": 90,
+   "median_jeda_jam": 17.2,
+   "n_jeda": 91,
    "topik_teratas": [
     [
      "jalanan",
@@ -97,19 +97,19 @@
    "provinsi": [
     "32"
    ],
-   "kasus": 615,
-   "perlu": 236,
+   "kasus": 613,
+   "perlu": 235,
    "perlu_tanggap": 43,
-   "persen_tanggap": 18.2,
+   "persen_tanggap": 18.3,
    "tanggap": 283,
    "jalur_khusus": 11,
-   "melewati_batas": 161,
+   "melewati_batas": 160,
    "median_jeda_jam": 18.2,
    "n_jeda": 43,
    "topik_teratas": [
     [
      "darurat",
-     175
+     174
     ],
     [
      "jalanan",
@@ -117,7 +117,7 @@
     ],
     [
      "narkoba",
-     82
+     81
     ]
    ]
   },
@@ -189,7 +189,7 @@
    "perlu_tanggap": 28,
    "persen_tanggap": 24.6,
    "tanggap": 166,
-   "jalur_khusus": 19,
+   "jalur_khusus": 18,
    "melewati_batas": 70,
    "median_jeda_jam": 9.4,
    "n_jeda": 28,
@@ -248,7 +248,7 @@
    "persen_tanggap": 20.9,
    "tanggap": 193,
    "jalur_khusus": 17,
-   "melewati_batas": 72,
+   "melewati_batas": 73,
    "median_jeda_jam": 8.9,
    "n_jeda": 23,
    "topik_teratas": [
@@ -412,6 +412,35 @@
    ]
   },
   {
+   "polda": "Polda Riau",
+   "provinsi": [
+    "14"
+   ],
+   "kasus": 277,
+   "perlu": 62,
+   "perlu_tanggap": 14,
+   "persen_tanggap": 22.6,
+   "tanggap": 154,
+   "jalur_khusus": 6,
+   "melewati_batas": 39,
+   "median_jeda_jam": 8.6,
+   "n_jeda": 14,
+   "topik_teratas": [
+    [
+     "darurat",
+     89
+    ],
+    [
+     "narkoba",
+     78
+    ],
+    [
+     "jalanan",
+     59
+    ]
+   ]
+  },
+  {
    "polda": "Polda Kalimantan Barat",
    "provinsi": [
     "61"
@@ -437,35 +466,6 @@
     [
      "jalanan",
      27
-    ]
-   ]
-  },
-  {
-   "polda": "Polda Riau",
-   "provinsi": [
-    "14"
-   ],
-   "kasus": 277,
-   "perlu": 61,
-   "perlu_tanggap": 14,
-   "persen_tanggap": 23.0,
-   "tanggap": 155,
-   "jalur_khusus": 6,
-   "melewati_batas": 39,
-   "median_jeda_jam": 8.6,
-   "n_jeda": 14,
-   "topik_teratas": [
-    [
-     "darurat",
-     89
-    ],
-    [
-     "narkoba",
-     78
-    ],
-    [
-     "jalanan",
-     59
     ]
    ]
   },
@@ -625,7 +625,7 @@
    "persen_tanggap": 16.7,
    "tanggap": 51,
    "jalur_khusus": 4,
-   "melewati_batas": 27,
+   "melewati_batas": 28,
    "median_jeda_jam": 7.4,
    "n_jeda": 7,
    "topik_teratas": [
@@ -1487,29 +1487,6 @@
    "penanggung_jawab": "Kasat Binmas Polres Tangerang Selatan bersama pemerintah daerah"
   },
   {
-   "kode_kab": "3273",
-   "kabkota": "Kota Bandung",
-   "kode_prov": "32",
-   "provinsi": "Jawa Barat",
-   "polda": "Polda Jawa Barat",
-   "polres": "Polrestabes Bandung",
-   "topik": "narkoba",
-   "nama": "Narkoba",
-   "kejadian": 7,
-   "kasus": 16,
-   "tanggal": [
-    "2026-12-01",
-    "2026-12-04",
-    "2026-12-08",
-    "2026-12-12",
-    "2026-12-16",
-    "2026-12-24",
-    "2026-12-28"
-   ],
-   "kejadian_ditanggapi": 6,
-   "penanggung_jawab": "Kasat Binmas Polrestabes Bandung bersama pemerintah daerah"
-  },
-  {
    "kode_kab": "1275",
    "kabkota": "Kota Medan",
    "kode_prov": "12",
@@ -1798,6 +1775,28 @@
    ],
    "kejadian_ditanggapi": 5,
    "penanggung_jawab": "Kasat Binmas Polres Lumajang bersama pemerintah daerah"
+  },
+  {
+   "kode_kab": "3273",
+   "kabkota": "Kota Bandung",
+   "kode_prov": "32",
+   "provinsi": "Jawa Barat",
+   "polda": "Polda Jawa Barat",
+   "polres": "Polrestabes Bandung",
+   "topik": "narkoba",
+   "nama": "Narkoba",
+   "kejadian": 6,
+   "kasus": 15,
+   "tanggal": [
+    "2026-12-03",
+    "2026-12-08",
+    "2026-12-12",
+    "2026-12-16",
+    "2026-12-24",
+    "2026-12-28"
+   ],
+   "kejadian_ditanggapi": 6,
+   "penanggung_jawab": "Kasat Binmas Polrestabes Bandung bersama pemerintah daerah"
   },
   {
    "kode_kab": "3673",
