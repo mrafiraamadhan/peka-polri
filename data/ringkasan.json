@@ -1,5 +1,5 @@
 {
- "diperbarui_utc": "2026-12-30T16:04:34Z",
+ "diperbarui_utc": "2026-12-30T16:56:01Z",
  "versi_aturan": "2026-10-31",
  "jalur_khusus_jenis": {
   "anggota": 33,
@@ -11,10 +11,10 @@
   "DARURAT": 2,
   "JALUR KHUSUS": 47,
   "TINDAK": 72,
-  "PANTAU": 244,
-  "TERCATAT": 1397
+  "PANTAU": 242,
+  "TERCATAT": 1395
  },
- "kasus_aktif": 1762,
+ "kasus_aktif": 1758,
  "topik": {
   "anggota": {
    "nama": "Perilaku anggota",
@@ -26,19 +26,19 @@
   },
   "narkoba": {
    "nama": "Narkoba",
-   "kasus": 450
+   "kasus": 444
   },
   "penipuan": {
    "nama": "Penipuan dan kejahatan daring",
-   "kasus": 187
+   "kasus": 186
   },
   "jalanan": {
    "nama": "Kejahatan jalanan",
-   "kasus": 331
+   "kasus": 332
   },
   "konflik": {
    "nama": "Konflik dan kerumunan",
-   "kasus": 79
+   "kasus": 78
   },
   "lalulintas": {
    "nama": "Lalu lintas",
@@ -50,7 +50,7 @@
   },
   "darurat": {
    "nama": "Bencana dan keadaan darurat",
-   "kasus": 435
+   "kasus": 438
   }
  },
  "provinsi": {
@@ -80,8 +80,8 @@
    "polda": "Polda Sumatera Selatan",
    "JALUR KHUSUS": 10,
    "TINDAK": 1,
-   "PANTAU": 25,
-   "TERCATAT": 59
+   "PANTAU": 24,
+   "TERCATAT": 58
   },
   "34": {
    "nama": "DI Yogyakarta",
@@ -97,7 +97,7 @@
    "JALUR KHUSUS": 2,
    "TINDAK": 1,
    "PANTAU": 6,
-   "TERCATAT": 37
+   "TERCATAT": 38
   },
   "31": {
    "nama": "DKI Jakarta",
@@ -113,6 +113,14 @@
    "JALUR KHUSUS": 1,
    "PANTAU": 2,
    "TERCATAT": 9
+  },
+  "35": {
+   "nama": "Jawa Timur",
+   "polda": "Polda Jawa Timur",
+   "JALUR KHUSUS": 4,
+   "TINDAK": 25,
+   "PANTAU": 32,
+   "TERCATAT": 86
   },
   "32": {
    "nama": "Jawa Barat",
@@ -136,14 +144,6 @@
    "JALUR KHUSUS": 1,
    "PANTAU": 2,
    "TERCATAT": 10
-  },
-  "35": {
-   "nama": "Jawa Timur",
-   "polda": "Polda Jawa Timur",
-   "JALUR KHUSUS": 4,
-   "TINDAK": 25,
-   "PANTAU": 32,
-   "TERCATAT": 87
   },
   "82": {
    "nama": "Maluku Utara",
@@ -266,12 +266,6 @@
    "PANTAU": 10,
    "TERCATAT": 10
   },
-  "71": {
-   "nama": "Sulawesi Utara",
-   "polda": "Polda Sulawesi Utara",
-   "PANTAU": 2,
-   "TERCATAT": 3
-  },
   "13": {
    "nama": "Sumatera Barat",
    "polda": "Polda Sumatera Barat",
@@ -290,6 +284,12 @@
    "PANTAU": 5,
    "TERCATAT": 5
   },
+  "71": {
+   "nama": "Sulawesi Utara",
+   "polda": "Polda Sulawesi Utara",
+   "PANTAU": 1,
+   "TERCATAT": 3
+  },
   "17": {
    "nama": "Bengkulu",
    "polda": "Polda Bengkulu",
@@ -300,7 +300,7 @@
    "nama": "Jambi",
    "polda": "Polda Jambi",
    "PANTAU": 2,
-   "TERCATAT": 25
+   "TERCATAT": 24
   },
   "81": {
    "nama": "Maluku",
@@ -324,50 +324,42 @@
    "sumber": 3
   },
   "pilah": {
-   "relevan": 38,
-   "sudah_ada": 855,
-   "hoaks": 0,
-   "tidak_relevan": 3,
-   "bukan_kejadian": 11,
+   "relevan": 19,
+   "sudah_ada": 875,
+   "hoaks": 1,
+   "tidak_relevan": 0,
+   "bukan_kejadian": 12,
    "luar_negeri": 1,
-   "kasus_baru": 20,
-   "digabung": 18
+   "kasus_baru": 8,
+   "digabung": 11
   },
   "timbang": {
    "DARURAT": 2,
    "JALUR KHUSUS": 47,
    "TINDAK": 72,
-   "PANTAU": 244,
-   "TERCATAT": 1397
+   "PANTAU": 242,
+   "TERCATAT": 1395
   },
   "teruskan": {
    "polda": 35,
-   "kasus": 365
+   "kasus": 363
   },
   "kabarkan": {
-   "tanggapan_terlihat": 758,
-   "kasus": 1762,
-   "tanggapan_sejak_berita_pertama": 639,
-   "median_jeda_jam": 12.5,
-   "n_jeda": 119,
-   "melewati_batas": 191
+   "tanggapan_terlihat": 756,
+   "kasus": 1758,
+   "tanggapan_sejak_berita_pertama": 638,
+   "median_jeda_jam": 12.7,
+   "n_jeda": 118,
+   "melewati_batas": 192
   },
   "arsipkan": {
-   "baris": 27595,
+   "baris": 27603,
    "dikoreksi": 77,
    "bulan": 3,
    "hari_riwayat": 28
   }
  },
  "lonjakan_wilayah": [
-  {
-   "kode_prov": "61",
-   "prov": "Kalimantan Barat",
-   "topik": "narkoba",
-   "nama": "Narkoba",
-   "hari_ini": 5,
-   "rata": 1.46
-  },
   {
    "kode_prov": "35",
    "prov": "Jawa Timur",
@@ -385,20 +377,20 @@
    "rata": 2.43
   },
   {
-   "kode_prov": "33",
-   "prov": "Jawa Tengah",
-   "topik": "lalulintas",
-   "nama": "Lalu lintas",
-   "hari_ini": 6,
-   "rata": 1.82
-  },
-  {
    "kode_prov": "16",
    "prov": "Sumatera Selatan",
    "topik": "narkoba",
    "nama": "Narkoba",
    "hari_ini": 10,
    "rata": 4.64
+  },
+  {
+   "kode_prov": "33",
+   "prov": "Jawa Tengah",
+   "topik": "lalulintas",
+   "nama": "Lalu lintas",
+   "hari_ini": 5,
+   "rata": 1.82
   },
   {
    "kode_prov": "14",
