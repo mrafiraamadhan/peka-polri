@@ -1,5 +1,5 @@
 {
- "diperbarui_utc": "2026-12-31T22:58:46Z",
+ "diperbarui_utc": "2026-12-31T23:50:08Z",
  "versi_aturan": "2026-10-31",
  "jalur_khusus_jenis": {
   "anggota": 33,
@@ -8,13 +8,13 @@
  "anggota_sudah_ditangani": 31,
  "jendela_jam": 72,
  "status": {
-  "DARURAT": 31,
+  "DARURAT": 30,
   "JALUR KHUSUS": 43,
   "TINDAK": 65,
-  "PANTAU": 233,
-  "TERCATAT": 1236
+  "PANTAU": 231,
+  "TERCATAT": 1237
  },
- "kasus_aktif": 1608,
+ "kasus_aktif": 1606,
  "topik": {
   "anggota": {
    "nama": "Perilaku anggota",
@@ -22,19 +22,19 @@
   },
   "perempuan_anak": {
    "nama": "Kekerasan terhadap perempuan dan anak",
-   "kasus": 106
+   "kasus": 105
   },
   "narkoba": {
    "nama": "Narkoba",
-   "kasus": 443
+   "kasus": 440
   },
   "penipuan": {
    "nama": "Penipuan dan kejahatan daring",
-   "kasus": 158
+   "kasus": 160
   },
   "jalanan": {
    "nama": "Kejahatan jalanan",
-   "kasus": 295
+   "kasus": 292
   },
   "konflik": {
    "nama": "Konflik dan kerumunan",
@@ -50,7 +50,7 @@
   },
   "darurat": {
    "nama": "Bencana dan keadaan darurat",
-   "kasus": 395
+   "kasus": 398
   }
  },
  "provinsi": {
@@ -62,13 +62,6 @@
    "TINDAK": 22,
    "PANTAU": 31,
    "TERCATAT": 64
-  },
-  "72": {
-   "nama": "Sulawesi Tengah",
-   "polda": "Polda Sulawesi Tengah",
-   "DARURAT": 1,
-   "PANTAU": 2,
-   "TERCATAT": 13
   },
   "16": {
    "nama": "Sumatera Selatan",
@@ -91,7 +84,7 @@
    "polda": "Polda Riau",
    "JALUR KHUSUS": 2,
    "TINDAK": 2,
-   "PANTAU": 5,
+   "PANTAU": 4,
    "TERCATAT": 38
   },
   "19": {
@@ -152,7 +145,7 @@
    "JALUR KHUSUS": 1,
    "TINDAK": 1,
    "PANTAU": 5,
-   "TERCATAT": 20
+   "TERCATAT": 19
   },
   "61": {
    "nama": "Kalimantan Barat",
@@ -181,7 +174,7 @@
    "polda": "Polda Jawa Tengah",
    "TINDAK": 7,
    "PANTAU": 17,
-   "TERCATAT": 45
+   "TERCATAT": 44
   },
   "65": {
    "nama": "Kalimantan Utara",
@@ -195,14 +188,14 @@
    "polda": "Polda Kalimantan Selatan",
    "TINDAK": 1,
    "PANTAU": 5,
-   "TERCATAT": 13
+   "TERCATAT": 11
   },
   "12": {
    "nama": "Sumatera Utara",
    "polda": "Polda Sumatera Utara",
    "TINDAK": 3,
    "PANTAU": 12,
-   "TERCATAT": 33
+   "TERCATAT": 31
   },
   "96": {
    "nama": "Papua Tengah",
@@ -243,7 +236,7 @@
    "nama": "Papua",
    "polda": "Polda Papua",
    "TINDAK": 1,
-   "PANTAU": 9,
+   "PANTAU": 8,
    "TERCATAT": 9
   },
   "31": {
@@ -251,6 +244,12 @@
    "polda": "Polda Metro Jaya",
    "PANTAU": 20,
    "TERCATAT": 69
+  },
+  "72": {
+   "nama": "Sulawesi Tengah",
+   "polda": "Polda Sulawesi Tengah",
+   "PANTAU": 2,
+   "TERCATAT": 14
   },
   "53": {
    "nama": "Nusa Tenggara Timur",
@@ -314,39 +313,39 @@
  "langkah": {
   "dengar": {
    "artikel": 910,
-   "sumber": 3
+   "sumber": 2
   },
   "pilah": {
-   "relevan": 13,
-   "sudah_ada": 892,
+   "relevan": 17,
+   "sudah_ada": 888,
    "hoaks": 0,
-   "tidak_relevan": 2,
-   "bukan_kejadian": 3,
-   "luar_negeri": 0,
-   "kasus_baru": 7,
-   "digabung": 6
+   "tidak_relevan": 0,
+   "bukan_kejadian": 4,
+   "luar_negeri": 1,
+   "kasus_baru": 9,
+   "digabung": 8
   },
   "timbang": {
-   "DARURAT": 31,
+   "DARURAT": 30,
    "JALUR KHUSUS": 43,
    "TINDAK": 65,
-   "PANTAU": 233,
-   "TERCATAT": 1236
+   "PANTAU": 231,
+   "TERCATAT": 1237
   },
   "teruskan": {
    "polda": 35,
-   "kasus": 372
+   "kasus": 369
   },
   "kabarkan": {
-   "tanggapan_terlihat": 725,
-   "kasus": 1608,
-   "tanggapan_sejak_berita_pertama": 614,
-   "median_jeda_jam": 14.9,
-   "n_jeda": 111,
-   "melewati_batas": 212
+   "tanggapan_terlihat": 720,
+   "kasus": 1606,
+   "tanggapan_sejak_berita_pertama": 611,
+   "median_jeda_jam": 14.8,
+   "n_jeda": 109,
+   "melewati_batas": 209
   },
   "arsipkan": {
-   "baris": 28045,
+   "baris": 28054,
    "dikoreksi": 77,
    "bulan": 4,
    "hari_riwayat": 28
@@ -383,36 +382,5 @@
  "gempa_darurat": [
   "35"
  ],
- "hoaks_terbaru": [
-  {
-   "judul": "[SALAH] Presiden Prabowo Gelontorkan 16,7 Triliun untuk Pulihkan Hutan Tropis di Brasil pada 2026",
-   "url": "https://turnbackhoax.id/articles/37844-salah-presiden-prabowo-gelontorkan-16-7-triliun-untuk-pulihkan-hutan-tropis-di-brasil-pada-2026",
-   "terbit": null
-  },
-  {
-   "judul": "[SALAH] Pramono Anung Izinkan Penggunaan Knalpot Brong Saat Perayaan Malam Tahun Baru 2027",
-   "url": "https://turnbackhoax.id/articles/37843-salah-pramono-anung-izinkan-penggunaan-knalpot-brong-saat-perayaan-malam-tahun-baru-2027",
-   "terbit": null
-  },
-  {
-   "judul": "[SALAH] Jokowi Laporkan Mahfud MD ke Polisi pada Desember 2026",
-   "url": "https://turnbackhoax.id/articles/37842-salah-jokowi-laporkan-mahfud-md-ke-polisi-pada-desember-2026",
-   "terbit": null
-  },
-  {
-   "judul": "[SALAH] Luhut Minta Ketua KPK Tidak Memeriksanya",
-   "url": "https://turnbackhoax.id/articles/37838-salah-luhut-minta-ketua-kpk-tidak-memeriksanya",
-   "terbit": null
-  },
-  {
-   "judul": "[SALAH] Ibu dari Pelaku Pembunuhan Siswi di Malang Tidak Terima Anaknya Dihukum Pidana Mati",
-   "url": "https://turnbackhoax.id/articles/37832-salah-ibu-dari-pelaku-pembunuhan-siswi-di-malang-tidak-terima-anaknya-dihukum-pidana-mati",
-   "terbit": null
-  },
-  {
-   "judul": "[SALAH] Ketua DPC Peradi Surabaya Anggap Kasus Bullying Silva Sudah Selesai karena Korban Sudah Meninggal",
-   "url": "https://turnbackhoax.id/articles/37831-salah-ketua-dpc-peradi-surabaya-anggap-kasus-bullying-silva-sudah-selesai-karena-korban-sudah-meninggal",
-   "terbit": null
-  }
- ]
+ "hoaks_terbaru": []
 }
