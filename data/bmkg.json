@@ -1,17 +1,28 @@
 {
- "diperbarui_utc": "2026-12-31T01:38:18Z",
+ "diperbarui_utc": "2026-12-31T02:29:39Z",
  "terbaru": {
-  "waktu_utc": "2026-12-30T06:05:47Z",
-  "magnitudo": 4.6,
-  "kedalaman": "20 km",
-  "wilayah": "Pusat gempa berada di laut 15 km timur laut Situbondo",
-  "potensi": "Gempa ini dirasakan untuk diteruskan pada masyarakat",
-  "dirasakan": "IV Situbondo, III Probolinggo, III Sumenep, III Denpasar",
-  "koordinat": "-7.63,114.10",
+  "waktu_utc": "2026-12-31T02:16:57Z",
+  "magnitudo": 6.8,
+  "kedalaman": "10 km",
+  "wilayah": "178 km Tenggara TRENGGALEK-JATIM",
+  "potensi": "Tidak berpotensi tsunami",
+  "dirasakan": "",
+  "koordinat": "-9.69,111.77",
   "prov": "Jawa Timur",
   "kode_prov": "35"
  },
  "dirasakan": [
+  {
+   "waktu_utc": "2026-12-31T01:56:40Z",
+   "magnitudo": 3.3,
+   "kedalaman": "14 km",
+   "wilayah": "Pusat gempa berada di darat 14 km barat laut Gunungkidul",
+   "potensi": null,
+   "dirasakan": "II Bantul",
+   "koordinat": "-7.93,110.50",
+   "prov": "DI Yogyakarta",
+   "kode_prov": "34"
+  },
   {
    "waktu_utc": "2026-12-30T06:05:47Z",
    "magnitudo": 4.6,
@@ -165,20 +176,20 @@
    "koordinat": "-2.08,120.68",
    "prov": "Sulawesi Selatan",
    "kode_prov": "73"
-  },
-  {
-   "waktu_utc": "2026-12-20T06:45:43Z",
-   "magnitudo": 3.8,
-   "kedalaman": "5 km",
-   "wilayah": "Pusat gempa berada di laut 30 km timur Morowali",
-   "potensi": null,
-   "dirasakan": "III Morowali",
-   "koordinat": "-2.75,122.17",
-   "prov": "Sulawesi Tengah",
-   "kode_prov": "72"
   }
  ],
  "m5": [
+  {
+   "waktu_utc": "2026-12-31T02:16:57Z",
+   "magnitudo": 6.8,
+   "kedalaman": "10 km",
+   "wilayah": "178 km Tenggara TRENGGALEK-JATIM",
+   "potensi": "Tidak berpotensi tsunami",
+   "dirasakan": null,
+   "koordinat": "-9.69,111.77",
+   "prov": "Jawa Timur",
+   "kode_prov": "35"
+  },
   {
    "waktu_utc": "2026-12-27T04:03:09Z",
    "magnitudo": 5.2,
@@ -332,17 +343,6 @@
    "koordinat": "3.80,123.06",
    "prov": "Sulawesi Utara",
    "kode_prov": "71"
-  },
-  {
-   "waktu_utc": "2026-12-09T09:54:58Z",
-   "magnitudo": 5.2,
-   "kedalaman": "111 km",
-   "wilayah": "138 km BaratDaya MALUKUTENGGARA",
-   "potensi": "Tidak berpotensi tsunami",
-   "dirasakan": null,
-   "koordinat": "-6.09,131.56",
-   "prov": null,
-   "kode_prov": null
   }
  ]
 }
