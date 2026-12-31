@@ -1,36 +1,36 @@
 {
- "diperbarui_utc": "2026-12-31T22:07:29Z",
+ "diperbarui_utc": "2026-12-31T22:58:46Z",
  "jendela_hari": 30,
  "hari_riwayat": 28,
  "arsip_sejak_utc": "2026-10-27T13:00:00Z",
- "kasus_tanpa_polda": 5428,
+ "kasus_tanpa_polda": 5421,
  "polda": [
   {
    "polda": "Polda Jawa Timur",
    "provinsi": [
     "35"
    ],
-   "kasus": 934,
-   "perlu": 472,
+   "kasus": 937,
+   "perlu": 474,
    "perlu_tanggap": 91,
-   "persen_tanggap": 19.3,
-   "tanggap": 446,
+   "persen_tanggap": 19.2,
+   "tanggap": 447,
    "jalur_khusus": 35,
-   "melewati_batas": 302,
+   "melewati_batas": 304,
    "median_jeda_jam": 17.2,
    "n_jeda": 91,
    "topik_teratas": [
     [
      "jalanan",
-     282
+     283
     ],
     [
      "darurat",
-     172
+     173
     ],
     [
      "narkoba",
-     150
+     151
     ]
    ]
   },
@@ -69,10 +69,10 @@
     "31"
    ],
    "kasus": 757,
-   "perlu": 265,
+   "perlu": 266,
    "perlu_tanggap": 65,
-   "persen_tanggap": 24.5,
-   "tanggap": 370,
+   "persen_tanggap": 24.4,
+   "tanggap": 369,
    "jalur_khusus": 19,
    "melewati_batas": 174,
    "median_jeda_jam": 17.8,
@@ -155,7 +155,7 @@
    "provinsi": [
     "12"
    ],
-   "kasus": 466,
+   "kasus": 467,
    "perlu": 184,
    "perlu_tanggap": 31,
    "persen_tanggap": 16.8,
@@ -175,7 +175,7 @@
     ],
     [
      "darurat",
-     81
+     82
     ]
    ]
   },
@@ -591,12 +591,12 @@
     "72"
    ],
    "kasus": 131,
-   "perlu": 42,
+   "perlu": 41,
    "perlu_tanggap": 8,
-   "persen_tanggap": 19.0,
+   "persen_tanggap": 19.5,
    "tanggap": 82,
    "jalur_khusus": 7,
-   "melewati_batas": 29,
+   "melewati_batas": 28,
    "median_jeda_jam": 23.8,
    "n_jeda": 8,
    "topik_teratas": [
@@ -673,6 +673,35 @@
    ]
   },
   {
+   "polda": "Polda Kalimantan Tengah",
+   "provinsi": [
+    "62"
+   ],
+   "kasus": 137,
+   "perlu": 38,
+   "perlu_tanggap": 2,
+   "persen_tanggap": 5.3,
+   "tanggap": 71,
+   "jalur_khusus": 3,
+   "melewati_batas": 28,
+   "median_jeda_jam": 12.7,
+   "n_jeda": 2,
+   "topik_teratas": [
+    [
+     "narkoba",
+     50
+    ],
+    [
+     "darurat",
+     37
+    ],
+    [
+     "jalanan",
+     29
+    ]
+   ]
+  },
+  {
    "polda": "Polda Kalimantan Selatan",
    "provinsi": [
     "63"
@@ -698,35 +727,6 @@
     [
      "jalanan",
      12
-    ]
-   ]
-  },
-  {
-   "polda": "Polda Kalimantan Tengah",
-   "provinsi": [
-    "62"
-   ],
-   "kasus": 136,
-   "perlu": 37,
-   "perlu_tanggap": 2,
-   "persen_tanggap": 5.4,
-   "tanggap": 71,
-   "jalur_khusus": 2,
-   "melewati_batas": 28,
-   "median_jeda_jam": 12.7,
-   "n_jeda": 2,
-   "topik_teratas": [
-    [
-     "narkoba",
-     50
-    ],
-    [
-     "darurat",
-     37
-    ],
-    [
-     "jalanan",
-     29
     ]
    ]
   },
@@ -915,7 +915,7 @@
    "persen_tanggap": 10.5,
    "tanggap": 27,
    "jalur_khusus": 2,
-   "melewati_batas": 12,
+   "melewati_batas": 13,
    "median_jeda_jam": 26.8,
    "n_jeda": 2,
    "topik_teratas": [
@@ -1134,6 +1134,30 @@
    "penanggung_jawab": "Kasat Binmas Polresta Barelang bersama pemerintah daerah"
   },
   {
+   "kode_kab": "3578",
+   "kabkota": "Kota Surabaya",
+   "kode_prov": "35",
+   "provinsi": "Jawa Timur",
+   "polda": "Polda Jawa Timur",
+   "polres": "Polrestabes Surabaya",
+   "topik": "jalanan",
+   "nama": "Kejahatan jalanan",
+   "kejadian": 8,
+   "kasus": 30,
+   "tanggal": [
+    "2026-12-02",
+    "2026-12-08",
+    "2026-12-11",
+    "2026-12-15",
+    "2026-12-19",
+    "2026-12-23",
+    "2026-12-26",
+    "2026-12-31"
+   ],
+   "kejadian_ditanggapi": 8,
+   "penanggung_jawab": "Kasat Binmas Polrestabes Surabaya bersama pemerintah daerah"
+  },
+  {
    "kode_kab": "3273",
    "kabkota": "Kota Bandung",
    "kode_prov": "32",
@@ -1227,29 +1251,6 @@
    ],
    "kejadian_ditanggapi": 5,
    "penanggung_jawab": "Kasat Binmas Polresta Malang Kota bersama pemerintah daerah"
-  },
-  {
-   "kode_kab": "3578",
-   "kabkota": "Kota Surabaya",
-   "kode_prov": "35",
-   "provinsi": "Jawa Timur",
-   "polda": "Polda Jawa Timur",
-   "polres": "Polrestabes Surabaya",
-   "topik": "jalanan",
-   "nama": "Kejahatan jalanan",
-   "kejadian": 7,
-   "kasus": 29,
-   "tanggal": [
-    "2026-12-02",
-    "2026-12-08",
-    "2026-12-11",
-    "2026-12-15",
-    "2026-12-19",
-    "2026-12-23",
-    "2026-12-26"
-   ],
-   "kejadian_ditanggapi": 7,
-   "penanggung_jawab": "Kasat Binmas Polrestabes Surabaya bersama pemerintah daerah"
   },
   {
    "kode_kab": "1117",
