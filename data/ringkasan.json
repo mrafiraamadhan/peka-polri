@@ -1,5 +1,5 @@
 {
- "diperbarui_utc": "2026-12-31T21:16:04Z",
+ "diperbarui_utc": "2026-12-31T22:07:29Z",
  "versi_aturan": "2026-10-31",
  "jalur_khusus_jenis": {
   "anggota": 32,
@@ -11,10 +11,10 @@
   "DARURAT": 31,
   "JALUR KHUSUS": 42,
   "TINDAK": 65,
-  "PANTAU": 233,
-  "TERCATAT": 1240
+  "PANTAU": 232,
+  "TERCATAT": 1236
  },
- "kasus_aktif": 1611,
+ "kasus_aktif": 1606,
  "topik": {
   "anggota": {
    "nama": "Perilaku anggota",
@@ -26,7 +26,7 @@
   },
   "narkoba": {
    "nama": "Narkoba",
-   "kasus": 445
+   "kasus": 444
   },
   "penipuan": {
    "nama": "Penipuan dan kejahatan daring",
@@ -34,7 +34,7 @@
   },
   "jalanan": {
    "nama": "Kejahatan jalanan",
-   "kasus": 297
+   "kasus": 295
   },
   "konflik": {
    "nama": "Konflik dan kerumunan",
@@ -50,7 +50,7 @@
   },
   "darurat": {
    "nama": "Bencana dan keadaan darurat",
-   "kasus": 394
+   "kasus": 392
   }
  },
  "provinsi": {
@@ -209,7 +209,7 @@
    "polda": "Polda Jawa Barat",
    "TINDAK": 6,
    "PANTAU": 17,
-   "TERCATAT": 46
+   "TERCATAT": 45
   },
   "21": {
    "nama": "Kepulauan Riau",
@@ -251,17 +251,11 @@
    "PANTAU": 4,
    "TERCATAT": 14
   },
-  "17": {
-   "nama": "Bengkulu",
-   "polda": "Polda Bengkulu",
-   "PANTAU": 2,
-   "TERCATAT": 7
-  },
   "53": {
    "nama": "Nusa Tenggara Timur",
    "polda": "Polda Nusa Tenggara Timur",
    "PANTAU": 3,
-   "TERCATAT": 5
+   "TERCATAT": 4
   },
   "13": {
    "nama": "Sumatera Barat",
@@ -299,6 +293,12 @@
    "PANTAU": 3,
    "TERCATAT": 4
   },
+  "17": {
+   "nama": "Bengkulu",
+   "polda": "Polda Bengkulu",
+   "PANTAU": 1,
+   "TERCATAT": 7
+  },
   "75": {
    "nama": "Gorontalo",
    "polda": "Polda Gorontalo",
@@ -316,33 +316,33 @@
    "sumber": 3
   },
   "pilah": {
-   "relevan": 6,
-   "sudah_ada": 894,
-   "hoaks": 1,
-   "tidak_relevan": 0,
-   "bukan_kejadian": 8,
-   "luar_negeri": 1,
-   "kasus_baru": 3,
-   "digabung": 3
+   "relevan": 5,
+   "sudah_ada": 900,
+   "hoaks": 0,
+   "tidak_relevan": 1,
+   "bukan_kejadian": 4,
+   "luar_negeri": 0,
+   "kasus_baru": 1,
+   "digabung": 4
   },
   "timbang": {
    "DARURAT": 31,
    "JALUR KHUSUS": 42,
    "TINDAK": 65,
-   "PANTAU": 233,
-   "TERCATAT": 1240
+   "PANTAU": 232,
+   "TERCATAT": 1236
   },
   "teruskan": {
    "polda": 35,
-   "kasus": 371
+   "kasus": 370
   },
   "kabarkan": {
-   "tanggapan_terlihat": 729,
-   "kasus": 1611,
+   "tanggapan_terlihat": 728,
+   "kasus": 1606,
    "tanggapan_sejak_berita_pertama": 617,
    "median_jeda_jam": 14.9,
-   "n_jeda": 112,
-   "melewati_batas": 212
+   "n_jeda": 111,
+   "melewati_batas": 211
   },
   "arsipkan": {
    "baris": 28038,
