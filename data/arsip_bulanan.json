@@ -1,5 +1,5 @@
 {
- "diperbarui_utc": "2026-12-31T16:47:01Z",
+ "diperbarui_utc": "2026-12-31T17:38:22Z",
  "bulan": [
   {
    "bulan": "2026-10",
@@ -135,21 +135,21 @@
   },
   {
    "bulan": "2026-12",
-   "kasus": 13989,
+   "kasus": 13992,
    "topik": {
     "jalanan": 2827,
     "perempuan_anak": 976,
-    "darurat": 3419,
-    "penipuan": 1301,
-    "narkoba": 2932,
+    "darurat": 3420,
+    "penipuan": 1302,
+    "narkoba": 2933,
     "konflik": 1238,
     "anggota": 523,
     "lalulintas": 741,
     "layanan": 32
    },
    "status": {
-    "TERCATAT": 10869,
-    "PANTAU": 2022,
+    "TERCATAT": 10871,
+    "PANTAU": 2023,
     "TINDAK": 633,
     "JALUR KHUSUS": 427,
     "DARURAT": 38
@@ -196,9 +196,24 @@
      308
     ]
    ],
-   "tanggapan_terlihat": 5630,
+   "tanggapan_terlihat": 5631,
    "median_jeda_jam": 14.4,
    "n_jeda": 771
+  },
+  {
+   "bulan": "2027-01",
+   "kasus": 2,
+   "topik": {
+    "darurat": 1,
+    "narkoba": 1
+   },
+   "status": {
+    "TERCATAT": 2
+   },
+   "provinsi_teratas": [],
+   "tanggapan_terlihat": 0,
+   "median_jeda_jam": null,
+   "n_jeda": 0
   }
  ]
 }
