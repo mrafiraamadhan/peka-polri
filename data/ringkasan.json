@@ -1,5 +1,5 @@
 {
- "diperbarui_utc": "2027-01-01T04:48:57Z",
+ "diperbarui_utc": "2027-01-01T05:40:21Z",
  "versi_aturan": "2026-10-31",
  "jalur_khusus_jenis": {
   "anggota": 30,
@@ -8,13 +8,13 @@
  "anggota_sudah_ditangani": 29,
  "jendela_jam": 72,
  "status": {
-  "DARURAT": 1,
+  "DARURAT": 2,
   "JALUR KHUSUS": 39,
-  "TINDAK": 61,
-  "PANTAU": 226,
-  "TERCATAT": 1214
+  "TINDAK": 59,
+  "PANTAU": 222,
+  "TERCATAT": 1199
  },
- "kasus_aktif": 1541,
+ "kasus_aktif": 1521,
  "topik": {
   "anggota": {
    "nama": "Perilaku anggota",
@@ -22,27 +22,27 @@
   },
   "perempuan_anak": {
    "nama": "Kekerasan terhadap perempuan dan anak",
-   "kasus": 102
+   "kasus": 99
   },
   "narkoba": {
    "nama": "Narkoba",
-   "kasus": 426
+   "kasus": 419
   },
   "penipuan": {
    "nama": "Penipuan dan kejahatan daring",
-   "kasus": 150
+   "kasus": 147
   },
   "jalanan": {
    "nama": "Kejahatan jalanan",
-   "kasus": 270
+   "kasus": 266
   },
   "konflik": {
    "nama": "Konflik dan kerumunan",
-   "kasus": 63
+   "kasus": 61
   },
   "lalulintas": {
    "nama": "Lalu lintas",
-   "kasus": 76
+   "kasus": 78
   },
   "layanan": {
    "nama": "Layanan kepolisian",
@@ -50,10 +50,17 @@
   },
   "darurat": {
    "nama": "Bencana dan keadaan darurat",
-   "kasus": 392
+   "kasus": 389
   }
  },
  "provinsi": {
+  "13": {
+   "nama": "Sumatera Barat",
+   "polda": "Polda Sumatera Barat",
+   "DARURAT": 1,
+   "PANTAU": 4,
+   "TERCATAT": 30
+  },
   "72": {
    "nama": "Sulawesi Tengah",
    "polda": "Polda Sulawesi Tengah",
@@ -67,7 +74,7 @@
    "JALUR KHUSUS": 6,
    "TINDAK": 1,
    "PANTAU": 11,
-   "TERCATAT": 38
+   "TERCATAT": 39
   },
   "34": {
    "nama": "DI Yogyakarta",
@@ -82,16 +89,16 @@
    "polda": "Polda Riau",
    "JALUR KHUSUS": 2,
    "TINDAK": 2,
-   "PANTAU": 4,
-   "TERCATAT": 36
+   "PANTAU": 3,
+   "TERCATAT": 35
   },
   "35": {
    "nama": "Jawa Timur",
    "polda": "Polda Jawa Timur",
    "JALUR KHUSUS": 2,
-   "TINDAK": 18,
+   "TINDAK": 16,
    "PANTAU": 29,
-   "TERCATAT": 94
+   "TERCATAT": 91
   },
   "64": {
    "nama": "Kalimantan Timur",
@@ -99,7 +106,7 @@
    "JALUR KHUSUS": 1,
    "TINDAK": 2,
    "PANTAU": 11,
-   "TERCATAT": 17
+   "TERCATAT": 18
   },
   "81": {
    "nama": "Maluku",
@@ -115,7 +122,7 @@
    "JALUR KHUSUS": 2,
    "TINDAK": 1,
    "PANTAU": 7,
-   "TERCATAT": 15
+   "TERCATAT": 14
   },
   "52": {
    "nama": "Nusa Tenggara Barat",
@@ -166,15 +173,15 @@
    "nama": "Banten",
    "polda": "Polda Banten",
    "TINDAK": 3,
-   "PANTAU": 4,
+   "PANTAU": 3,
    "TERCATAT": 23
   },
   "33": {
    "nama": "Jawa Tengah",
    "polda": "Polda Jawa Tengah",
    "TINDAK": 6,
-   "PANTAU": 15,
-   "TERCATAT": 39
+   "PANTAU": 13,
+   "TERCATAT": 38
   },
   "65": {
    "nama": "Kalimantan Utara",
@@ -195,7 +202,7 @@
    "polda": "Polda Jawa Barat",
    "TINDAK": 6,
    "PANTAU": 16,
-   "TERCATAT": 46
+   "TERCATAT": 44
   },
   "12": {
    "nama": "Sumatera Utara",
@@ -208,15 +215,14 @@
    "nama": "Papua Tengah",
    "polda": "Polda yang membawahi Papua Tengah",
    "TINDAK": 3,
-   "PANTAU": 1,
-   "TERCATAT": 1
+   "PANTAU": 1
   },
   "21": {
    "nama": "Kepulauan Riau",
    "polda": "Polda Kepulauan Riau",
    "TINDAK": 1,
    "PANTAU": 3,
-   "TERCATAT": 19
+   "TERCATAT": 18
   },
   "76": {
    "nama": "Sulawesi Barat",
@@ -229,21 +235,21 @@
    "nama": "Sulawesi Selatan",
    "polda": "Polda Sulawesi Selatan",
    "TINDAK": 2,
-   "PANTAU": 5,
-   "TERCATAT": 21
+   "PANTAU": 6,
+   "TERCATAT": 22
   },
   "94": {
    "nama": "Papua",
    "polda": "Polda Papua",
    "TINDAK": 1,
-   "PANTAU": 8,
+   "PANTAU": 7,
    "TERCATAT": 9
   },
   "31": {
    "nama": "DKI Jakarta",
    "polda": "Polda Metro Jaya",
    "PANTAU": 17,
-   "TERCATAT": 66
+   "TERCATAT": 64
   },
   "74": {
    "nama": "Sulawesi Tenggara",
@@ -267,13 +273,7 @@
    "nama": "Nusa Tenggara Timur",
    "polda": "Polda Nusa Tenggara Timur",
    "PANTAU": 2,
-   "TERCATAT": 5
-  },
-  "13": {
-   "nama": "Sumatera Barat",
-   "polda": "Polda Sumatera Barat",
-   "PANTAU": 4,
-   "TERCATAT": 33
+   "TERCATAT": 4
   },
   "91": {
    "nama": "Papua Barat",
@@ -285,7 +285,7 @@
    "nama": "Kepulauan Bangka Belitung",
    "polda": "Polda Kepulauan Bangka Belitung",
    "PANTAU": 2,
-   "TERCATAT": 8
+   "TERCATAT": 7
   },
   "71": {
    "nama": "Sulawesi Utara",
@@ -312,40 +312,40 @@
  },
  "langkah": {
   "dengar": {
-   "artikel": 906,
-   "sumber": 3
+   "artikel": 907,
+   "sumber": 2
   },
   "pilah": {
-   "relevan": 50,
-   "sudah_ada": 846,
+   "relevan": 23,
+   "sudah_ada": 874,
    "hoaks": 0,
    "tidak_relevan": 0,
-   "bukan_kejadian": 9,
-   "luar_negeri": 1,
-   "kasus_baru": 21,
-   "digabung": 29
+   "bukan_kejadian": 10,
+   "luar_negeri": 0,
+   "kasus_baru": 12,
+   "digabung": 11
   },
   "timbang": {
-   "DARURAT": 1,
+   "DARURAT": 2,
    "JALUR KHUSUS": 39,
-   "TINDAK": 61,
-   "PANTAU": 226,
-   "TERCATAT": 1214
+   "TINDAK": 59,
+   "PANTAU": 222,
+   "TERCATAT": 1199
   },
   "teruskan": {
    "polda": 35,
-   "kasus": 327
+   "kasus": 322
   },
   "kabarkan": {
-   "tanggapan_terlihat": 690,
-   "kasus": 1541,
-   "tanggapan_sejak_berita_pertama": 584,
+   "tanggapan_terlihat": 676,
+   "kasus": 1521,
+   "tanggapan_sejak_berita_pertama": 576,
    "median_jeda_jam": 14.7,
-   "n_jeda": 106,
-   "melewati_batas": 178
+   "n_jeda": 100,
+   "melewati_batas": 175
   },
   "arsipkan": {
-   "baris": 28133,
+   "baris": 28145,
    "dikoreksi": 77,
    "bulan": 4,
    "hari_riwayat": 28
@@ -372,36 +372,5 @@
  "lonjakan_nasional": [],
  "hari_riwayat": 28,
  "gempa_darurat": [],
- "hoaks_terbaru": [
-  {
-   "judul": "[SALAH] Pertemuan Tertutup Jokowi dan Listyo Sigit di Tahanan",
-   "url": "https://turnbackhoax.id/articles/37848-salah-pertemuan-tertutup-jokowi-dan-listyo-sigit-di-tahanan",
-   "terbit": null
-  },
-  {
-   "judul": "[SALAH] Kepala Suku Lani Siap Jaga Pendatang dari Aksi Perusuh",
-   "url": "https://turnbackhoax.id/articles/37847-salah-kepala-suku-lani-siap-jaga-pendatang-dari-aksi-perusuh",
-   "terbit": null
-  },
-  {
-   "judul": "[SALAH] Pelaku Pembunuhan Silva Divonis Mati pada Desember 2026",
-   "url": "https://turnbackhoax.id/articles/37846-salah-pelaku-pembunuhan-silva-divonis-mati-pada-desember-2026",
-   "terbit": null
-  },
-  {
-   "judul": "[SALAH] Presiden Prabowo Gelontorkan 16,7 Triliun untuk Pulihkan Hutan Tropis di Brasil pada 2026",
-   "url": "https://turnbackhoax.id/articles/37844-salah-presiden-prabowo-gelontorkan-16-7-triliun-untuk-pulihkan-hutan-tropis-di-brasil-pada-2026",
-   "terbit": null
-  },
-  {
-   "judul": "[SALAH] Pramono Anung Izinkan Penggunaan Knalpot Brong Saat Perayaan Malam Tahun Baru 2027",
-   "url": "https://turnbackhoax.id/articles/37843-salah-pramono-anung-izinkan-penggunaan-knalpot-brong-saat-perayaan-malam-tahun-baru-2027",
-   "terbit": null
-  },
-  {
-   "judul": "[SALAH] Jokowi Laporkan Mahfud MD ke Polisi pada Desember 2026",
-   "url": "https://turnbackhoax.id/articles/37842-salah-jokowi-laporkan-mahfud-md-ke-polisi-pada-desember-2026",
-   "terbit": null
-  }
- ]
+ "hoaks_terbaru": []
 }
