@@ -1,40 +1,40 @@
 {
- "diperbarui_utc": "2027-01-01T03:56:41Z",
+ "diperbarui_utc": "2027-01-01T04:48:57Z",
  "versi_aturan": "2026-10-31",
  "jalur_khusus_jenis": {
   "anggota": 30,
   "perkara": 9
  },
- "anggota_sudah_ditangani": 30,
+ "anggota_sudah_ditangani": 29,
  "jendela_jam": 72,
  "status": {
   "DARURAT": 1,
   "JALUR KHUSUS": 39,
   "TINDAK": 61,
-  "PANTAU": 229,
-  "TERCATAT": 1225
+  "PANTAU": 226,
+  "TERCATAT": 1214
  },
- "kasus_aktif": 1555,
+ "kasus_aktif": 1541,
  "topik": {
   "anggota": {
    "nama": "Perilaku anggota",
-   "kasus": 60
+   "kasus": 59
   },
   "perempuan_anak": {
    "nama": "Kekerasan terhadap perempuan dan anak",
-   "kasus": 103
+   "kasus": 102
   },
   "narkoba": {
    "nama": "Narkoba",
-   "kasus": 431
+   "kasus": 426
   },
   "penipuan": {
    "nama": "Penipuan dan kejahatan daring",
-   "kasus": 154
+   "kasus": 150
   },
   "jalanan": {
    "nama": "Kejahatan jalanan",
-   "kasus": 276
+   "kasus": 270
   },
   "konflik": {
    "nama": "Konflik dan kerumunan",
@@ -42,7 +42,7 @@
   },
   "lalulintas": {
    "nama": "Lalu lintas",
-   "kasus": 77
+   "kasus": 76
   },
   "layanan": {
    "nama": "Layanan kepolisian",
@@ -50,7 +50,7 @@
   },
   "darurat": {
    "nama": "Bencana dan keadaan darurat",
-   "kasus": 388
+   "kasus": 392
   }
  },
  "provinsi": {
@@ -58,15 +58,15 @@
    "nama": "Sulawesi Tengah",
    "polda": "Polda Sulawesi Tengah",
    "DARURAT": 1,
-   "PANTAU": 7,
-   "TERCATAT": 7
+   "PANTAU": 9,
+   "TERCATAT": 6
   },
   "16": {
    "nama": "Sumatera Selatan",
    "polda": "Polda Sumatera Selatan",
    "JALUR KHUSUS": 6,
    "TINDAK": 1,
-   "PANTAU": 13,
+   "PANTAU": 11,
    "TERCATAT": 38
   },
   "34": {
@@ -89,9 +89,9 @@
    "nama": "Jawa Timur",
    "polda": "Polda Jawa Timur",
    "JALUR KHUSUS": 2,
-   "TINDAK": 19,
-   "PANTAU": 30,
-   "TERCATAT": 95
+   "TINDAK": 18,
+   "PANTAU": 29,
+   "TERCATAT": 94
   },
   "64": {
    "nama": "Kalimantan Timur",
@@ -99,7 +99,7 @@
    "JALUR KHUSUS": 1,
    "TINDAK": 2,
    "PANTAU": 11,
-   "TERCATAT": 16
+   "TERCATAT": 17
   },
   "81": {
    "nama": "Maluku",
@@ -113,6 +113,7 @@
    "nama": "Bali",
    "polda": "Polda Bali",
    "JALUR KHUSUS": 2,
+   "TINDAK": 1,
    "PANTAU": 7,
    "TERCATAT": 15
   },
@@ -128,7 +129,7 @@
    "nama": "Papua Barat Daya",
    "polda": "Polda yang membawahi Papua Barat Daya",
    "JALUR KHUSUS": 1,
-   "PANTAU": 2
+   "PANTAU": 1
   },
   "11": {
    "nama": "Aceh",
@@ -136,14 +137,14 @@
    "JALUR KHUSUS": 1,
    "TINDAK": 2,
    "PANTAU": 9,
-   "TERCATAT": 33
+   "TERCATAT": 34
   },
   "18": {
    "nama": "Lampung",
    "polda": "Polda Lampung",
    "JALUR KHUSUS": 1,
    "TINDAK": 1,
-   "PANTAU": 5,
+   "PANTAU": 6,
    "TERCATAT": 20
   },
   "61": {
@@ -159,21 +160,21 @@
    "polda": "Polda Kalimantan Tengah",
    "JALUR KHUSUS": 1,
    "PANTAU": 4,
-   "TERCATAT": 12
+   "TERCATAT": 11
   },
   "36": {
    "nama": "Banten",
    "polda": "Polda Banten",
-   "TINDAK": 4,
+   "TINDAK": 3,
    "PANTAU": 4,
-   "TERCATAT": 22
+   "TERCATAT": 23
   },
   "33": {
    "nama": "Jawa Tengah",
    "polda": "Polda Jawa Tengah",
    "TINDAK": 6,
-   "PANTAU": 16,
-   "TERCATAT": 40
+   "PANTAU": 15,
+   "TERCATAT": 39
   },
   "65": {
    "nama": "Kalimantan Utara",
@@ -193,15 +194,15 @@
    "nama": "Jawa Barat",
    "polda": "Polda Jawa Barat",
    "TINDAK": 6,
-   "PANTAU": 18,
+   "PANTAU": 16,
    "TERCATAT": 46
   },
   "12": {
    "nama": "Sumatera Utara",
    "polda": "Polda Sumatera Utara",
-   "TINDAK": 3,
-   "PANTAU": 14,
-   "TERCATAT": 28
+   "TINDAK": 4,
+   "PANTAU": 15,
+   "TERCATAT": 27
   },
   "96": {
    "nama": "Papua Tengah",
@@ -215,7 +216,7 @@
    "polda": "Polda Kepulauan Riau",
    "TINDAK": 1,
    "PANTAU": 3,
-   "TERCATAT": 20
+   "TERCATAT": 19
   },
   "76": {
    "nama": "Sulawesi Barat",
@@ -241,7 +242,7 @@
   "31": {
    "nama": "DKI Jakarta",
    "polda": "Polda Metro Jaya",
-   "PANTAU": 18,
+   "PANTAU": 17,
    "TERCATAT": 66
   },
   "74": {
@@ -271,7 +272,7 @@
   "13": {
    "nama": "Sumatera Barat",
    "polda": "Polda Sumatera Barat",
-   "PANTAU": 3,
+   "PANTAU": 4,
    "TERCATAT": 33
   },
   "91": {
@@ -284,7 +285,7 @@
    "nama": "Kepulauan Bangka Belitung",
    "polda": "Polda Kepulauan Bangka Belitung",
    "PANTAU": 2,
-   "TERCATAT": 9
+   "TERCATAT": 8
   },
   "71": {
    "nama": "Sulawesi Utara",
@@ -311,40 +312,40 @@
  },
  "langkah": {
   "dengar": {
-   "artikel": 907,
+   "artikel": 906,
    "sumber": 3
   },
   "pilah": {
-   "relevan": 26,
-   "sudah_ada": 856,
+   "relevan": 50,
+   "sudah_ada": 846,
    "hoaks": 0,
-   "tidak_relevan": 4,
-   "bukan_kejadian": 19,
-   "luar_negeri": 2,
-   "kasus_baru": 12,
-   "digabung": 14
+   "tidak_relevan": 0,
+   "bukan_kejadian": 9,
+   "luar_negeri": 1,
+   "kasus_baru": 21,
+   "digabung": 29
   },
   "timbang": {
    "DARURAT": 1,
    "JALUR KHUSUS": 39,
    "TINDAK": 61,
-   "PANTAU": 229,
-   "TERCATAT": 1225
+   "PANTAU": 226,
+   "TERCATAT": 1214
   },
   "teruskan": {
    "polda": 35,
-   "kasus": 330
+   "kasus": 327
   },
   "kabarkan": {
-   "tanggapan_terlihat": 702,
-   "kasus": 1555,
-   "tanggapan_sejak_berita_pertama": 595,
-   "median_jeda_jam": 14.8,
-   "n_jeda": 107,
-   "melewati_batas": 186
+   "tanggapan_terlihat": 690,
+   "kasus": 1541,
+   "tanggapan_sejak_berita_pertama": 584,
+   "median_jeda_jam": 14.7,
+   "n_jeda": 106,
+   "melewati_batas": 178
   },
   "arsipkan": {
-   "baris": 28112,
+   "baris": 28133,
    "dikoreksi": 77,
    "bulan": 4,
    "hari_riwayat": 28
@@ -364,21 +365,43 @@
    "prov": "Sulawesi Tengah",
    "topik": "darurat",
    "nama": "Bencana dan keadaan darurat",
-   "hari_ini": 6,
+   "hari_ini": 8,
    "rata": 0.57
   }
  ],
- "lonjakan_nasional": [
-  {
-   "topik": "narkoba",
-   "nama": "Narkoba",
-   "kemarin": 58,
-   "rata28": 7.4,
-   "rasio": 7.85,
-   "lonjakan": true
-  }
- ],
+ "lonjakan_nasional": [],
  "hari_riwayat": 28,
  "gempa_darurat": [],
- "hoaks_terbaru": []
+ "hoaks_terbaru": [
+  {
+   "judul": "[SALAH] Pertemuan Tertutup Jokowi dan Listyo Sigit di Tahanan",
+   "url": "https://turnbackhoax.id/articles/37848-salah-pertemuan-tertutup-jokowi-dan-listyo-sigit-di-tahanan",
+   "terbit": null
+  },
+  {
+   "judul": "[SALAH] Kepala Suku Lani Siap Jaga Pendatang dari Aksi Perusuh",
+   "url": "https://turnbackhoax.id/articles/37847-salah-kepala-suku-lani-siap-jaga-pendatang-dari-aksi-perusuh",
+   "terbit": null
+  },
+  {
+   "judul": "[SALAH] Pelaku Pembunuhan Silva Divonis Mati pada Desember 2026",
+   "url": "https://turnbackhoax.id/articles/37846-salah-pelaku-pembunuhan-silva-divonis-mati-pada-desember-2026",
+   "terbit": null
+  },
+  {
+   "judul": "[SALAH] Presiden Prabowo Gelontorkan 16,7 Triliun untuk Pulihkan Hutan Tropis di Brasil pada 2026",
+   "url": "https://turnbackhoax.id/articles/37844-salah-presiden-prabowo-gelontorkan-16-7-triliun-untuk-pulihkan-hutan-tropis-di-brasil-pada-2026",
+   "terbit": null
+  },
+  {
+   "judul": "[SALAH] Pramono Anung Izinkan Penggunaan Knalpot Brong Saat Perayaan Malam Tahun Baru 2027",
+   "url": "https://turnbackhoax.id/articles/37843-salah-pramono-anung-izinkan-penggunaan-knalpot-brong-saat-perayaan-malam-tahun-baru-2027",
+   "terbit": null
+  },
+  {
+   "judul": "[SALAH] Jokowi Laporkan Mahfud MD ke Polisi pada Desember 2026",
+   "url": "https://turnbackhoax.id/articles/37842-salah-jokowi-laporkan-mahfud-md-ke-polisi-pada-desember-2026",
+   "terbit": null
+  }
+ ]
 }
