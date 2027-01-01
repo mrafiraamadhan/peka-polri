@@ -1,9 +1,9 @@
 {
- "diperbarui_utc": "2027-01-01T19:15:17Z",
+ "diperbarui_utc": "2027-01-01T20:06:44Z",
  "jendela_hari": 30,
  "hari_riwayat": 28,
  "arsip_sejak_utc": "2026-10-27T13:00:00Z",
- "kasus_tanpa_polda": 5394,
+ "kasus_tanpa_polda": 5392,
  "polda": [
   {
    "polda": "Polda Jawa Timur",
@@ -68,7 +68,7 @@
    "provinsi": [
     "31"
    ],
-   "kasus": 743,
+   "kasus": 744,
    "perlu": 263,
    "perlu_tanggap": 64,
    "persen_tanggap": 24.3,
@@ -80,7 +80,7 @@
    "topik_teratas": [
     [
      "darurat",
-     254
+     255
     ],
     [
      "jalanan",
@@ -126,7 +126,7 @@
    "provinsi": [
     "33"
    ],
-   "kasus": 491,
+   "kasus": 492,
    "perlu": 202,
    "perlu_tanggap": 36,
    "persen_tanggap": 17.8,
@@ -138,7 +138,7 @@
    "topik_teratas": [
     [
      "darurat",
-     140
+     141
     ],
     [
      "jalanan",
@@ -480,7 +480,7 @@
    "persen_tanggap": 18.6,
    "tanggap": 82,
    "jalur_khusus": 7,
-   "melewati_batas": 32,
+   "melewati_batas": 33,
    "median_jeda_jam": 22.3,
    "n_jeda": 11,
    "topik_teratas": [
@@ -880,10 +880,10 @@
    "provinsi": [
     "81"
    ],
-   "kasus": 43,
-   "perlu": 20,
+   "kasus": 44,
+   "perlu": 21,
    "perlu_tanggap": 1,
-   "persen_tanggap": 5.0,
+   "persen_tanggap": 4.8,
    "tanggap": 21,
    "jalur_khusus": 5,
    "melewati_batas": 18,
@@ -896,7 +896,7 @@
     ],
     [
      "konflik",
-     8
+     9
     ],
     [
      "anggota",
@@ -1816,6 +1816,28 @@
    "penanggung_jawab": "Kasat Binmas Polres Serdang Bedagai bersama pemerintah daerah"
   },
   {
+   "kode_kab": "3172",
+   "kabkota": "Kota Jakarta Timur",
+   "kode_prov": "31",
+   "provinsi": "DKI Jakarta",
+   "polda": "Polda Metro Jaya",
+   "polres": "Polres Metro Jakarta Timur",
+   "topik": "darurat",
+   "nama": "Bencana dan keadaan darurat",
+   "kejadian": 6,
+   "kasus": 14,
+   "tanggal": [
+    "2026-12-07",
+    "2026-12-11",
+    "2026-12-16",
+    "2026-12-20",
+    "2026-12-24",
+    "2027-01-02"
+   ],
+   "kejadian_ditanggapi": 2,
+   "penanggung_jawab": "Kasat Binmas Polres Metro Jakarta Timur bersama pemerintah daerah"
+  },
+  {
    "kode_kab": "1671",
    "kabkota": "Kota Palembang",
    "kode_prov": "16",
@@ -1970,6 +1992,28 @@
    "penanggung_jawab": "Kasat Binmas Polres Pekalongan Kota bersama pemerintah daerah"
   },
   {
+   "kode_kab": "3375",
+   "kabkota": "Kota Pekalongan",
+   "kode_prov": "33",
+   "provinsi": "Jawa Tengah",
+   "polda": "Polda Jawa Tengah",
+   "polres": "Polres Pekalongan Kota",
+   "topik": "darurat",
+   "nama": "Bencana dan keadaan darurat",
+   "kejadian": 6,
+   "kasus": 12,
+   "tanggal": [
+    "2026-12-04",
+    "2026-12-08",
+    "2026-12-15",
+    "2026-12-19",
+    "2026-12-24",
+    "2026-12-29"
+   ],
+   "kejadian_ditanggapi": 3,
+   "penanggung_jawab": "Kasat Binmas Polres Pekalongan Kota bersama pemerintah daerah"
+  },
+  {
    "kode_kab": "3174",
    "kabkota": "Kota Jakarta Barat",
    "kode_prov": "31",
@@ -2012,28 +2056,6 @@
    ],
    "kejadian_ditanggapi": 6,
    "penanggung_jawab": "Kasat Binmas Polres Metro bersama pemerintah daerah"
-  },
-  {
-   "kode_kab": "3375",
-   "kabkota": "Kota Pekalongan",
-   "kode_prov": "33",
-   "provinsi": "Jawa Tengah",
-   "polda": "Polda Jawa Tengah",
-   "polres": "Polres Pekalongan Kota",
-   "topik": "darurat",
-   "nama": "Bencana dan keadaan darurat",
-   "kejadian": 6,
-   "kasus": 11,
-   "tanggal": [
-    "2026-12-04",
-    "2026-12-08",
-    "2026-12-15",
-    "2026-12-19",
-    "2026-12-24",
-    "2026-12-29"
-   ],
-   "kejadian_ditanggapi": 3,
-   "penanggung_jawab": "Kasat Binmas Polres Pekalongan Kota bersama pemerintah daerah"
   },
   {
    "kode_kab": "1219",
@@ -2426,27 +2448,6 @@
    ],
    "kejadian_ditanggapi": 3,
    "penanggung_jawab": "Kasat Binmas Polresta Padang bersama pemerintah daerah"
-  },
-  {
-   "kode_kab": "3515",
-   "kabkota": "Kabupaten Sidoarjo",
-   "kode_prov": "35",
-   "provinsi": "Jawa Timur",
-   "polda": "Polda Jawa Timur",
-   "polres": "Polresta Sidoarjo",
-   "topik": "narkoba",
-   "nama": "Narkoba",
-   "kejadian": 5,
-   "kasus": 15,
-   "tanggal": [
-    "2026-12-08",
-    "2026-12-15",
-    "2026-12-19",
-    "2026-12-27",
-    "2026-12-31"
-   ],
-   "kejadian_ditanggapi": 5,
-   "penanggung_jawab": "Kasat Binmas Polresta Sidoarjo bersama pemerintah daerah"
   }
  ],
  "aturan_rawan": {
