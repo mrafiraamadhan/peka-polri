@@ -1,5 +1,5 @@
 {
- "diperbarui_utc": "2027-01-01T09:55:47Z",
+ "diperbarui_utc": "2027-01-01T10:47:31Z",
  "bulan": [
   {
    "bulan": "2026-10",
@@ -135,10 +135,10 @@
   },
   {
    "bulan": "2026-12",
-   "kasus": 14006,
+   "kasus": 14005,
    "topik": {
     "jalanan": 2830,
-    "perempuan_anak": 977,
+    "perempuan_anak": 976,
     "darurat": 3421,
     "penipuan": 1304,
     "narkoba": 2937,
@@ -148,7 +148,7 @@
     "layanan": 32
    },
    "status": {
-    "TERCATAT": 10905,
+    "TERCATAT": 10904,
     "PANTAU": 2029,
     "TINDAK": 636,
     "JALUR KHUSUS": 426,
@@ -161,7 +161,7 @@
     ],
     [
      "Jawa Barat",
-     770
+     769
     ],
     [
      "DKI Jakarta",
@@ -196,28 +196,28 @@
      309
     ]
    ],
-   "tanggapan_terlihat": 5645,
+   "tanggapan_terlihat": 5644,
    "median_jeda_jam": 14.5,
    "n_jeda": 778
   },
   {
    "bulan": "2027-01",
-   "kasus": 182,
+   "kasus": 199,
    "topik": {
-    "darurat": 77,
-    "penipuan": 13,
-    "jalanan": 18,
-    "narkoba": 40,
+    "perempuan_anak": 8,
+    "darurat": 82,
+    "penipuan": 15,
+    "jalanan": 19,
+    "narkoba": 46,
     "lalulintas": 12,
-    "anggota": 3,
-    "perempuan_anak": 7,
+    "anggota": 5,
     "konflik": 12
    },
    "status": {
-    "TERCATAT": 139,
+    "TERCATAT": 153,
     "PANTAU": 32,
-    "JALUR KHUSUS": 2,
-    "DARURAT": 3,
+    "JALUR KHUSUS": 4,
+    "DARURAT": 4,
     "TINDAK": 6
    },
    "provinsi_teratas": [
@@ -227,11 +227,15 @@
     ],
     [
      "Sulawesi Tengah",
-     9
+     11
     ],
     [
      "Kalimantan Timur",
      7
+    ],
+    [
+     "Jawa Barat",
+     6
     ],
     [
      "Lampung",
@@ -242,29 +246,25 @@
      5
     ],
     [
-     "Jawa Barat",
+     "Nusa Tenggara Barat",
+     5
+    ],
+    [
+     "Kalimantan Barat",
+     5
+    ],
+    [
+     "Riau",
      5
     ],
     [
      "Aceh",
      4
-    ],
-    [
-     "Sumatera Barat",
-     4
-    ],
-    [
-     "Nusa Tenggara Barat",
-     4
-    ],
-    [
-     "DKI Jakarta",
-     4
     ]
    ],
-   "tanggapan_terlihat": 47,
-   "median_jeda_jam": 2.8,
-   "n_jeda": 2
+   "tanggapan_terlihat": 56,
+   "median_jeda_jam": 2.7,
+   "n_jeda": 3
   }
  ]
 }
