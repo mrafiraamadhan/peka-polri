@@ -1,5 +1,5 @@
 {
- "diperbarui_utc": "2027-01-01T17:31:49Z",
+ "diperbarui_utc": "2027-01-01T18:23:17Z",
  "versi_aturan": "2026-10-31",
  "jalur_khusus_jenis": {
   "perkara": 8,
@@ -8,13 +8,13 @@
  "anggota_sudah_ditangani": 31,
  "jendela_jam": 72,
  "status": {
-  "DARURAT": 4,
+  "DARURAT": 2,
   "JALUR KHUSUS": 42,
   "TINDAK": 50,
   "PANTAU": 216,
-  "TERCATAT": 1136
+  "TERCATAT": 1143
  },
- "kasus_aktif": 1448,
+ "kasus_aktif": 1453,
  "topik": {
   "anggota": {
    "nama": "Perilaku anggota",
@@ -22,11 +22,11 @@
   },
   "perempuan_anak": {
    "nama": "Kekerasan terhadap perempuan dan anak",
-   "kasus": 91
+   "kasus": 92
   },
   "narkoba": {
    "nama": "Narkoba",
-   "kasus": 387
+   "kasus": 390
   },
   "penipuan": {
    "nama": "Penipuan dan kejahatan daring",
@@ -34,11 +34,11 @@
   },
   "jalanan": {
    "nama": "Kejahatan jalanan",
-   "kasus": 242
+   "kasus": 243
   },
   "konflik": {
    "nama": "Konflik dan kerumunan",
-   "kasus": 62
+   "kasus": 61
   },
   "lalulintas": {
    "nama": "Lalu lintas",
@@ -50,25 +50,16 @@
   },
   "darurat": {
    "nama": "Bencana dan keadaan darurat",
-   "kasus": 398
+   "kasus": 399
   }
  },
  "provinsi": {
   "72": {
    "nama": "Sulawesi Tengah",
    "polda": "Polda Sulawesi Tengah",
-   "DARURAT": 3,
-   "PANTAU": 16,
+   "DARURAT": 2,
+   "PANTAU": 17,
    "TERCATAT": 9
-  },
-  "32": {
-   "nama": "Jawa Barat",
-   "polda": "Polda Jawa Barat",
-   "DARURAT": 1,
-   "JALUR KHUSUS": 1,
-   "TINDAK": 6,
-   "PANTAU": 16,
-   "TERCATAT": 44
   },
   "34": {
    "nama": "DI Yogyakarta",
@@ -91,7 +82,7 @@
    "JALUR KHUSUS": 2,
    "TINDAK": 2,
    "PANTAU": 5,
-   "TERCATAT": 41
+   "TERCATAT": 40
   },
   "16": {
    "nama": "Sumatera Selatan",
@@ -176,6 +167,14 @@
    "PANTAU": 3,
    "TERCATAT": 17
   },
+  "32": {
+   "nama": "Jawa Barat",
+   "polda": "Polda Jawa Barat",
+   "JALUR KHUSUS": 1,
+   "TINDAK": 6,
+   "PANTAU": 16,
+   "TERCATAT": 45
+  },
   "75": {
    "nama": "Gorontalo",
    "polda": "Polda Gorontalo",
@@ -200,7 +199,7 @@
    "nama": "Jawa Tengah",
    "polda": "Polda Jawa Tengah",
    "TINDAK": 6,
-   "PANTAU": 11,
+   "PANTAU": 10,
    "TERCATAT": 41
   },
   "65": {
@@ -214,7 +213,7 @@
    "nama": "Sumatera Utara",
    "polda": "Polda Sumatera Utara",
    "TINDAK": 4,
-   "PANTAU": 14,
+   "PANTAU": 15,
    "TERCATAT": 20
   },
   "63": {
@@ -242,7 +241,7 @@
    "nama": "Sulawesi Selatan",
    "polda": "Polda Sulawesi Selatan",
    "TINDAK": 1,
-   "PANTAU": 8,
+   "PANTAU": 7,
    "TERCATAT": 19
   },
   "31": {
@@ -314,39 +313,39 @@
  "langkah": {
   "dengar": {
    "artikel": 909,
-   "sumber": 3
+   "sumber": 4
   },
   "pilah": {
-   "relevan": 18,
-   "sudah_ada": 883,
+   "relevan": 15,
+   "sudah_ada": 890,
    "hoaks": 0,
    "tidak_relevan": 1,
-   "bukan_kejadian": 7,
-   "luar_negeri": 0,
-   "kasus_baru": 7,
-   "digabung": 11
+   "bukan_kejadian": 2,
+   "luar_negeri": 1,
+   "kasus_baru": 9,
+   "digabung": 6
   },
   "timbang": {
-   "DARURAT": 4,
+   "DARURAT": 2,
    "JALUR KHUSUS": 42,
    "TINDAK": 50,
    "PANTAU": 216,
-   "TERCATAT": 1136
+   "TERCATAT": 1143
   },
   "teruskan": {
    "polda": 36,
-   "kasus": 312
+   "kasus": 310
   },
   "kabarkan": {
-   "tanggapan_terlihat": 629,
-   "kasus": 1448,
-   "tanggapan_sejak_berita_pertama": 534,
+   "tanggapan_terlihat": 631,
+   "kasus": 1453,
+   "tanggapan_sejak_berita_pertama": 536,
    "median_jeda_jam": 14.9,
    "n_jeda": 95,
-   "melewati_batas": 177
+   "melewati_batas": 174
   },
   "arsipkan": {
-   "baris": 28375,
+   "baris": 28384,
    "dikoreksi": 77,
    "bulan": 4,
    "hari_riwayat": 28
@@ -370,7 +369,24 @@
    "rata": 2.64
   }
  ],
- "lonjakan_nasional": [],
+ "lonjakan_nasional": [
+  {
+   "topik": "darurat",
+   "nama": "Bencana dan keadaan darurat",
+   "kemarin": 126,
+   "rata28": 4.4,
+   "rasio": 28.92,
+   "lonjakan": true
+  },
+  {
+   "topik": "layanan",
+   "nama": "Layanan kepolisian",
+   "kemarin": 13,
+   "rata28": 4.2,
+   "rasio": 3.06,
+   "lonjakan": true
+  }
+ ],
  "hari_riwayat": 28,
  "gempa_darurat": [],
  "hoaks_terbaru": [
