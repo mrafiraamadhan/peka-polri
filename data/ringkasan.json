@@ -1,5 +1,5 @@
 {
- "diperbarui_utc": "2027-01-01T20:06:44Z",
+ "diperbarui_utc": "2027-01-01T20:58:53Z",
  "versi_aturan": "2026-10-31",
  "jalur_khusus_jenis": {
   "perkara": 8,
@@ -11,10 +11,10 @@
   "DARURAT": 2,
   "JALUR KHUSUS": 43,
   "TINDAK": 50,
-  "PANTAU": 217,
-  "TERCATAT": 1143
+  "PANTAU": 219,
+  "TERCATAT": 1142
  },
- "kasus_aktif": 1455,
+ "kasus_aktif": 1456,
  "topik": {
   "anggota": {
    "nama": "Perilaku anggota",
@@ -26,19 +26,19 @@
   },
   "narkoba": {
    "nama": "Narkoba",
-   "kasus": 391
+   "kasus": 394
   },
   "penipuan": {
    "nama": "Penipuan dan kejahatan daring",
-   "kasus": 127
+   "kasus": 128
   },
   "jalanan": {
    "nama": "Kejahatan jalanan",
-   "kasus": 245
+   "kasus": 244
   },
   "konflik": {
    "nama": "Konflik dan kerumunan",
-   "kasus": 62
+   "kasus": 60
   },
   "lalulintas": {
    "nama": "Lalu lintas",
@@ -135,7 +135,7 @@
    "JALUR KHUSUS": 1,
    "TINDAK": 4,
    "PANTAU": 15,
-   "TERCATAT": 20
+   "TERCATAT": 21
   },
   "11": {
    "nama": "Aceh",
@@ -150,7 +150,7 @@
    "polda": "Polda Lampung",
    "JALUR KHUSUS": 1,
    "TINDAK": 1,
-   "PANTAU": 7,
+   "PANTAU": 8,
    "TERCATAT": 22
   },
   "61": {
@@ -249,7 +249,7 @@
    "nama": "DKI Jakarta",
    "polda": "Polda Metro Jaya",
    "PANTAU": 15,
-   "TERCATAT": 48
+   "TERCATAT": 47
   },
   "53": {
    "nama": "Nusa Tenggara Timur",
@@ -272,7 +272,7 @@
   "74": {
    "nama": "Sulawesi Tenggara",
    "polda": "Polda Sulawesi Tenggara",
-   "PANTAU": 5,
+   "PANTAU": 6,
    "TERCATAT": 3
   },
   "13": {
@@ -317,36 +317,36 @@
    "sumber": 3
   },
   "pilah": {
-   "relevan": 10,
-   "sudah_ada": 897,
+   "relevan": 7,
+   "sudah_ada": 899,
    "hoaks": 0,
    "tidak_relevan": 0,
    "bukan_kejadian": 1,
-   "luar_negeri": 0,
-   "kasus_baru": 3,
-   "digabung": 7
+   "luar_negeri": 1,
+   "kasus_baru": 5,
+   "digabung": 2
   },
   "timbang": {
    "DARURAT": 2,
    "JALUR KHUSUS": 43,
    "TINDAK": 50,
-   "PANTAU": 217,
-   "TERCATAT": 1143
+   "PANTAU": 219,
+   "TERCATAT": 1142
   },
   "teruskan": {
    "polda": 36,
-   "kasus": 312
+   "kasus": 314
   },
   "kabarkan": {
    "tanggapan_terlihat": 631,
-   "kasus": 1455,
+   "kasus": 1456,
    "tanggapan_sejak_berita_pertama": 538,
    "median_jeda_jam": 14.9,
    "n_jeda": 93,
-   "melewati_batas": 175
+   "melewati_batas": 176
   },
   "arsipkan": {
-   "baris": 28394,
+   "baris": 28399,
    "dikoreksi": 77,
    "bulan": 4,
    "hari_riwayat": 28
@@ -362,6 +362,14 @@
    "rata": 1.14
   },
   {
+   "kode_prov": "18",
+   "prov": "Lampung",
+   "topik": "jalanan",
+   "nama": "Kejahatan jalanan",
+   "hari_ini": 6,
+   "rata": 2.96
+  },
+  {
    "kode_prov": "14",
    "prov": "Riau",
    "topik": "narkoba",
@@ -370,17 +378,39 @@
    "rata": 2.64
   }
  ],
- "lonjakan_nasional": [
-  {
-   "topik": "anggota",
-   "nama": "Perilaku anggota",
-   "kemarin": 25,
-   "rata28": 1.3,
-   "rasio": 19.44,
-   "lonjakan": true
-  }
- ],
+ "lonjakan_nasional": [],
  "hari_riwayat": 28,
  "gempa_darurat": [],
- "hoaks_terbaru": []
+ "hoaks_terbaru": [
+  {
+   "judul": "[SALAH] Pertemuan Tertutup Jokowi dan Listyo Sigit di Tahanan",
+   "url": "https://turnbackhoax.id/articles/37848-salah-pertemuan-tertutup-jokowi-dan-listyo-sigit-di-tahanan",
+   "terbit": null
+  },
+  {
+   "judul": "[SALAH] Kepala Suku Lani Siap Jaga Pendatang dari Aksi Perusuh",
+   "url": "https://turnbackhoax.id/articles/37847-salah-kepala-suku-lani-siap-jaga-pendatang-dari-aksi-perusuh",
+   "terbit": null
+  },
+  {
+   "judul": "[SALAH] Pelaku Pembunuhan Silva Divonis Mati pada Desember 2026",
+   "url": "https://turnbackhoax.id/articles/37846-salah-pelaku-pembunuhan-silva-divonis-mati-pada-desember-2026",
+   "terbit": null
+  },
+  {
+   "judul": "[SALAH] Presiden Prabowo Gelontorkan 16,7 Triliun untuk Pulihkan Hutan Tropis di Brasil pada 2026",
+   "url": "https://turnbackhoax.id/articles/37844-salah-presiden-prabowo-gelontorkan-16-7-triliun-untuk-pulihkan-hutan-tropis-di-brasil-pada-2026",
+   "terbit": null
+  },
+  {
+   "judul": "[SALAH] Pramono Anung Izinkan Penggunaan Knalpot Brong Saat Perayaan Malam Tahun Baru 2027",
+   "url": "https://turnbackhoax.id/articles/37843-salah-pramono-anung-izinkan-penggunaan-knalpot-brong-saat-perayaan-malam-tahun-baru-2027",
+   "terbit": null
+  },
+  {
+   "judul": "[SALAH] Jokowi Laporkan Mahfud MD ke Polisi pada Desember 2026",
+   "url": "https://turnbackhoax.id/articles/37842-salah-jokowi-laporkan-mahfud-md-ke-polisi-pada-desember-2026",
+   "terbit": null
+  }
+ ]
 }
