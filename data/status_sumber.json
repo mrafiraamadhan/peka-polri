@@ -1,40 +1,40 @@
 {
- "diperbarui_utc": "2027-01-01T12:31:27Z",
+ "diperbarui_utc": "2027-01-01T13:23:35Z",
  "sumber": {
   "Berita daring (Google News RSS)": {
-   "dicek_utc": "2027-01-01T12:32:13Z",
+   "dicek_utc": "2027-01-01T13:24:06Z",
    "ok": true,
    "n": 910,
    "pesan": "10 dari 10 kueri berhasil",
    "berkas": "kasus_terkini.json"
   },
   "Daftar hoaks TurnBackHoax (MAFINDO)": {
-   "dicek_utc": "2027-01-01T12:32:15Z",
+   "dicek_utc": "2027-01-01T13:24:25Z",
    "ok": true,
    "n": 10,
    "pesan": "10 klaim terbaru",
    "berkas": "ringkasan.json"
   },
   "Gempa BMKG": {
-   "dicek_utc": "2027-01-01T12:32:16Z",
+   "dicek_utc": "2027-01-01T13:24:25Z",
    "ok": true,
    "n": 3,
    "pesan": "3 dari 3 berkas",
    "berkas": "bmkg.json"
   },
   "Volume berita GDELT (90 hari)": {
-   "dicek_utc": "2027-01-01T12:33:09Z",
-   "ok": true,
+   "dicek_utc": "2027-01-01T13:24:45Z",
+   "ok": false,
    "n": 9,
-   "pesan": "1 dari 7 topik diperbarui; topik lain memakai deret terakhir (GDELT membatasi permintaan (429))",
+   "pesan": "0 dari 6 topik diperbarui; topik lain memakai deret terakhir (GDELT membatasi permintaan (429))",
    "berkas": "gdelt_tren.json"
   }
  },
  "log": [
-  "12:31:27 PEKA mulai 2027-01-01T12:31:27Z ",
-  "12:32:13 dengar berita: 910 artikel dari 10 kueri (Google ok 10, Bing 0)",
-  "12:33:09 dengar GDELT: 1/7 topik diperbarui | berhenti: GDELT membatasi permintaan (429)",
-  "12:33:09 pilah: {'masuk': 910, 'sudah_ada': 839, 'tidak_relevan': 4, 'bukan_kejadian': 12, 'gabung': 34, 'kasus_baru': 21, 'relevan': 55}",
-  "12:33:10 papan Polda: 38 Polda berkasus | titik rawan: 551"
+  "13:23:35 PEKA mulai 2027-01-01T13:23:35Z ",
+  "13:24:06 dengar berita: 910 artikel dari 10 kueri (Google ok 10, Bing 0)",
+  "13:24:45 dengar GDELT: 0/6 topik diperbarui | berhenti: GDELT membatasi permintaan (429)",
+  "13:24:45 pilah: {'masuk': 910, 'sudah_ada': 852, 'tidak_relevan': 2, 'bukan_kejadian': 13, 'gabung': 26, 'kasus_baru': 17, 'relevan': 43}",
+  "13:24:46 papan Polda: 38 Polda berkasus | titik rawan: 551"
  ]
 }
