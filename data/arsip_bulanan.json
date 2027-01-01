@@ -1,5 +1,5 @@
 {
- "diperbarui_utc": "2027-01-01T00:29:40Z",
+ "diperbarui_utc": "2027-01-01T01:21:31Z",
  "bulan": [
   {
    "bulan": "2026-10",
@@ -148,8 +148,8 @@
     "layanan": 32
    },
    "status": {
-    "TERCATAT": 10878,
-    "PANTAU": 2025,
+    "TERCATAT": 10873,
+    "PANTAU": 2030,
     "TINDAK": 633,
     "JALUR KHUSUS": 427,
     "DARURAT": 36
@@ -202,25 +202,30 @@
   },
   {
    "bulan": "2027-01",
-   "kasus": 25,
+   "kasus": 32,
    "topik": {
-    "darurat": 13,
-    "penipuan": 2,
-    "jalanan": 1,
-    "narkoba": 7,
+    "darurat": 15,
+    "penipuan": 3,
+    "jalanan": 2,
+    "narkoba": 9,
     "lalulintas": 1,
-    "anggota": 1
+    "anggota": 1,
+    "perempuan_anak": 1
    },
    "status": {
-    "TERCATAT": 20,
-    "PANTAU": 3,
+    "TERCATAT": 25,
+    "PANTAU": 4,
     "JALUR KHUSUS": 1,
-    "DARURAT": 1
+    "DARURAT": 2
    },
    "provinsi_teratas": [
     [
      "Jawa Timur",
-     3
+     4
+    ],
+    [
+     "Lampung",
+     2
     ],
     [
      "Kalimantan Selatan",
@@ -237,9 +242,17 @@
     [
      "Kalimantan Timur",
      1
+    ],
+    [
+     "Sulawesi Tengah",
+     1
+    ],
+    [
+     "Aceh",
+     1
     ]
    ],
-   "tanggapan_terlihat": 2,
+   "tanggapan_terlihat": 6,
    "median_jeda_jam": null,
    "n_jeda": 0
   }
