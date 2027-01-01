@@ -1,9 +1,9 @@
 {
- "diperbarui_utc": "2027-01-01T16:40:29Z",
+ "diperbarui_utc": "2027-01-01T17:31:49Z",
  "jendela_hari": 30,
  "hari_riwayat": 28,
  "arsip_sejak_utc": "2026-10-27T13:00:00Z",
- "kasus_tanpa_polda": 5381,
+ "kasus_tanpa_polda": 5385,
  "polda": [
   {
    "polda": "Polda Jawa Timur",
@@ -16,7 +16,7 @@
    "persen_tanggap": 18.1,
    "tanggap": 438,
    "jalur_khusus": 33,
-   "melewati_batas": 286,
+   "melewati_batas": 287,
    "median_jeda_jam": 18.0,
    "n_jeda": 80,
    "topik_teratas": [
@@ -325,17 +325,46 @@
    ]
   },
   {
+   "polda": "Polda Banten",
+   "provinsi": [
+    "36"
+   ],
+   "kasus": 229,
+   "perlu": 78,
+   "perlu_tanggap": 11,
+   "persen_tanggap": 14.1,
+   "tanggap": 106,
+   "jalur_khusus": 4,
+   "melewati_batas": 57,
+   "median_jeda_jam": 6.7,
+   "n_jeda": 11,
+   "topik_teratas": [
+    [
+     "darurat",
+     64
+    ],
+    [
+     "jalanan",
+     52
+    ],
+    [
+     "narkoba",
+     34
+    ]
+   ]
+  },
+  {
    "polda": "Polda Aceh",
    "provinsi": [
     "11"
    ],
-   "kasus": 304,
-   "perlu": 78,
+   "kasus": 303,
+   "perlu": 77,
    "perlu_tanggap": 7,
-   "persen_tanggap": 9.0,
+   "persen_tanggap": 9.1,
    "tanggap": 112,
    "jalur_khusus": 9,
-   "melewati_batas": 58,
+   "melewati_batas": 57,
    "median_jeda_jam": 6.9,
    "n_jeda": 7,
    "topik_teratas": [
@@ -349,36 +378,7 @@
     ],
     [
      "perempuan_anak",
-     31
-    ]
-   ]
-  },
-  {
-   "polda": "Polda Banten",
-   "provinsi": [
-    "36"
-   ],
-   "kasus": 230,
-   "perlu": 78,
-   "perlu_tanggap": 11,
-   "persen_tanggap": 14.1,
-   "tanggap": 106,
-   "jalur_khusus": 4,
-   "melewati_batas": 57,
-   "median_jeda_jam": 6.7,
-   "n_jeda": 11,
-   "topik_teratas": [
-    [
-     "darurat",
-     65
-    ],
-    [
-     "jalanan",
-     52
-    ],
-    [
-     "narkoba",
-     34
+     30
     ]
    ]
   },
@@ -480,7 +480,7 @@
    "persen_tanggap": 18.6,
    "tanggap": 82,
    "jalur_khusus": 7,
-   "melewati_batas": 34,
+   "melewati_batas": 33,
    "median_jeda_jam": 22.3,
    "n_jeda": 11,
    "topik_teratas": [
@@ -996,12 +996,12 @@
    "provinsi": [
     "82"
    ],
-   "kasus": 46,
+   "kasus": 47,
    "perlu": 13,
    "perlu_tanggap": 2,
    "persen_tanggap": 15.4,
-   "tanggap": 21,
-   "jalur_khusus": 6,
+   "tanggap": 22,
+   "jalur_khusus": 7,
    "melewati_batas": 5,
    "median_jeda_jam": 39.6,
    "n_jeda": 2,
@@ -1011,12 +1011,12 @@
      13
     ],
     [
-     "narkoba",
+     "anggota",
      10
     ],
     [
-     "anggota",
-     9
+     "narkoba",
+     10
     ]
    ]
   },
@@ -1215,7 +1215,7 @@
    "topik": "darurat",
    "nama": "Bencana dan keadaan darurat",
    "kejadian": 8,
-   "kasus": 14,
+   "kasus": 13,
    "tanggal": [
     "2026-12-03",
     "2026-12-07",
