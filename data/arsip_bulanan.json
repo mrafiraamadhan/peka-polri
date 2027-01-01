@@ -1,5 +1,5 @@
 {
- "diperbarui_utc": "2027-01-01T03:04:52Z",
+ "diperbarui_utc": "2027-01-01T03:56:41Z",
  "bulan": [
   {
    "bulan": "2026-10",
@@ -148,8 +148,8 @@
     "layanan": 32
    },
    "status": {
-    "TERCATAT": 10902,
-    "PANTAU": 2030,
+    "TERCATAT": 10903,
+    "PANTAU": 2029,
     "TINDAK": 633,
     "JALUR KHUSUS": 427,
     "DARURAT": 10
@@ -196,28 +196,29 @@
      309
     ]
    ],
-   "tanggapan_terlihat": 5636,
-   "median_jeda_jam": 14.4,
-   "n_jeda": 771
+   "tanggapan_terlihat": 5637,
+   "median_jeda_jam": 14.2,
+   "n_jeda": 772
   },
   {
    "bulan": "2027-01",
-   "kasus": 65,
+   "kasus": 77,
    "topik": {
-    "darurat": 28,
+    "darurat": 32,
     "penipuan": 7,
-    "jalanan": 3,
-    "narkoba": 16,
-    "lalulintas": 4,
+    "jalanan": 6,
+    "narkoba": 19,
+    "lalulintas": 5,
     "anggota": 2,
-    "perempuan_anak": 5
+    "perempuan_anak": 5,
+    "konflik": 1
    },
    "status": {
-    "TERCATAT": 51,
-    "PANTAU": 10,
+    "TERCATAT": 60,
+    "PANTAU": 12,
     "DARURAT": 1,
     "JALUR KHUSUS": 2,
-    "TINDAK": 1
+    "TINDAK": 2
    },
    "provinsi_teratas": [
     [
@@ -225,15 +226,15 @@
      8
     ],
     [
+     "Sumatera Utara",
+     3
+    ],
+    [
      "Sulawesi Tengah",
      2
     ],
     [
      "Kalimantan Tengah",
-     2
-    ],
-    [
-     "Sumatera Utara",
      2
     ],
     [
@@ -261,7 +262,7 @@
      1
     ]
    ],
-   "tanggapan_terlihat": 14,
+   "tanggapan_terlihat": 16,
    "median_jeda_jam": 0.9,
    "n_jeda": 1
   }
