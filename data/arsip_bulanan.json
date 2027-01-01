@@ -1,5 +1,5 @@
 {
- "diperbarui_utc": "2027-01-01T02:13:21Z",
+ "diperbarui_utc": "2027-01-01T03:04:52Z",
  "bulan": [
   {
    "bulan": "2026-10",
@@ -148,11 +148,11 @@
     "layanan": 32
    },
    "status": {
-    "TERCATAT": 10876,
+    "TERCATAT": 10902,
     "PANTAU": 2030,
     "TINDAK": 633,
     "JALUR KHUSUS": 427,
-    "DARURAT": 36
+    "DARURAT": 10
    },
    "provinsi_teratas": [
     [
@@ -202,26 +202,43 @@
   },
   {
    "bulan": "2027-01",
-   "kasus": 45,
+   "kasus": 65,
    "topik": {
-    "darurat": 22,
-    "penipuan": 6,
-    "jalanan": 2,
-    "narkoba": 11,
-    "lalulintas": 1,
+    "darurat": 28,
+    "penipuan": 7,
+    "jalanan": 3,
+    "narkoba": 16,
+    "lalulintas": 4,
     "anggota": 2,
-    "perempuan_anak": 1
+    "perempuan_anak": 5
    },
    "status": {
-    "TERCATAT": 34,
-    "PANTAU": 5,
-    "DARURAT": 4,
-    "JALUR KHUSUS": 2
+    "TERCATAT": 51,
+    "PANTAU": 10,
+    "DARURAT": 1,
+    "JALUR KHUSUS": 2,
+    "TINDAK": 1
    },
    "provinsi_teratas": [
     [
      "Jawa Timur",
-     6
+     8
+    ],
+    [
+     "Sulawesi Tengah",
+     2
+    ],
+    [
+     "Kalimantan Tengah",
+     2
+    ],
+    [
+     "Sumatera Utara",
+     2
+    ],
+    [
+     "Kalimantan Timur",
+     2
     ],
     [
      "Aceh",
@@ -232,37 +249,21 @@
      2
     ],
     [
-     "Sulawesi Tengah",
-     1
+     "Jawa Barat",
+     2
     ],
     [
-     "Kalimantan Selatan",
-     1
-    ],
-    [
-     "Kalimantan Tengah",
-     1
-    ],
-    [
-     "Sumatera Utara",
-     1
-    ],
-    [
-     "Kalimantan Timur",
-     1
+     "Bengkulu",
+     2
     ],
     [
      "Banten",
      1
-    ],
-    [
-     "Nusa Tenggara Barat",
-     1
     ]
    ],
-   "tanggapan_terlihat": 7,
-   "median_jeda_jam": null,
-   "n_jeda": 0
+   "tanggapan_terlihat": 14,
+   "median_jeda_jam": 0.9,
+   "n_jeda": 1
   }
  ]
 }
