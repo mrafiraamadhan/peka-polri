@@ -1,5 +1,5 @@
 {
- "diperbarui_utc": "2027-01-02T18:17:44Z",
+ "diperbarui_utc": "2027-01-02T18:19:52Z",
  "versi_aturan": "2026-10-31",
  "jalur_khusus_jenis": {
   "perkara": 7,
@@ -11,10 +11,10 @@
   "DARURAT": 2,
   "JALUR KHUSUS": 55,
   "TINDAK": 59,
-  "PANTAU": 198,
+  "PANTAU": 199,
   "TERCATAT": 1024
  },
- "kasus_aktif": 1338,
+ "kasus_aktif": 1339,
  "topik": {
   "anggota": {
    "nama": "Perilaku anggota",
@@ -30,7 +30,7 @@
   },
   "penipuan": {
    "nama": "Penipuan dan kejahatan daring",
-   "kasus": 104
+   "kasus": 105
   },
   "jalanan": {
    "nama": "Kejahatan jalanan",
@@ -83,7 +83,7 @@
    "polda": "Polda Jawa Timur",
    "JALUR KHUSUS": 4,
    "TINDAK": 12,
-   "PANTAU": 17,
+   "PANTAU": 18,
    "TERCATAT": 81
   },
   "16": {
@@ -162,7 +162,7 @@
    "JALUR KHUSUS": 2,
    "TINDAK": 11,
    "PANTAU": 22,
-   "TERCATAT": 47
+   "TERCATAT": 48
   },
   "21": {
    "nama": "Kepulauan Riau",
@@ -305,39 +305,39 @@
  "langkah": {
   "dengar": {
    "artikel": 907,
-   "sumber": 3
+   "sumber": 4
   },
   "pilah": {
-   "relevan": 12,
-   "sudah_ada": 890,
+   "relevan": 4,
+   "sudah_ada": 901,
    "hoaks": 0,
-   "tidak_relevan": 2,
-   "bukan_kejadian": 3,
+   "tidak_relevan": 1,
+   "bukan_kejadian": 1,
    "luar_negeri": 0,
-   "kasus_baru": 8,
-   "digabung": 4
+   "kasus_baru": 1,
+   "digabung": 3
   },
   "timbang": {
    "DARURAT": 2,
    "JALUR KHUSUS": 55,
    "TINDAK": 59,
-   "PANTAU": 198,
+   "PANTAU": 199,
    "TERCATAT": 1024
   },
   "teruskan": {
    "polda": 34,
-   "kasus": 314
+   "kasus": 315
   },
   "kabarkan": {
    "tanggapan_terlihat": 555,
-   "kasus": 1338,
+   "kasus": 1339,
    "tanggapan_sejak_berita_pertama": 470,
    "median_jeda_jam": 18.6,
    "n_jeda": 85,
    "melewati_batas": 159
   },
   "arsipkan": {
-   "baris": 28736,
+   "baris": 28737,
    "dikoreksi": 77,
    "bulan": 4,
    "hari_riwayat": 28
@@ -361,7 +361,16 @@
    "rata": 1.57
   }
  ],
- "lonjakan_nasional": [],
+ "lonjakan_nasional": [
+  {
+   "topik": "narkoba",
+   "nama": "Narkoba",
+   "kemarin": 17,
+   "rata28": 9.4,
+   "rasio": 1.8,
+   "lonjakan": false
+  }
+ ],
  "hari_riwayat": 28,
  "gempa_darurat": [],
  "hoaks_terbaru": [
