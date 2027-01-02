@@ -1,17 +1,28 @@
 {
- "diperbarui_utc": "2027-01-02T18:19:52Z",
+ "diperbarui_utc": "2027-01-02T19:11:37Z",
  "terbaru": {
-  "waktu_utc": "2026-12-31T11:37:02Z",
-  "magnitudo": 5.4,
-  "kedalaman": "10 km",
-  "wilayah": "47 km TimurLaut KASONAWEJA-PAPUA",
-  "potensi": "Tidak berpotensi tsunami",
+  "waktu_utc": "2027-01-02T18:18:40Z",
+  "magnitudo": 5.6,
+  "kedalaman": "18 km",
+  "wilayah": "Pusat gempa berada di darat 42 Timur Laut Kasonaweja",
+  "potensi": "Gempa ini dirasakan untuk diteruskan pada masyarakat",
   "dirasakan": "",
-  "koordinat": "-1.90,138.18",
-  "prov": "Papua",
-  "kode_prov": "94"
+  "koordinat": "-1.96,138.20",
+  "prov": null,
+  "kode_prov": null
  },
  "dirasakan": [
+  {
+   "waktu_utc": "2027-01-02T18:18:40Z",
+   "magnitudo": 5.6,
+   "kedalaman": "18 km",
+   "wilayah": "Pusat gempa berada di darat 42 Timur Laut Kasonaweja",
+   "potensi": null,
+   "dirasakan": "",
+   "koordinat": "-1.96,138.20",
+   "prov": null,
+   "kode_prov": null
+  },
   {
    "waktu_utc": "2026-12-31T02:16:57Z",
    "magnitudo": 6.8,
@@ -165,20 +176,20 @@
    "koordinat": "-6.18,104.31",
    "prov": "Lampung",
    "kode_prov": "18"
-  },
-  {
-   "waktu_utc": "2026-12-22T09:11:55Z",
-   "magnitudo": 4.2,
-   "kedalaman": "20 km",
-   "wilayah": "Pusat gempa berada di laut 75 km arah Barat Daya Kab. Pangandaran",
-   "potensi": null,
-   "dirasakan": "III Pamarican, III Batu Hiu, II-III Cimerak, II - III Cijulang, II Pangandaran, II Cibereum, II Ciwidey, II Cikadu, II Caringin, II Cikajang, II Cianjur, II Tarogong Selatan, II Mekar Wangi, II Pameungpeuk",
-   "koordinat": "-8.04,107.90",
-   "prov": "Jawa Barat",
-   "kode_prov": "32"
   }
  ],
  "m5": [
+  {
+   "waktu_utc": "2027-01-02T18:18:40Z",
+   "magnitudo": 5.6,
+   "kedalaman": "18 km",
+   "wilayah": "42 km TimurLaut KASONAWEJA-PAPUA",
+   "potensi": "Tidak berpotensi tsunami",
+   "dirasakan": null,
+   "koordinat": "-1.96,138.20",
+   "prov": "Papua",
+   "kode_prov": "94"
+  },
   {
    "waktu_utc": "2026-12-31T11:37:02Z",
    "magnitudo": 5.4,
@@ -332,17 +343,6 @@
    "koordinat": "4.36,125.86",
    "prov": "Sulawesi Utara",
    "kode_prov": "71"
-  },
-  {
-   "waktu_utc": "2026-12-09T18:01:21Z",
-   "magnitudo": 5.3,
-   "kedalaman": "10 km",
-   "wilayah": "87 km Tenggara PACITAN-JATIM",
-   "potensi": "Tidak berpotensi tsunami",
-   "dirasakan": null,
-   "koordinat": "-8.89,111.44",
-   "prov": "Jawa Timur",
-   "kode_prov": "35"
   }
  ]
 }

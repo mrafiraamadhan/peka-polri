@@ -1,5 +1,5 @@
 {
- "diperbarui_utc": "2027-01-02T18:19:52Z",
+ "diperbarui_utc": "2027-01-02T19:11:37Z",
  "versi_aturan": "2026-10-31",
  "jalur_khusus_jenis": {
   "perkara": 7,
@@ -8,13 +8,13 @@
  "anggota_sudah_ditangani": 32,
  "jendela_jam": 72,
  "status": {
-  "DARURAT": 2,
+  "DARURAT": 1,
   "JALUR KHUSUS": 55,
   "TINDAK": 59,
   "PANTAU": 199,
-  "TERCATAT": 1024
+  "TERCATAT": 1021
  },
- "kasus_aktif": 1339,
+ "kasus_aktif": 1335,
  "topik": {
   "anggota": {
    "nama": "Perilaku anggota",
@@ -26,7 +26,7 @@
   },
   "narkoba": {
    "nama": "Narkoba",
-   "kasus": 348
+   "kasus": 349
   },
   "penipuan": {
    "nama": "Penipuan dan kejahatan daring",
@@ -34,7 +34,7 @@
   },
   "jalanan": {
    "nama": "Kejahatan jalanan",
-   "kasus": 215
+   "kasus": 212
   },
   "konflik": {
    "nama": "Konflik dan kerumunan",
@@ -50,7 +50,7 @@
   },
   "darurat": {
    "nama": "Bencana dan keadaan darurat",
-   "kasus": 394
+   "kasus": 392
   }
  },
  "provinsi": {
@@ -61,14 +61,6 @@
    "TINDAK": 4,
    "PANTAU": 9,
    "TERCATAT": 31
-  },
-  "36": {
-   "nama": "Banten",
-   "polda": "Polda Banten",
-   "DARURAT": 1,
-   "TINDAK": 2,
-   "PANTAU": 6,
-   "TERCATAT": 15
   },
   "34": {
    "nama": "DI Yogyakarta",
@@ -84,7 +76,7 @@
    "JALUR KHUSUS": 4,
    "TINDAK": 12,
    "PANTAU": 18,
-   "TERCATAT": 81
+   "TERCATAT": 80
   },
   "16": {
    "nama": "Sumatera Selatan",
@@ -94,21 +86,21 @@
    "PANTAU": 5,
    "TERCATAT": 35
   },
-  "73": {
-   "nama": "Sulawesi Selatan",
-   "polda": "Polda Sulawesi Selatan",
-   "JALUR KHUSUS": 1,
-   "TINDAK": 2,
-   "PANTAU": 7,
-   "TERCATAT": 13
-  },
   "64": {
    "nama": "Kalimantan Timur",
    "polda": "Polda Kalimantan Timur",
    "JALUR KHUSUS": 5,
    "TINDAK": 1,
    "PANTAU": 12,
-   "TERCATAT": 22
+   "TERCATAT": 21
+  },
+  "73": {
+   "nama": "Sulawesi Selatan",
+   "polda": "Polda Sulawesi Selatan",
+   "JALUR KHUSUS": 1,
+   "TINDAK": 2,
+   "PANTAU": 7,
+   "TERCATAT": 12
   },
   "81": {
    "nama": "Maluku",
@@ -123,7 +115,7 @@
    "JALUR KHUSUS": 1,
    "TINDAK": 1,
    "PANTAU": 4,
-   "TERCATAT": 27
+   "TERCATAT": 26
   },
   "12": {
    "nama": "Sumatera Utara",
@@ -139,7 +131,7 @@
    "JALUR KHUSUS": 1,
    "TINDAK": 1,
    "PANTAU": 6,
-   "TERCATAT": 21
+   "TERCATAT": 20
   },
   "61": {
    "nama": "Kalimantan Barat",
@@ -236,6 +228,13 @@
    "PANTAU": 4,
    "TERCATAT": 5
   },
+  "36": {
+   "nama": "Banten",
+   "polda": "Polda Banten",
+   "TINDAK": 2,
+   "PANTAU": 6,
+   "TERCATAT": 16
+  },
   "97": {
    "nama": "Papua Pegunungan",
    "polda": "Polda yang membawahi Papua Pegunungan",
@@ -246,7 +245,7 @@
    "nama": "Sulawesi Tengah",
    "polda": "Polda Sulawesi Tengah",
    "PANTAU": 29,
-   "TERCATAT": 12
+   "TERCATAT": 13
   },
   "65": {
    "nama": "Kalimantan Utara",
@@ -305,39 +304,39 @@
  "langkah": {
   "dengar": {
    "artikel": 907,
-   "sumber": 4
+   "sumber": 3
   },
   "pilah": {
-   "relevan": 4,
-   "sudah_ada": 901,
+   "relevan": 14,
+   "sudah_ada": 890,
    "hoaks": 0,
    "tidak_relevan": 1,
-   "bukan_kejadian": 1,
+   "bukan_kejadian": 2,
    "luar_negeri": 0,
-   "kasus_baru": 1,
-   "digabung": 3
+   "kasus_baru": 4,
+   "digabung": 10
   },
   "timbang": {
-   "DARURAT": 2,
+   "DARURAT": 1,
    "JALUR KHUSUS": 55,
    "TINDAK": 59,
    "PANTAU": 199,
-   "TERCATAT": 1024
+   "TERCATAT": 1021
   },
   "teruskan": {
    "polda": 34,
-   "kasus": 315
+   "kasus": 314
   },
   "kabarkan": {
-   "tanggapan_terlihat": 555,
-   "kasus": 1339,
-   "tanggapan_sejak_berita_pertama": 470,
+   "tanggapan_terlihat": 552,
+   "kasus": 1335,
+   "tanggapan_sejak_berita_pertama": 467,
    "median_jeda_jam": 18.6,
    "n_jeda": 85,
-   "melewati_batas": 159
+   "melewati_batas": 158
   },
   "arsipkan": {
-   "baris": 28737,
+   "baris": 28741,
    "dikoreksi": 77,
    "bulan": 4,
    "hari_riwayat": 28
@@ -361,16 +360,7 @@
    "rata": 1.57
   }
  ],
- "lonjakan_nasional": [
-  {
-   "topik": "narkoba",
-   "nama": "Narkoba",
-   "kemarin": 17,
-   "rata28": 9.4,
-   "rasio": 1.8,
-   "lonjakan": false
-  }
- ],
+ "lonjakan_nasional": [],
  "hari_riwayat": 28,
  "gempa_darurat": [],
  "hoaks_terbaru": [
