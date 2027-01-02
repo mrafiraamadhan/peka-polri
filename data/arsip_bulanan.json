@@ -1,5 +1,5 @@
 {
- "diperbarui_utc": "2027-01-02T01:18:54Z",
+ "diperbarui_utc": "2027-01-02T02:10:08Z",
  "bulan": [
   {
    "bulan": "2026-10",
@@ -135,10 +135,10 @@
   },
   {
    "bulan": "2026-12",
-   "kasus": 14009,
+   "kasus": 14010,
    "topik": {
     "jalanan": 2831,
-    "perempuan_anak": 977,
+    "perempuan_anak": 978,
     "darurat": 3421,
     "penipuan": 1304,
     "narkoba": 2937,
@@ -148,9 +148,9 @@
     "layanan": 32
    },
    "status": {
-    "TERCATAT": 10906,
-    "PANTAU": 2028,
-    "TINDAK": 637,
+    "TERCATAT": 10907,
+    "PANTAU": 2029,
+    "TINDAK": 636,
     "JALUR KHUSUS": 428,
     "DARURAT": 10
    },
@@ -196,29 +196,30 @@
      309
     ]
    ],
-   "tanggapan_terlihat": 5649,
-   "median_jeda_jam": 14.8,
-   "n_jeda": 783
+   "tanggapan_terlihat": 5650,
+   "median_jeda_jam": 14.9,
+   "n_jeda": 784
   },
   {
    "bulan": "2027-01",
-   "kasus": 391,
+   "kasus": 402,
    "topik": {
-    "darurat": 140,
+    "darurat": 144,
     "penipuan": 23,
-    "jalanan": 61,
-    "narkoba": 85,
+    "jalanan": 64,
+    "narkoba": 87,
     "lalulintas": 16,
-    "anggota": 21,
-    "perempuan_anak": 22,
+    "anggota": 22,
+    "perempuan_anak": 23,
     "konflik": 21,
     "layanan": 2
    },
    "status": {
-    "TERCATAT": 297,
-    "PANTAU": 68,
-    "JALUR KHUSUS": 16,
-    "TINDAK": 10
+    "TERCATAT": 304,
+    "PANTAU": 69,
+    "JALUR KHUSUS": 17,
+    "TINDAK": 11,
+    "DARURAT": 1
    },
    "provinsi_teratas": [
     [
@@ -239,7 +240,7 @@
     ],
     [
      "Riau",
-     12
+     13
     ],
     [
      "Sumatera Utara",
@@ -250,19 +251,19 @@
      10
     ],
     [
+     "Sumatera Barat",
+     10
+    ],
+    [
      "DKI Jakarta",
      10
     ],
     [
      "Kalimantan Timur",
      9
-    ],
-    [
-     "Sumatera Barat",
-     8
     ]
    ],
-   "tanggapan_terlihat": 126,
+   "tanggapan_terlihat": 129,
    "median_jeda_jam": 6.6,
    "n_jeda": 9
   }
