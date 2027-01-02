@@ -1,5 +1,5 @@
 {
- "diperbarui_utc": "2027-01-02T02:10:08Z",
+ "diperbarui_utc": "2027-01-02T03:01:40Z",
  "bulan": [
   {
    "bulan": "2026-10",
@@ -135,29 +135,29 @@
   },
   {
    "bulan": "2026-12",
-   "kasus": 14010,
+   "kasus": 14014,
    "topik": {
     "jalanan": 2831,
-    "perempuan_anak": 978,
+    "perempuan_anak": 980,
     "darurat": 3421,
     "penipuan": 1304,
     "narkoba": 2937,
     "konflik": 1237,
-    "anggota": 525,
+    "anggota": 527,
     "lalulintas": 745,
     "layanan": 32
    },
    "status": {
-    "TERCATAT": 10907,
+    "TERCATAT": 10909,
     "PANTAU": 2029,
     "TINDAK": 636,
-    "JALUR KHUSUS": 428,
+    "JALUR KHUSUS": 430,
     "DARURAT": 10
    },
    "provinsi_teratas": [
     [
      "Jawa Timur",
-     983
+     984
     ],
     [
      "Jawa Barat",
@@ -196,43 +196,43 @@
      309
     ]
    ],
-   "tanggapan_terlihat": 5650,
+   "tanggapan_terlihat": 5651,
    "median_jeda_jam": 14.9,
    "n_jeda": 784
   },
   {
    "bulan": "2027-01",
-   "kasus": 402,
+   "kasus": 418,
    "topik": {
-    "darurat": 144,
-    "penipuan": 23,
+    "darurat": 153,
+    "penipuan": 24,
     "jalanan": 64,
-    "narkoba": 87,
-    "lalulintas": 16,
+    "narkoba": 89,
+    "lalulintas": 19,
     "anggota": 22,
     "perempuan_anak": 23,
-    "konflik": 21,
+    "konflik": 22,
     "layanan": 2
    },
    "status": {
-    "TERCATAT": 304,
-    "PANTAU": 69,
+    "TERCATAT": 316,
+    "PANTAU": 72,
     "JALUR KHUSUS": 17,
     "TINDAK": 11,
-    "DARURAT": 1
+    "DARURAT": 2
    },
    "provinsi_teratas": [
     [
      "Jawa Timur",
-     26
+     29
     ],
     [
      "Sulawesi Tengah",
-     16
+     17
     ],
     [
      "Jawa Barat",
-     15
+     17
     ],
     [
      "Lampung",
@@ -243,11 +243,15 @@
      13
     ],
     [
+     "Jawa Tengah",
+     11
+    ],
+    [
      "Sumatera Utara",
      10
     ],
     [
-     "Jawa Tengah",
+     "Kalimantan Timur",
      10
     ],
     [
@@ -257,15 +261,11 @@
     [
      "DKI Jakarta",
      10
-    ],
-    [
-     "Kalimantan Timur",
-     9
     ]
    ],
-   "tanggapan_terlihat": 129,
-   "median_jeda_jam": 6.6,
-   "n_jeda": 9
+   "tanggapan_terlihat": 135,
+   "median_jeda_jam": 6.5,
+   "n_jeda": 10
   }
  ]
 }
