@@ -1,5 +1,5 @@
 {
- "diperbarui_utc": "2027-01-02T16:34:37Z",
+ "diperbarui_utc": "2027-01-02T17:25:55Z",
  "jendela_hari": 30,
  "hari_riwayat": 28,
  "arsip_sejak_utc": "2026-10-27T13:00:00Z",
@@ -10,11 +10,11 @@
    "provinsi": [
     "35"
    ],
-   "kasus": 924,
+   "kasus": 925,
    "perlu": 438,
    "perlu_tanggap": 82,
    "persen_tanggap": 18.7,
-   "tanggap": 431,
+   "tanggap": 432,
    "jalur_khusus": 31,
    "melewati_batas": 284,
    "median_jeda_jam": 18.0,
@@ -22,7 +22,7 @@
    "topik_teratas": [
     [
      "jalanan",
-     259
+     260
     ],
     [
      "darurat",
@@ -39,19 +39,19 @@
    "provinsi": [
     "94"
    ],
-   "kasus": 401,
-   "perlu": 308,
+   "kasus": 400,
+   "perlu": 307,
    "perlu_tanggap": 11,
    "persen_tanggap": 3.6,
    "tanggap": 95,
    "jalur_khusus": 1,
-   "melewati_batas": 294,
+   "melewati_batas": 293,
    "median_jeda_jam": 26.1,
    "n_jeda": 11,
    "topik_teratas": [
     [
      "konflik",
-     352
+     351
     ],
     [
      "darurat",
@@ -68,15 +68,15 @@
    "provinsi": [
     "31"
    ],
-   "kasus": 743,
+   "kasus": 744,
    "perlu": 267,
-   "perlu_tanggap": 65,
-   "persen_tanggap": 24.3,
-   "tanggap": 360,
+   "perlu_tanggap": 66,
+   "persen_tanggap": 24.7,
+   "tanggap": 362,
    "jalur_khusus": 20,
-   "melewati_batas": 172,
-   "median_jeda_jam": 17.8,
-   "n_jeda": 65,
+   "melewati_batas": 171,
+   "median_jeda_jam": 18.1,
+   "n_jeda": 66,
    "topik_teratas": [
     [
      "darurat",
@@ -271,19 +271,19 @@
    "provinsi": [
     "18"
    ],
-   "kasus": 232,
-   "perlu": 92,
-   "perlu_tanggap": 13,
-   "persen_tanggap": 14.1,
-   "tanggap": 128,
+   "kasus": 230,
+   "perlu": 90,
+   "perlu_tanggap": 12,
+   "persen_tanggap": 13.3,
+   "tanggap": 127,
    "jalur_khusus": 4,
-   "melewati_batas": 67,
-   "median_jeda_jam": 7.0,
-   "n_jeda": 13,
+   "melewati_batas": 66,
+   "median_jeda_jam": 6.7,
+   "n_jeda": 12,
    "topik_teratas": [
     [
      "jalanan",
-     92
+     90
     ],
     [
      "narkoba",
@@ -2102,6 +2102,28 @@
    "penanggung_jawab": "Kasat Binmas Polres Probolinggo bersama pemerintah daerah"
   },
   {
+   "kode_kab": "3512",
+   "kabkota": "Kabupaten Situbondo",
+   "kode_prov": "35",
+   "provinsi": "Jawa Timur",
+   "polda": "Polda Jawa Timur",
+   "polres": "Polres Situbondo",
+   "topik": "jalanan",
+   "nama": "Kejahatan jalanan",
+   "kejadian": 6,
+   "kasus": 10,
+   "tanggal": [
+    "2026-12-05",
+    "2026-12-08",
+    "2026-12-13",
+    "2026-12-16",
+    "2026-12-23",
+    "2027-01-02"
+   ],
+   "kejadian_ditanggapi": 5,
+   "penanggung_jawab": "Kasat Binmas Polres Situbondo bersama pemerintah daerah"
+  },
+  {
    "kode_kab": "3271",
    "kabkota": "Kota Bogor",
    "kode_prov": "32",
@@ -2425,27 +2447,6 @@
    ],
    "kejadian_ditanggapi": 3,
    "penanggung_jawab": "Kasat Binmas Polresta Padang bersama pemerintah daerah"
-  },
-  {
-   "kode_kab": "3515",
-   "kabkota": "Kabupaten Sidoarjo",
-   "kode_prov": "35",
-   "provinsi": "Jawa Timur",
-   "polda": "Polda Jawa Timur",
-   "polres": "Polresta Sidoarjo",
-   "topik": "narkoba",
-   "nama": "Narkoba",
-   "kejadian": 5,
-   "kasus": 15,
-   "tanggal": [
-    "2026-12-08",
-    "2026-12-15",
-    "2026-12-19",
-    "2026-12-27",
-    "2026-12-31"
-   ],
-   "kejadian_ditanggapi": 5,
-   "penanggung_jawab": "Kasat Binmas Polresta Sidoarjo bersama pemerintah daerah"
   }
  ],
  "aturan_rawan": {
