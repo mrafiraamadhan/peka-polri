@@ -1,40 +1,40 @@
 {
- "diperbarui_utc": "2027-01-01T23:35:50Z",
+ "diperbarui_utc": "2027-01-02T00:27:31Z",
  "versi_aturan": "2026-10-31",
  "jalur_khusus_jenis": {
   "perkara": 8,
-  "anggota": 37
+  "anggota": 38
  },
  "anggota_sudah_ditangani": 31,
  "jendela_jam": 72,
  "status": {
   "DARURAT": 0,
-  "JALUR KHUSUS": 45,
+  "JALUR KHUSUS": 46,
   "TINDAK": 50,
-  "PANTAU": 220,
-  "TERCATAT": 1140
+  "PANTAU": 219,
+  "TERCATAT": 1139
  },
- "kasus_aktif": 1455,
+ "kasus_aktif": 1454,
  "topik": {
   "anggota": {
    "nama": "Perilaku anggota",
-   "kasus": 68
+   "kasus": 69
   },
   "perempuan_anak": {
    "nama": "Kekerasan terhadap perempuan dan anak",
-   "kasus": 91
+   "kasus": 89
   },
   "narkoba": {
    "nama": "Narkoba",
-   "kasus": 392
+   "kasus": 389
   },
   "penipuan": {
    "nama": "Penipuan dan kejahatan daring",
-   "kasus": 126
+   "kasus": 127
   },
   "jalanan": {
    "nama": "Kejahatan jalanan",
-   "kasus": 246
+   "kasus": 245
   },
   "konflik": {
    "nama": "Konflik dan kerumunan",
@@ -42,7 +42,7 @@
   },
   "lalulintas": {
    "nama": "Lalu lintas",
-   "kasus": 70
+   "kasus": 71
   },
   "layanan": {
    "nama": "Layanan kepolisian",
@@ -50,7 +50,7 @@
   },
   "darurat": {
    "nama": "Bencana dan keadaan darurat",
-   "kasus": 398
+   "kasus": 400
   }
  },
  "provinsi": {
@@ -66,7 +66,7 @@
    "polda": "Polda Jawa Timur",
    "JALUR KHUSUS": 3,
    "TINDAK": 11,
-   "PANTAU": 22,
+   "PANTAU": 21,
    "TERCATAT": 82
   },
   "16": {
@@ -82,7 +82,7 @@
    "JALUR KHUSUS": 2,
    "TINDAK": 2,
    "PANTAU": 5,
-   "TERCATAT": 39
+   "TERCATAT": 40
   },
   "64": {
    "nama": "Kalimantan Timur",
@@ -90,7 +90,7 @@
    "JALUR KHUSUS": 2,
    "TINDAK": 1,
    "PANTAU": 11,
-   "TERCATAT": 20
+   "TERCATAT": 19
   },
   "81": {
    "nama": "Maluku",
@@ -135,7 +135,7 @@
    "polda": "Polda Aceh",
    "JALUR KHUSUS": 1,
    "TINDAK": 1,
-   "PANTAU": 6,
+   "PANTAU": 5,
    "TERCATAT": 29
   },
   "18": {
@@ -166,7 +166,7 @@
    "JALUR KHUSUS": 2,
    "TINDAK": 7,
    "PANTAU": 16,
-   "TERCATAT": 44
+   "TERCATAT": 45
   },
   "21": {
    "nama": "Kepulauan Riau",
@@ -192,15 +192,15 @@
    "nama": "Banten",
    "polda": "Polda Banten",
    "TINDAK": 4,
-   "PANTAU": 6,
-   "TERCATAT": 24
+   "PANTAU": 5,
+   "TERCATAT": 23
   },
   "33": {
    "nama": "Jawa Tengah",
    "polda": "Polda Jawa Tengah",
    "TINDAK": 6,
-   "PANTAU": 10,
-   "TERCATAT": 41
+   "PANTAU": 11,
+   "TERCATAT": 40
   },
   "65": {
    "nama": "Kalimantan Utara",
@@ -228,7 +228,7 @@
    "polda": "Polda Papua",
    "TINDAK": 1,
    "PANTAU": 7,
-   "TERCATAT": 10
+   "TERCATAT": 9
   },
   "73": {
    "nama": "Sulawesi Selatan",
@@ -246,7 +246,7 @@
   "72": {
    "nama": "Sulawesi Tengah",
    "polda": "Polda Sulawesi Tengah",
-   "PANTAU": 19,
+   "PANTAU": 20,
    "TERCATAT": 9
   },
   "76": {
@@ -312,24 +312,24 @@
  "langkah": {
   "dengar": {
    "artikel": 908,
-   "sumber": 2
+   "sumber": 3
   },
   "pilah": {
-   "relevan": 12,
-   "sudah_ada": 890,
+   "relevan": 28,
+   "sudah_ada": 873,
    "hoaks": 1,
-   "tidak_relevan": 1,
-   "bukan_kejadian": 4,
+   "tidak_relevan": 3,
+   "bukan_kejadian": 3,
    "luar_negeri": 0,
-   "kasus_baru": 3,
-   "digabung": 9
+   "kasus_baru": 11,
+   "digabung": 17
   },
   "timbang": {
    "DARURAT": 0,
-   "JALUR KHUSUS": 45,
+   "JALUR KHUSUS": 46,
    "TINDAK": 50,
-   "PANTAU": 220,
-   "TERCATAT": 1140
+   "PANTAU": 219,
+   "TERCATAT": 1139
   },
   "teruskan": {
    "polda": 36,
@@ -337,14 +337,14 @@
   },
   "kabarkan": {
    "tanggapan_terlihat": 626,
-   "kasus": 1455,
-   "tanggapan_sejak_berita_pertama": 534,
-   "median_jeda_jam": 15.1,
-   "n_jeda": 92,
-   "melewati_batas": 172
+   "kasus": 1454,
+   "tanggapan_sejak_berita_pertama": 531,
+   "median_jeda_jam": 14.9,
+   "n_jeda": 95,
+   "melewati_batas": 170
   },
   "arsipkan": {
-   "baris": 28415,
+   "baris": 28425,
    "dikoreksi": 77,
    "bulan": 4,
    "hari_riwayat": 28
@@ -356,7 +356,7 @@
    "prov": "Sulawesi Tengah",
    "topik": "darurat",
    "nama": "Bencana dan keadaan darurat",
-   "hari_ini": 14,
+   "hari_ini": 15,
    "rata": 1.14
   },
   {
@@ -372,12 +372,43 @@
    "prov": "Riau",
    "topik": "narkoba",
    "nama": "Narkoba",
-   "hari_ini": 7,
+   "hari_ini": 8,
    "rata": 2.64
   }
  ],
  "lonjakan_nasional": [],
  "hari_riwayat": 28,
  "gempa_darurat": [],
- "hoaks_terbaru": []
+ "hoaks_terbaru": [
+  {
+   "judul": "[SALAH] Pertemuan Tertutup Jokowi dan Listyo Sigit di Tahanan",
+   "url": "https://turnbackhoax.id/articles/37848-salah-pertemuan-tertutup-jokowi-dan-listyo-sigit-di-tahanan",
+   "terbit": null
+  },
+  {
+   "judul": "[SALAH] Kepala Suku Lani Siap Jaga Pendatang dari Aksi Perusuh",
+   "url": "https://turnbackhoax.id/articles/37847-salah-kepala-suku-lani-siap-jaga-pendatang-dari-aksi-perusuh",
+   "terbit": null
+  },
+  {
+   "judul": "[SALAH] Pelaku Pembunuhan Silva Divonis Mati pada Desember 2026",
+   "url": "https://turnbackhoax.id/articles/37846-salah-pelaku-pembunuhan-silva-divonis-mati-pada-desember-2026",
+   "terbit": null
+  },
+  {
+   "judul": "[SALAH] Presiden Prabowo Gelontorkan 16,7 Triliun untuk Pulihkan Hutan Tropis di Brasil pada 2026",
+   "url": "https://turnbackhoax.id/articles/37844-salah-presiden-prabowo-gelontorkan-16-7-triliun-untuk-pulihkan-hutan-tropis-di-brasil-pada-2026",
+   "terbit": null
+  },
+  {
+   "judul": "[SALAH] Pramono Anung Izinkan Penggunaan Knalpot Brong Saat Perayaan Malam Tahun Baru 2027",
+   "url": "https://turnbackhoax.id/articles/37843-salah-pramono-anung-izinkan-penggunaan-knalpot-brong-saat-perayaan-malam-tahun-baru-2027",
+   "terbit": null
+  },
+  {
+   "judul": "[SALAH] Jokowi Laporkan Mahfud MD ke Polisi pada Desember 2026",
+   "url": "https://turnbackhoax.id/articles/37842-salah-jokowi-laporkan-mahfud-md-ke-polisi-pada-desember-2026",
+   "terbit": null
+  }
+ ]
 }
