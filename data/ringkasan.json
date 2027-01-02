@@ -1,36 +1,36 @@
 {
- "diperbarui_utc": "2027-01-02T13:08:52Z",
+ "diperbarui_utc": "2027-01-02T14:00:43Z",
  "versi_aturan": "2026-10-31",
  "jalur_khusus_jenis": {
-  "perkara": 9,
-  "anggota": 48
+  "perkara": 8,
+  "anggota": 46
  },
- "anggota_sudah_ditangani": 30,
+ "anggota_sudah_ditangani": 31,
  "jendela_jam": 72,
  "status": {
-  "DARURAT": 2,
-  "JALUR KHUSUS": 57,
-  "TINDAK": 58,
-  "PANTAU": 199,
-  "TERCATAT": 1036
+  "DARURAT": 1,
+  "JALUR KHUSUS": 54,
+  "TINDAK": 59,
+  "PANTAU": 198,
+  "TERCATAT": 1026
  },
- "kasus_aktif": 1352,
+ "kasus_aktif": 1338,
  "topik": {
   "anggota": {
    "nama": "Perilaku anggota",
-   "kasus": 78
+   "kasus": 77
   },
   "perempuan_anak": {
    "nama": "Kekerasan terhadap perempuan dan anak",
-   "kasus": 73
+   "kasus": 74
   },
   "narkoba": {
    "nama": "Narkoba",
-   "kasus": 354
+   "kasus": 347
   },
   "penipuan": {
    "nama": "Penipuan dan kejahatan daring",
-   "kasus": 102
+   "kasus": 103
   },
   "jalanan": {
    "nama": "Kejahatan jalanan",
@@ -38,11 +38,11 @@
   },
   "konflik": {
    "nama": "Konflik dan kerumunan",
-   "kasus": 53
+   "kasus": 51
   },
   "lalulintas": {
    "nama": "Lalu lintas",
-   "kasus": 65
+   "kasus": 64
   },
   "layanan": {
    "nama": "Layanan kepolisian",
@@ -50,17 +50,10 @@
   },
   "darurat": {
    "nama": "Bencana dan keadaan darurat",
-   "kasus": 401
+   "kasus": 396
   }
  },
  "provinsi": {
-  "13": {
-   "nama": "Sumatera Barat",
-   "polda": "Polda Sumatera Barat",
-   "DARURAT": 1,
-   "PANTAU": 5,
-   "TERCATAT": 29
-  },
   "21": {
    "nama": "Kepulauan Riau",
    "polda": "Polda Kepulauan Riau",
@@ -81,8 +74,8 @@
   "35": {
    "nama": "Jawa Timur",
    "polda": "Polda Jawa Timur",
-   "JALUR KHUSUS": 5,
-   "TINDAK": 11,
+   "JALUR KHUSUS": 4,
+   "TINDAK": 12,
    "PANTAU": 18,
    "TERCATAT": 79
   },
@@ -91,8 +84,8 @@
    "polda": "Polda Sumatera Selatan",
    "JALUR KHUSUS": 5,
    "TINDAK": 2,
-   "PANTAU": 7,
-   "TERCATAT": 36
+   "PANTAU": 6,
+   "TERCATAT": 35
   },
   "64": {
    "nama": "Kalimantan Timur",
@@ -114,28 +107,23 @@
    "polda": "Polda Aceh",
    "JALUR KHUSUS": 1,
    "PANTAU": 5,
-   "TERCATAT": 28
+   "TERCATAT": 29
   },
   "73": {
    "nama": "Sulawesi Selatan",
    "polda": "Polda Sulawesi Selatan",
    "JALUR KHUSUS": 1,
    "TINDAK": 2,
-   "PANTAU": 7,
-   "TERCATAT": 14
-  },
-  "92": {
-   "nama": "Papua Barat Daya",
-   "polda": "Polda yang membawahi Papua Barat Daya",
-   "JALUR KHUSUS": 1
+   "PANTAU": 6,
+   "TERCATAT": 13
   },
   "12": {
    "nama": "Sumatera Utara",
    "polda": "Polda Sumatera Utara",
    "JALUR KHUSUS": 1,
    "TINDAK": 5,
-   "PANTAU": 10,
-   "TERCATAT": 23
+   "PANTAU": 9,
+   "TERCATAT": 24
   },
   "18": {
    "nama": "Lampung",
@@ -151,14 +139,14 @@
    "JALUR KHUSUS": 1,
    "TINDAK": 1,
    "PANTAU": 4,
-   "TERCATAT": 18
+   "TERCATAT": 17
   },
   "62": {
    "nama": "Kalimantan Tengah",
    "polda": "Polda Kalimantan Tengah",
    "JALUR KHUSUS": 1,
    "PANTAU": 3,
-   "TERCATAT": 8
+   "TERCATAT": 7
   },
   "32": {
    "nama": "Jawa Barat",
@@ -180,7 +168,7 @@
    "polda": "Polda Bali",
    "JALUR KHUSUS": 1,
    "TINDAK": 2,
-   "PANTAU": 5,
+   "PANTAU": 6,
    "TERCATAT": 7
   },
   "82": {
@@ -207,9 +195,9 @@
    "nama": "DKI Jakarta",
    "polda": "Polda Metro Jaya",
    "JALUR KHUSUS": 1,
-   "TINDAK": 2,
-   "PANTAU": 15,
-   "TERCATAT": 36
+   "TINDAK": 3,
+   "PANTAU": 14,
+   "TERCATAT": 32
   },
   "33": {
    "nama": "Jawa Tengah",
@@ -221,7 +209,7 @@
   "14": {
    "nama": "Riau",
    "polda": "Polda Riau",
-   "TINDAK": 2,
+   "TINDAK": 1,
    "PANTAU": 3,
    "TERCATAT": 35
   },
@@ -244,7 +232,7 @@
    "polda": "Polda Banten",
    "TINDAK": 2,
    "PANTAU": 6,
-   "TERCATAT": 16
+   "TERCATAT": 15
   },
   "97": {
    "nama": "Papua Pegunungan",
@@ -262,7 +250,7 @@
   "72": {
    "nama": "Sulawesi Tengah",
    "polda": "Polda Sulawesi Tengah",
-   "PANTAU": 27,
+   "PANTAU": 28,
    "TERCATAT": 12
   },
   "65": {
@@ -280,14 +268,20 @@
   "17": {
    "nama": "Bengkulu",
    "polda": "Polda Bengkulu",
-   "PANTAU": 3,
+   "PANTAU": 4,
    "TERCATAT": 6
   },
   "94": {
    "nama": "Papua",
    "polda": "Polda Papua",
    "PANTAU": 4,
-   "TERCATAT": 6
+   "TERCATAT": 5
+  },
+  "13": {
+   "nama": "Sumatera Barat",
+   "polda": "Polda Sumatera Barat",
+   "PANTAU": 5,
+   "TERCATAT": 30
   },
   "19": {
    "nama": "Kepulauan Bangka Belitung",
@@ -310,39 +304,39 @@
  "langkah": {
   "dengar": {
    "artikel": 907,
-   "sumber": 4
+   "sumber": 3
   },
   "pilah": {
-   "relevan": 45,
-   "sudah_ada": 846,
+   "relevan": 42,
+   "sudah_ada": 839,
    "hoaks": 0,
    "tidak_relevan": 5,
-   "bukan_kejadian": 11,
-   "luar_negeri": 0,
-   "kasus_baru": 14,
-   "digabung": 31
+   "bukan_kejadian": 17,
+   "luar_negeri": 4,
+   "kasus_baru": 16,
+   "digabung": 26
   },
   "timbang": {
-   "DARURAT": 2,
-   "JALUR KHUSUS": 57,
-   "TINDAK": 58,
-   "PANTAU": 199,
-   "TERCATAT": 1036
+   "DARURAT": 1,
+   "JALUR KHUSUS": 54,
+   "TINDAK": 59,
+   "PANTAU": 198,
+   "TERCATAT": 1026
   },
   "teruskan": {
-   "polda": 35,
-   "kasus": 316
+   "polda": 34,
+   "kasus": 312
   },
   "kabarkan": {
-   "tanggapan_terlihat": 565,
-   "kasus": 1352,
-   "tanggapan_sejak_berita_pertama": 474,
-   "median_jeda_jam": 16.2,
-   "n_jeda": 91,
-   "melewati_batas": 165
+   "tanggapan_terlihat": 554,
+   "kasus": 1338,
+   "tanggapan_sejak_berita_pertama": 466,
+   "median_jeda_jam": 15.7,
+   "n_jeda": 88,
+   "melewati_batas": 161
   },
   "arsipkan": {
-   "baris": 28672,
+   "baris": 28688,
    "dikoreksi": 77,
    "bulan": 4,
    "hari_riwayat": 28
@@ -354,7 +348,7 @@
    "prov": "Sulawesi Tengah",
    "topik": "darurat",
    "nama": "Bencana dan keadaan darurat",
-   "hari_ini": 10,
+   "hari_ini": 9,
    "rata": 1.25
   },
   {
@@ -366,16 +360,7 @@
    "rata": 1.93
   }
  ],
- "lonjakan_nasional": [
-  {
-   "topik": "konflik",
-   "nama": "Konflik dan kerumunan",
-   "kemarin": 21,
-   "rata28": 5.9,
-   "rasio": 3.59,
-   "lonjakan": true
-  }
- ],
+ "lonjakan_nasional": [],
  "hari_riwayat": 28,
  "gempa_darurat": [],
  "hoaks_terbaru": [
